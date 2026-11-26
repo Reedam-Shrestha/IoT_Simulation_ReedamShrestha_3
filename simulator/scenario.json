@@ -1,22 +1,26 @@
 {
+  "_comment": "times in wall-clock seconds. duration_s 0 = run until q / ctrl+c. start_hour = simulated local hour at start (null = real clock).",
   "speed": 10,
+  "start_hour": 10,
   "baseline_interval_s": 5,
   "burst_interval_s": 1,
   "batch_size": 50,
   "buffer_max_rows": 12000,
   "default_peak_ntu": 400,
-  "duration_s": 720,
+  "duration_s": 0,
   "nodes": [
     {"name": "node1", "site": "Bidur tap",             "lat": 27.9124, "lon": 85.1582, "seed": 1},
     {"name": "node2", "site": "Trishuli tanker point", "lat": 27.9167, "lon": 85.1500, "seed": 2},
     {"name": "node3", "site": "Uttargaya reservoir",   "lat": 28.0250, "lon": 85.2000, "seed": 3}
   ],
   "timeline": [
-    {"t": 45,  "node": "node1", "event": "intrusion", "peak_ntu": 400},
-    {"t": 180, "node": "all",   "event": "outage_start"},
-    {"t": 300, "node": "all",   "event": "outage_end"},
-    {"t": 330, "node": "node2", "event": "intrusion", "peak_ntu": 120},
-    {"t": 420, "node": "node3", "event": "supply_cut_start"},
-    {"t": 540, "node": "node3", "event": "supply_cut_end"}
+    {"t": 60,  "node": "node1", "event": "intrusion", "peak_ntu": 400},
+    {"t": 75,  "node": "node3", "event": "intrusion", "peak_ntu": 160},
+    {"t": 200, "node": "all",   "event": "outage_start"},
+    {"t": 320, "node": "all",   "event": "outage_end"},
+    {"t": 380, "node": "node2", "event": "intrusion", "peak_ntu": 120, "surge": 0},
+    {"t": 450, "node": "node3", "event": "supply_cut_start"},
+    {"t": 570, "node": "node3", "event": "supply_cut_end"},
+    {"t": 640, "node": "node3", "event": "ph_event", "delta": 1.8, "tau_s": 3000}
   ]
 }

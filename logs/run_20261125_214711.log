@@ -1,0 +1,1730 @@
+[21:47:11] [RATE] node1: 3 node(s), max 2 rows per publish, 23 data points/s
+[21:47:11] [RATE] node2: 3 node(s), max 2 rows per publish, 23 data points/s
+[21:47:11] [RATE] node3: 3 node(s), max 2 rows per publish, 23 data points/s
+[21:47:11] [START] nodes=['node1', 'node2', 'node3'] speed=10x 8 scripted events, running until q / Ctrl+C
+[21:47:11] [KEYS] 1/2/3 select node | i intrusion | s supply cut | p pH excursion | o outage all | n outage node | q quit
+[21:47:11] [OFFLINE] node1 ph=7.07 NTU=2.9 TDS=206 T=20.0 F=11.8 | buffer=1
+[21:47:12] [ONLINE] node1 connected
+[21:47:12] [OFFLINE] node2 ph=7.42 NTU=3.6 TDS=155 T=20.2 F=10.2 | buffer=1
+[21:47:13] [ONLINE] node2 connected
+[21:47:13] [OFFLINE] node3 ph=7.15 NTU=2.0 TDS=179 T=21.7 F=13.7 | buffer=1
+[21:47:14] [ONLINE] node3 connected
+[21:47:16] [LIVE] node1 ph=7.08 NTU=2.9 TDS=206 T=20.0 F=11.5 | buffer=1
+[21:47:17] [LIVE] node2 ph=7.41 NTU=3.6 TDS=152 T=20.2 F=10.3 | buffer=1
+[21:47:17] [LIVE] node3 ph=7.15 NTU=2.2 TDS=179 T=21.7 F=13.9 | buffer=1
+[21:47:21] [LIVE] node1 ph=7.07 NTU=3.3 TDS=207 T=20.0 F=11.6 | buffer=1
+[21:47:22] [LIVE] node2 ph=7.41 NTU=3.7 TDS=153 T=20.2 F=10.2 | buffer=1
+[21:47:22] [LIVE] node3 ph=7.15 NTU=2.0 TDS=177 T=21.7 F=13.7 | buffer=1
+[21:47:27] [LIVE] node1 ph=7.06 NTU=3.2 TDS=207 T=20.0 F=11.3 | buffer=1
+[21:47:27] [LIVE] node2 ph=7.42 NTU=3.7 TDS=152 T=20.2 F=10.4 | buffer=1
+[21:47:27] [LIVE] node3 ph=7.16 NTU=2.0 TDS=177 T=21.7 F=13.7 | buffer=1
+[21:47:31] [LIVE] node1 ph=7.06 NTU=2.9 TDS=207 T=20.0 F=11.2 | buffer=1
+[21:47:32] [LIVE] node2 ph=7.41 NTU=3.7 TDS=152 T=20.2 F=10.3 | buffer=1
+[21:47:32] [LIVE] node3 ph=7.16 NTU=2.2 TDS=177 T=21.7 F=13.7 | buffer=1
+[21:47:36] [LIVE] node1 ph=7.06 NTU=3.1 TDS=206 T=20.0 F=11.3 | buffer=1
+[21:47:37] [LIVE] node2 ph=7.41 NTU=3.3 TDS=151 T=20.2 F=10.3 | buffer=1
+[21:47:37] [LIVE] node3 ph=7.16 NTU=2.4 TDS=177 T=21.8 F=13.9 | buffer=1
+[21:47:42] [LIVE] node1 ph=7.06 NTU=3.0 TDS=205 T=20.0 F=11.6 | buffer=1
+[21:47:42] [LIVE] node2 ph=7.41 NTU=3.1 TDS=149 T=20.2 F=10.4 | buffer=1
+[21:47:42] [LIVE] node3 ph=7.16 NTU=2.4 TDS=177 T=21.7 F=13.8 | buffer=1
+[21:47:46] [LIVE] node1 ph=7.06 NTU=3.1 TDS=204 T=20.1 F=11.6 | buffer=1
+[21:47:47] [LIVE] node2 ph=7.40 NTU=3.3 TDS=150 T=20.2 F=10.5 | buffer=1
+[21:47:47] [LIVE] node3 ph=7.15 NTU=2.7 TDS=177 T=21.8 F=13.5 | buffer=1
+[21:47:51] [LIVE] node1 ph=7.05 NTU=3.0 TDS=205 T=20.1 F=11.4 | buffer=1
+[21:47:52] [LIVE] node2 ph=7.40 NTU=3.0 TDS=152 T=20.2 F=10.6 | buffer=1
+[21:47:52] [LIVE] node3 ph=7.14 NTU=2.8 TDS=177 T=21.8 F=13.5 | buffer=1
+[21:47:56] [LIVE] node1 ph=7.05 NTU=3.3 TDS=205 T=20.1 F=11.5 | buffer=1
+[21:47:57] [LIVE] node2 ph=7.40 NTU=3.0 TDS=151 T=20.2 F=10.7 | buffer=1
+[21:47:57] [LIVE] node3 ph=7.15 NTU=3.1 TDS=176 T=21.8 F=13.4 | buffer=1
+[21:48:01] [LIVE] node1 ph=7.06 NTU=3.5 TDS=205 T=20.1 F=11.7 | buffer=1
+[21:48:02] [LIVE] node2 ph=7.39 NTU=3.1 TDS=152 T=20.3 F=10.8 | buffer=1
+[21:48:02] [LIVE] node3 ph=7.15 NTU=3.1 TDS=176 T=21.8 F=13.3 | buffer=1
+[21:48:07] [LIVE] node1 ph=7.06 NTU=3.7 TDS=204 T=20.1 F=11.7 | buffer=1
+[21:48:07] [LIVE] node2 ph=7.39 NTU=3.1 TDS=153 T=20.3 F=10.7 | buffer=1
+[21:48:07] [LIVE] node3 ph=7.15 NTU=3.1 TDS=176 T=21.9 F=13.3 | buffer=1
+[21:48:11] [EVENT] intrusion on node1, peak 400 NTU
+[21:48:11] [LIVE] node1 ph=7.07 NTU=3.7 TDS=205 T=20.1 F=11.5 | buffer=1
+[21:48:12] [LIVE] node2 ph=7.39 NTU=3.0 TDS=153 T=20.3 F=10.8 | buffer=1
+[21:48:12] [LIVE] node3 ph=7.13 NTU=2.6 TDS=176 T=21.8 F=13.5 | buffer=1
+[21:48:17] [LIVE] node1 ph=7.02 NTU=117.3 TDS=314 T=20.2 F=14.0 | buffer=1 BURST
+[21:48:17] [LIVE] node2 ph=7.39 NTU=2.9 TDS=151 T=20.3 F=10.6 | buffer=1
+[21:48:17] [LIVE] node3 ph=7.13 NTU=2.5 TDS=176 T=21.9 F=13.3 | buffer=1
+[21:48:17] [LIVE] node1 ph=7.00 NTU=140.8 TDS=336 T=20.2 F=13.7 | buffer=1 BURST
+[21:48:18] [LIVE] node1 ph=7.00 NTU=164.0 TDS=358 T=20.2 F=13.7 | buffer=1 BURST
+[21:48:19] [LIVE] node1 ph=6.98 NTU=185.9 TDS=381 T=20.2 F=13.3 | buffer=1 BURST
+[21:48:20] [LIVE] node1 ph=6.97 NTU=209.2 TDS=404 T=20.2 F=13.3 | buffer=1 BURST
+[21:48:21] [LIVE] node1 ph=6.96 NTU=231.2 TDS=425 T=20.2 F=13.3 | buffer=1 BURST
+[21:48:22] [LIVE] node2 ph=7.38 NTU=2.9 TDS=149 T=20.3 F=10.6 | buffer=1
+[21:48:22] [LIVE] node3 ph=7.13 NTU=2.5 TDS=177 T=21.9 F=13.3 | buffer=1
+[21:48:23] [LIVE] node1 ph=6.95 NTU=255.0 TDS=447 T=20.2 F=13.1 | buffer=1 BURST
+[21:48:24] [LIVE] node1 ph=6.93 NTU=276.7 TDS=468 T=20.2 F=13.1 | buffer=1 BURST
+[21:48:25] [LIVE] node1 ph=6.90 NTU=299.6 TDS=491 T=20.2 F=12.9 | buffer=1 BURST
+[21:48:25] [LIVE] node1 ph=6.89 NTU=321.2 TDS=512 T=20.2 F=13.2 | buffer=1 BURST
+[21:48:26] [EVENT] intrusion on node3, peak 160 NTU
+[21:48:26] [LIVE] node1 ph=6.86 NTU=343.9 TDS=537 T=20.2 F=13.1 | buffer=1 BURST
+[21:48:27] [LIVE] node2 ph=7.38 NTU=2.9 TDS=149 T=20.4 F=10.6 | buffer=1
+[21:48:27] [LIVE] node3 ph=7.13 NTU=2.4 TDS=176 T=21.9 F=13.6 | buffer=1
+[21:48:28] [LIVE] node1 ph=6.84 NTU=368.3 TDS=558 T=20.2 F=12.9 | buffer=1 BURST
+[21:48:28] [LIVE] node1 ph=6.82 NTU=392.5 TDS=580 T=20.2 F=12.8 | buffer=1 BURST
+[21:48:29] [LIVE] node1 ph=6.79 NTU=413.8 TDS=601 T=20.2 F=12.8 | buffer=1 BURST
+[21:48:31] [LIVE] node1 ph=6.78 NTU=409.1 TDS=599 T=20.2 F=12.8 | buffer=1 BURST
+[21:48:32] [LIVE] node1 ph=6.75 NTU=407.5 TDS=599 T=20.2 F=12.7 | buffer=1 BURST
+[21:48:32] [LIVE] node2 ph=7.37 NTU=2.9 TDS=149 T=20.3 F=10.5 | buffer=1
+[21:48:32] [LIVE] node3 ph=7.11 NTU=45.6 TDS=222 T=21.9 F=16.1 | buffer=1 BURST
+[21:48:33] [LIVE] node1 ph=6.73 NTU=403.8 TDS=598 T=20.2 F=12.7 | buffer=1 BURST
+[21:48:33] [LIVE] node3 ph=7.10 NTU=53.9 TDS=230 T=21.9 F=16.2 | buffer=1 BURST
+[21:48:33] [LIVE] node1 ph=6.72 NTU=400.1 TDS=596 T=20.2 F=12.5 | buffer=1 BURST
+[21:48:34] [LIVE] node3 ph=7.10 NTU=62.7 TDS=238 T=21.9 F=15.9 | buffer=1 BURST
+[21:48:34] [LIVE] node1 ph=6.70 NTU=398.8 TDS=594 T=20.2 F=12.5 | buffer=1 BURST
+[21:48:35] [LIVE] node3 ph=7.09 NTU=72.0 TDS=247 T=21.9 F=16.1 | buffer=1 BURST
+[21:48:35] [LIVE] node1 ph=6.68 NTU=394.5 TDS=593 T=20.2 F=12.4 | buffer=1 BURST
+[21:48:36] [LIVE] node3 ph=7.08 NTU=81.1 TDS=255 T=21.9 F=16.0 | buffer=1 BURST
+[21:48:37] [LIVE] node1 ph=6.66 NTU=393.2 TDS=591 T=20.2 F=12.4 | buffer=1 BURST
+[21:48:37] [LIVE] node2 ph=7.37 NTU=3.0 TDS=150 T=20.4 F=10.6 | buffer=1
+[21:48:37] [LIVE] node3 ph=7.08 NTU=88.9 TDS=264 T=21.9 F=15.8 | buffer=1 BURST
+[21:48:38] [LIVE] node1 ph=6.65 NTU=392.5 TDS=589 T=20.2 F=12.4 | buffer=1 BURST
+[21:48:38] [LIVE] node3 ph=7.06 NTU=97.8 TDS=274 T=21.9 F=15.8 | buffer=1 BURST
+[21:48:38] [LIVE] node1 ph=6.64 NTU=390.0 TDS=589 T=20.2 F=12.4 | buffer=1 BURST
+[21:48:39] [LIVE] node3 ph=7.06 NTU=107.2 TDS=282 T=21.9 F=15.5 | buffer=1 BURST
+[21:48:39] [LIVE] node1 ph=6.63 NTU=386.3 TDS=587 T=20.2 F=12.3 | buffer=1 BURST
+[21:48:40] [LIVE] node3 ph=7.05 NTU=114.7 TDS=291 T=21.9 F=15.6 | buffer=1 BURST
+[21:48:40] [LIVE] node1 ph=6.62 NTU=383.6 TDS=586 T=20.2 F=12.1 | buffer=1 BURST
+[21:48:41] [LIVE] node3 ph=7.04 NTU=123.9 TDS=298 T=21.9 F=15.5 | buffer=1 BURST
+[21:48:41] [LIVE] node1 ph=6.62 NTU=383.6 TDS=586 T=20.2 F=12.0 | buffer=1 BURST
+[21:48:42] [LIVE] node2 ph=7.38 NTU=2.8 TDS=150 T=20.4 F=10.3 | buffer=1
+[21:48:42] [LIVE] node3 ph=7.02 NTU=132.6 TDS=306 T=21.9 F=15.4 | buffer=1 BURST
+[21:48:42] [LIVE] node1 ph=6.60 NTU=381.5 TDS=584 T=20.2 F=12.1 | buffer=1 BURST
+[21:48:43] [LIVE] node3 ph=7.02 NTU=141.2 TDS=316 T=21.9 F=15.1 | buffer=1 BURST
+[21:48:43] [LIVE] node1 ph=6.58 NTU=381.0 TDS=582 T=20.2 F=11.9 | buffer=1 BURST
+[21:48:44] [LIVE] node3 ph=7.00 NTU=151.1 TDS=326 T=21.9 F=15.1 | buffer=1 BURST
+[21:48:44] [LIVE] node1 ph=6.58 NTU=378.7 TDS=581 T=20.2 F=11.9 | buffer=1 BURST
+[21:48:45] [LIVE] node3 ph=7.00 NTU=159.4 TDS=333 T=21.9 F=15.1 | buffer=1 BURST
+[21:48:45] [LIVE] node1 ph=6.56 NTU=376.5 TDS=579 T=20.2 F=11.7 | buffer=1 BURST
+[21:48:46] [LIVE] node3 ph=6.97 NTU=158.1 TDS=333 T=21.9 F=15.0 | buffer=1 BURST
+[21:48:46] [LIVE] node1 ph=6.56 NTU=374.4 TDS=578 T=20.2 F=11.6 | buffer=1 BURST
+[21:48:47] [LIVE] node2 ph=7.37 NTU=3.1 TDS=150 T=20.4 F=10.5 | buffer=1
+[21:48:47] [LIVE] node3 ph=6.96 NTU=159.0 TDS=332 T=21.9 F=14.9 | buffer=1 BURST
+[21:48:47] [LIVE] node1 ph=6.55 NTU=372.1 TDS=575 T=20.2 F=11.8 | buffer=1 BURST
+[21:48:48] [LIVE] node3 ph=6.96 NTU=158.9 TDS=331 T=21.9 F=14.9 | buffer=1 BURST
+[21:48:49] [LIVE] node1 ph=6.55 NTU=370.3 TDS=574 T=20.2 F=11.6 | buffer=1 BURST
+[21:48:49] [LIVE] node3 ph=6.95 NTU=159.3 TDS=331 T=21.9 F=14.7 | buffer=1 BURST
+[21:48:49] [LIVE] node1 ph=6.54 NTU=369.3 TDS=574 T=20.2 F=11.8 | buffer=1 BURST
+[21:48:50] [LIVE] node3 ph=6.94 NTU=158.3 TDS=330 T=21.9 F=14.6 | buffer=1 BURST
+[21:48:50] [LIVE] node1 ph=6.53 NTU=368.6 TDS=570 T=20.2 F=11.9 | buffer=1 BURST
+[21:48:51] [LIVE] node3 ph=6.94 NTU=157.2 TDS=331 T=21.9 F=14.6 | buffer=1 BURST
+[21:48:52] [LIVE] node1 ph=6.52 NTU=365.9 TDS=569 T=20.2 F=11.9 | buffer=1 BURST
+[21:48:52] [LIVE] node2 ph=7.37 NTU=3.1 TDS=149 T=20.4 F=10.5 | buffer=1
+[21:48:52] [LIVE] node3 ph=6.94 NTU=156.4 TDS=329 T=22.0 F=14.6 | buffer=1 BURST
+[21:48:52] [LIVE] node1 ph=6.52 NTU=362.3 TDS=568 T=20.2 F=11.7 | buffer=1 BURST
+[21:48:53] [LIVE] node3 ph=6.92 NTU=155.0 TDS=330 T=22.0 F=14.5 | buffer=1 BURST
+[21:48:53] [LIVE] node1 ph=6.51 NTU=359.1 TDS=565 T=20.2 F=11.8 | buffer=1 BURST
+[21:48:54] [LIVE] node3 ph=6.91 NTU=154.6 TDS=329 T=21.9 F=14.3 | buffer=1 BURST
+[21:48:54] [LIVE] node1 ph=6.51 NTU=355.4 TDS=565 T=20.2 F=11.9 | buffer=1 BURST
+[21:48:55] [LIVE] node3 ph=6.89 NTU=153.7 TDS=329 T=21.9 F=14.4 | buffer=1 BURST
+[21:48:56] [LIVE] node1 ph=6.51 NTU=350.4 TDS=564 T=20.2 F=12.0 | buffer=1 BURST
+[21:48:56] [LIVE] node3 ph=6.91 NTU=153.4 TDS=329 T=21.9 F=14.4 | buffer=1 BURST
+[21:48:57] [LIVE] node1 ph=6.50 NTU=348.5 TDS=563 T=20.2 F=11.8 | buffer=1 BURST
+[21:48:57] [LIVE] node2 ph=7.37 NTU=3.3 TDS=150 T=20.4 F=10.6 | buffer=1
+[21:48:57] [LIVE] node3 ph=6.89 NTU=152.9 TDS=328 T=22.0 F=14.2 | buffer=1 BURST
+[21:48:58] [LIVE] node1 ph=6.49 NTU=345.4 TDS=561 T=20.2 F=11.8 | buffer=1 BURST
+[21:48:58] [LIVE] node3 ph=6.88 NTU=151.7 TDS=328 T=22.0 F=14.2 | buffer=1 BURST
+[21:48:58] [LIVE] node1 ph=6.49 NTU=346.0 TDS=560 T=20.2 F=11.7 | buffer=1 BURST
+[21:48:59] [LIVE] node3 ph=6.88 NTU=152.1 TDS=327 T=22.0 F=14.1 | buffer=1 BURST
+[21:49:00] [LIVE] node1 ph=6.48 NTU=343.2 TDS=558 T=20.2 F=11.8 | buffer=1 BURST
+[21:49:00] [LIVE] node3 ph=6.87 NTU=150.9 TDS=327 T=22.0 F=14.2 | buffer=1 BURST
+[21:49:00] [LIVE] node1 ph=6.48 NTU=339.3 TDS=556 T=20.3 F=11.8 | buffer=1 BURST
+[21:49:01] [LIVE] node3 ph=6.87 NTU=150.1 TDS=326 T=22.0 F=14.2 | buffer=1 BURST
+[21:49:01] [LIVE] node1 ph=6.47 NTU=338.0 TDS=554 T=20.2 F=11.7 | buffer=1 BURST
+[21:49:02] [LIVE] node2 ph=7.38 NTU=3.3 TDS=149 T=20.4 F=10.7 | buffer=1
+[21:49:02] [LIVE] node3 ph=6.86 NTU=150.2 TDS=326 T=22.0 F=14.0 | buffer=1 BURST
+[21:49:02] [LIVE] node1 ph=6.47 NTU=335.9 TDS=553 T=20.2 F=11.6 | buffer=1 BURST
+[21:49:03] [LIVE] node3 ph=6.86 NTU=149.3 TDS=325 T=22.0 F=14.2 | buffer=1 BURST
+[21:49:03] [LIVE] node1 ph=6.47 NTU=335.2 TDS=553 T=20.3 F=11.6 | buffer=1 BURST
+[21:49:04] [LIVE] node3 ph=6.84 NTU=149.5 TDS=326 T=22.0 F=14.1 | buffer=1 BURST
+[21:49:05] [LIVE] node1 ph=6.46 NTU=333.6 TDS=551 T=20.2 F=11.6 | buffer=1 BURST
+[21:49:05] [LIVE] node3 ph=6.84 NTU=149.5 TDS=324 T=22.0 F=14.2 | buffer=1 BURST
+[21:49:05] [LIVE] node1 ph=6.44 NTU=334.1 TDS=550 T=20.2 F=11.7 | buffer=1 BURST
+[21:49:06] [LIVE] node3 ph=6.84 NTU=148.5 TDS=325 T=22.0 F=13.9 | buffer=1 BURST
+[21:49:06] [LIVE] node1 ph=6.44 NTU=331.2 TDS=549 T=20.2 F=11.5 | buffer=1 BURST
+[21:49:07] [LIVE] node2 ph=7.38 NTU=3.1 TDS=151 T=20.5 F=10.7 | buffer=1
+[21:49:07] [LIVE] node3 ph=6.84 NTU=146.8 TDS=324 T=22.0 F=13.8 | buffer=1 BURST
+[21:49:07] [LIVE] node1 ph=6.44 NTU=329.6 TDS=548 T=20.2 F=11.7 | buffer=1 BURST
+[21:49:08] [LIVE] node3 ph=6.84 NTU=145.4 TDS=323 T=22.0 F=13.9 | buffer=1 BURST
+[21:49:08] [LIVE] node1 ph=6.44 NTU=327.0 TDS=547 T=20.2 F=11.3 | buffer=1 BURST
+[21:49:09] [LIVE] node3 ph=6.82 NTU=144.1 TDS=323 T=22.0 F=14.0 | buffer=1 BURST
+[21:49:10] [LIVE] node1 ph=6.44 NTU=324.4 TDS=546 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:10] [LIVE] node3 ph=6.82 NTU=143.6 TDS=322 T=22.0 F=13.9 | buffer=1 BURST
+[21:49:11] [LIVE] node1 ph=6.43 NTU=320.6 TDS=545 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:11] [LIVE] node3 ph=6.81 NTU=142.5 TDS=321 T=22.0 F=13.9 | buffer=1 BURST
+[21:49:11] [LIVE] node1 ph=6.43 NTU=319.5 TDS=545 T=20.2 F=11.3 | buffer=1 BURST
+[21:49:12] [LIVE] node2 ph=7.38 NTU=3.3 TDS=149 T=20.5 F=10.7 | buffer=1
+[21:49:12] [LIVE] node3 ph=6.81 NTU=142.0 TDS=321 T=22.0 F=13.7 | buffer=1 BURST
+[21:49:13] [LIVE] node1 ph=6.43 NTU=315.6 TDS=544 T=20.2 F=11.3 | buffer=1 BURST
+[21:49:13] [LIVE] node3 ph=6.81 NTU=141.8 TDS=319 T=22.0 F=13.6 | buffer=1 BURST
+[21:49:13] [LIVE] node1 ph=6.42 NTU=314.4 TDS=542 T=20.2 F=11.3 | buffer=1 BURST
+[21:49:14] [LIVE] node3 ph=6.81 NTU=141.9 TDS=321 T=22.0 F=13.7 | buffer=1 BURST
+[21:49:14] [LIVE] node1 ph=6.43 NTU=313.2 TDS=541 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:15] [LIVE] node3 ph=6.81 NTU=139.8 TDS=320 T=22.0 F=13.7 | buffer=1 BURST
+[21:49:15] [LIVE] node1 ph=6.41 NTU=312.0 TDS=540 T=20.2 F=11.3 | buffer=1 BURST
+[21:49:16] [LIVE] node3 ph=6.80 NTU=138.6 TDS=321 T=22.0 F=13.7 | buffer=1 BURST
+[21:49:16] [LIVE] node1 ph=6.42 NTU=308.3 TDS=539 T=20.2 F=11.2 | buffer=1 BURST
+[21:49:17] [LIVE] node2 ph=7.38 NTU=3.4 TDS=150 T=20.5 F=10.6 | buffer=1
+[21:49:17] [LIVE] node3 ph=6.80 NTU=137.9 TDS=320 T=22.0 F=13.8 | buffer=1 BURST
+[21:49:17] [LIVE] node1 ph=6.41 NTU=307.6 TDS=538 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:18] [LIVE] node3 ph=6.79 NTU=136.9 TDS=320 T=22.0 F=13.6 | buffer=1 BURST
+[21:49:19] [LIVE] node1 ph=6.42 NTU=305.2 TDS=537 T=20.2 F=11.4 | buffer=1 BURST
+[21:49:19] [LIVE] node3 ph=6.80 NTU=136.1 TDS=321 T=22.0 F=13.5 | buffer=1 BURST
+[21:49:19] [LIVE] node1 ph=6.41 NTU=304.0 TDS=535 T=20.2 F=11.3 | buffer=1 BURST
+[21:49:20] [LIVE] node3 ph=6.79 NTU=135.0 TDS=320 T=22.0 F=13.5 | buffer=1 BURST
+[21:49:20] [LIVE] node1 ph=6.40 NTU=302.0 TDS=535 T=20.2 F=11.4 | buffer=1 BURST
+[21:49:21] [LIVE] node3 ph=6.78 NTU=133.9 TDS=319 T=22.0 F=13.5 | buffer=1 BURST
+[21:49:22] [LIVE] node1 ph=6.40 NTU=302.7 TDS=534 T=20.3 F=11.5 | buffer=1 BURST
+[21:49:22] [LIVE] node2 ph=7.38 NTU=3.5 TDS=150 T=20.5 F=10.6 | buffer=1
+[21:49:22] [LIVE] node3 ph=6.79 NTU=132.8 TDS=318 T=22.0 F=13.4 | buffer=1 BURST
+[21:49:22] [LIVE] node1 ph=6.40 NTU=300.2 TDS=532 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:23] [LIVE] node3 ph=6.79 NTU=132.9 TDS=318 T=22.0 F=13.4 | buffer=1 BURST
+[21:49:24] [LIVE] node1 ph=6.39 NTU=298.3 TDS=532 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:24] [LIVE] node3 ph=6.78 NTU=132.8 TDS=316 T=22.0 F=13.3 | buffer=1 BURST
+[21:49:24] [LIVE] node1 ph=6.40 NTU=297.0 TDS=531 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:25] [LIVE] node3 ph=6.78 NTU=131.7 TDS=316 T=22.0 F=13.2 | buffer=1 BURST
+[21:49:25] [LIVE] node1 ph=6.39 NTU=293.6 TDS=530 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:26] [LIVE] node3 ph=6.78 NTU=130.6 TDS=316 T=22.0 F=13.5 | buffer=1 BURST
+[21:49:27] [LIVE] node1 ph=6.39 NTU=291.5 TDS=528 T=20.2 F=11.2 | buffer=1 BURST
+[21:49:27] [LIVE] node2 ph=7.39 NTU=3.6 TDS=150 T=20.5 F=10.3 | buffer=1
+[21:49:27] [LIVE] node3 ph=6.78 NTU=131.1 TDS=315 T=22.0 F=13.2 | buffer=1 BURST
+[21:49:28] [LIVE] node1 ph=6.39 NTU=289.7 TDS=527 T=20.2 F=11.2 | buffer=1 BURST
+[21:49:28] [LIVE] node3 ph=6.77 NTU=129.8 TDS=314 T=22.0 F=13.3 | buffer=1 BURST
+[21:49:28] [LIVE] node1 ph=6.39 NTU=288.5 TDS=527 T=20.2 F=11.3 | buffer=1 BURST
+[21:49:29] [LIVE] node3 ph=6.77 NTU=128.4 TDS=314 T=22.0 F=13.4 | buffer=1 BURST
+[21:49:29] [LIVE] node1 ph=6.37 NTU=286.5 TDS=525 T=20.2 F=11.3 | buffer=1 BURST
+[21:49:30] [LIVE] node3 ph=6.76 NTU=126.9 TDS=313 T=22.0 F=13.4 | buffer=1 BURST
+[21:49:31] [LIVE] node1 ph=6.38 NTU=287.1 TDS=524 T=20.2 F=11.2 | buffer=1 BURST
+[21:49:31] [LIVE] node3 ph=6.76 NTU=126.7 TDS=312 T=22.0 F=13.3 | buffer=1 BURST
+[21:49:31] [LIVE] node1 ph=6.36 NTU=287.8 TDS=523 T=20.2 F=11.2 | buffer=1 BURST
+[21:49:32] [LIVE] node2 ph=7.39 NTU=3.4 TDS=152 T=20.5 F=10.2 | buffer=1
+[21:49:32] [LIVE] node3 ph=6.75 NTU=125.8 TDS=312 T=22.0 F=13.3 | buffer=1 BURST
+[21:49:32] [LIVE] node1 ph=6.37 NTU=287.6 TDS=521 T=20.2 F=11.4 | buffer=1 BURST
+[21:49:33] [LIVE] node3 ph=6.76 NTU=125.4 TDS=312 T=22.0 F=13.4 | buffer=1 BURST
+[21:49:34] [LIVE] node1 ph=6.37 NTU=285.8 TDS=520 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:34] [LIVE] node3 ph=6.77 NTU=124.2 TDS=311 T=22.1 F=13.4 | buffer=1 BURST
+[21:49:34] [LIVE] node1 ph=6.37 NTU=284.8 TDS=519 T=20.2 F=11.1 | buffer=1 BURST
+[21:49:35] [LIVE] node3 ph=6.76 NTU=123.9 TDS=310 T=22.0 F=13.6 | buffer=1 BURST
+[21:49:35] [LIVE] node1 ph=6.37 NTU=285.5 TDS=518 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:36] [LIVE] node3 ph=6.76 NTU=123.3 TDS=309 T=22.0 F=13.5 | buffer=1 BURST
+[21:49:37] [LIVE] node1 ph=6.37 NTU=285.8 TDS=518 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:37] [LIVE] node2 ph=7.39 NTU=3.5 TDS=152 T=20.5 F=9.9 | buffer=1
+[21:49:37] [LIVE] node3 ph=6.76 NTU=122.8 TDS=310 T=22.0 F=13.7 | buffer=1 BURST
+[21:49:37] [LIVE] node1 ph=6.37 NTU=284.7 TDS=518 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:38] [LIVE] node3 ph=6.76 NTU=122.0 TDS=308 T=22.0 F=13.7 | buffer=1 BURST
+[21:49:38] [LIVE] node1 ph=6.36 NTU=282.2 TDS=516 T=20.3 F=11.4 | buffer=1 BURST
+[21:49:39] [LIVE] node3 ph=6.75 NTU=120.8 TDS=308 T=22.1 F=13.6 | buffer=1 BURST
+[21:49:39] [LIVE] node1 ph=6.37 NTU=281.8 TDS=515 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:40] [LIVE] node3 ph=6.75 NTU=120.7 TDS=307 T=22.1 F=13.5 | buffer=1 BURST
+[21:49:41] [LIVE] node1 ph=6.35 NTU=280.8 TDS=513 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:41] [LIVE] node3 ph=6.75 NTU=119.5 TDS=306 T=22.1 F=13.4 | buffer=1 BURST
+[21:49:41] [LIVE] node1 ph=6.36 NTU=279.1 TDS=512 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:42] [LIVE] node2 ph=7.39 NTU=3.6 TDS=152 T=20.5 F=10.0 | buffer=1
+[21:49:42] [LIVE] node3 ph=6.75 NTU=119.0 TDS=306 T=22.0 F=13.6 | buffer=1 BURST
+[21:49:43] [LIVE] node1 ph=6.36 NTU=277.2 TDS=511 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:43] [LIVE] node3 ph=6.75 NTU=117.8 TDS=306 T=22.0 F=13.4 | buffer=1 BURST
+[21:49:43] [LIVE] node1 ph=6.36 NTU=273.9 TDS=510 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:44] [LIVE] node3 ph=6.74 NTU=118.0 TDS=306 T=22.0 F=13.4 | buffer=1 BURST
+[21:49:44] [LIVE] node1 ph=6.35 NTU=270.5 TDS=508 T=20.3 F=11.2 | buffer=1 BURST
+[21:49:45] [LIVE] node3 ph=6.75 NTU=117.5 TDS=305 T=22.0 F=13.5 | buffer=1 BURST
+[21:49:46] [LIVE] node1 ph=6.36 NTU=267.5 TDS=507 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:46] [LIVE] node3 ph=6.73 NTU=117.3 TDS=306 T=22.1 F=13.4 | buffer=1 BURST
+[21:49:47] [LIVE] node1 ph=6.36 NTU=266.1 TDS=506 T=20.3 F=11.5 | buffer=1 BURST
+[21:49:47] [LIVE] node2 ph=7.39 NTU=3.2 TDS=150 T=20.5 F=9.9 | buffer=1
+[21:49:47] [LIVE] node3 ph=6.73 NTU=116.7 TDS=304 T=22.1 F=13.5 | buffer=1 BURST
+[21:49:47] [LIVE] node1 ph=6.36 NTU=265.0 TDS=506 T=20.3 F=11.4 | buffer=1 BURST
+[21:49:48] [LIVE] node3 ph=6.73 NTU=116.4 TDS=304 T=22.1 F=13.6 | buffer=1 BURST
+[21:49:48] [LIVE] node1 ph=6.36 NTU=262.7 TDS=505 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:49] [LIVE] node3 ph=6.72 NTU=115.0 TDS=304 T=22.1 F=13.6 | buffer=1 BURST
+[21:49:50] [LIVE] node1 ph=6.36 NTU=260.7 TDS=503 T=20.3 F=11.4 | buffer=1 BURST
+[21:49:50] [LIVE] node3 ph=6.72 NTU=114.8 TDS=303 T=22.1 F=13.6 | buffer=1 BURST
+[21:49:50] [LIVE] node1 ph=6.35 NTU=260.9 TDS=501 T=20.3 F=11.4 | buffer=1 BURST
+[21:49:51] [LIVE] node3 ph=6.72 NTU=113.8 TDS=303 T=22.1 F=13.6 | buffer=1 BURST
+[21:49:51] [LIVE] node1 ph=6.36 NTU=258.0 TDS=502 T=20.3 F=11.5 | buffer=1 BURST
+[21:49:52] [LIVE] node2 ph=7.39 NTU=3.2 TDS=151 T=20.5 F=9.8 | buffer=1
+[21:49:52] [LIVE] node3 ph=6.72 NTU=113.2 TDS=301 T=22.1 F=13.6 | buffer=1 BURST
+[21:49:52] [LIVE] node1 ph=6.36 NTU=256.1 TDS=500 T=20.3 F=11.1 | buffer=1 BURST
+[21:49:53] [LIVE] node3 ph=6.72 NTU=112.1 TDS=300 T=22.1 F=13.2 | buffer=1 BURST
+[21:49:53] [LIVE] node1 ph=6.36 NTU=253.4 TDS=500 T=20.3 F=11.5 | buffer=1 BURST
+[21:49:54] [LIVE] node3 ph=6.72 NTU=111.1 TDS=300 T=22.1 F=13.5 | buffer=1 BURST
+[21:49:55] [LIVE] node1 ph=6.35 NTU=254.1 TDS=498 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:55] [LIVE] node3 ph=6.72 NTU=110.9 TDS=299 T=22.1 F=13.4 | buffer=1 BURST
+[21:49:55] [LIVE] node1 ph=6.35 NTU=252.2 TDS=499 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:56] [LIVE] node3 ph=6.72 NTU=109.9 TDS=298 T=22.1 F=13.4 | buffer=1 BURST
+[21:49:56] [LIVE] node1 ph=6.35 NTU=252.1 TDS=497 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:57] [LIVE] node2 ph=7.39 NTU=3.2 TDS=151 T=20.5 F=10.0 | buffer=1
+[21:49:57] [LIVE] node3 ph=6.72 NTU=109.3 TDS=298 T=22.1 F=13.6 | buffer=1 BURST
+[21:49:58] [LIVE] node1 ph=6.35 NTU=251.4 TDS=496 T=20.3 F=11.3 | buffer=1 BURST
+[21:49:58] [LIVE] node3 ph=6.72 NTU=108.7 TDS=298 T=22.1 F=13.3 | buffer=1 BURST
+[21:49:58] [LIVE] node1 ph=6.35 NTU=249.2 TDS=493 T=20.3 F=11.4 | buffer=1 BURST
+[21:49:59] [LIVE] node3 ph=6.72 NTU=107.7 TDS=299 T=22.1 F=13.2 | buffer=1 BURST
+[21:49:59] [LIVE] node1 ph=6.34 NTU=248.4 TDS=492 T=20.3 F=11.4 | buffer=1 BURST
+[21:50:00] [LIVE] node3 ph=6.71 NTU=107.7 TDS=296 T=22.1 F=13.2 | buffer=1 BURST
+[21:50:00] [LIVE] node1 ph=6.34 NTU=247.2 TDS=490 T=20.3 F=11.4 | buffer=1 BURST
+[21:50:01] [LIVE] node3 ph=6.71 NTU=106.9 TDS=295 T=22.1 F=13.3 | buffer=1 BURST
+[21:50:01] [LIVE] node1 ph=6.34 NTU=246.2 TDS=490 T=20.3 F=11.4 | buffer=1 BURST
+[21:50:02] [LIVE] node2 ph=7.39 NTU=3.3 TDS=152 T=20.5 F=10.3 | buffer=1
+[21:50:02] [LIVE] node3 ph=6.72 NTU=105.1 TDS=295 T=22.1 F=13.1 | buffer=1 BURST
+[21:50:03] [LIVE] node1 ph=6.34 NTU=244.9 TDS=488 T=20.3 F=11.4 | buffer=1 BURST
+[21:50:03] [LIVE] node3 ph=6.71 NTU=105.2 TDS=296 T=22.1 F=13.1 | buffer=1 BURST
+[21:50:03] [LIVE] node1 ph=6.34 NTU=244.0 TDS=487 T=20.3 F=11.5 | buffer=1 BURST
+[21:50:04] [LIVE] node3 ph=6.71 NTU=104.1 TDS=294 T=22.1 F=13.1 | buffer=1 BURST
+[21:50:04] [LIVE] node1 ph=6.35 NTU=243.2 TDS=486 T=20.3 F=11.5 | buffer=1 BURST
+[21:50:05] [LIVE] node3 ph=6.73 NTU=103.5 TDS=294 T=22.1 F=13.2 | buffer=1 BURST
+[21:50:06] [LIVE] node1 ph=6.35 NTU=240.9 TDS=485 T=20.3 F=11.5 | buffer=1 BURST
+[21:50:06] [LIVE] node3 ph=6.71 NTU=102.5 TDS=293 T=22.1 F=13.1 | buffer=1 BURST
+[21:50:06] [LIVE] node1 ph=6.35 NTU=240.2 TDS=484 T=20.3 F=11.4 | buffer=1 BURST
+[21:50:07] [LIVE] node2 ph=7.38 NTU=3.5 TDS=153 T=20.6 F=10.3 | buffer=1
+[21:50:07] [LIVE] node3 ph=6.71 NTU=101.6 TDS=293 T=22.1 F=13.1 | buffer=1 BURST
+[21:50:07] [LIVE] node1 ph=6.35 NTU=238.0 TDS=483 T=20.3 F=11.3 | buffer=1 BURST
+[21:50:08] [LIVE] node3 ph=6.71 NTU=101.4 TDS=292 T=22.1 F=13.1 | buffer=1 BURST
+[21:50:08] [LIVE] node1 ph=6.34 NTU=235.3 TDS=481 T=20.3 F=11.4 | buffer=1 BURST
+[21:50:09] [LIVE] node3 ph=6.72 NTU=101.0 TDS=291 T=22.1 F=13.3 | buffer=1 BURST
+[21:50:09] [LIVE] node1 ph=6.34 NTU=233.6 TDS=481 T=20.3 F=11.2 | buffer=1 BURST
+[21:50:10] [LIVE] node3 ph=6.71 NTU=100.3 TDS=292 T=22.1 F=13.4 | buffer=1 BURST
+[21:50:10] [LIVE] node1 ph=6.34 NTU=231.3 TDS=482 T=20.3 F=11.3 | buffer=1 BURST
+[21:50:11] [LIVE] node3 ph=6.71 NTU=100.4 TDS=289 T=22.1 F=13.2 | buffer=1 BURST
+[21:50:12] [LIVE] node1 ph=6.34 NTU=229.5 TDS=481 T=20.3 F=11.2 | buffer=1 BURST
+[21:50:12] [LIVE] node2 ph=7.39 NTU=3.2 TDS=153 T=20.6 F=10.3 | buffer=1
+[21:50:12] [LIVE] node3 ph=6.70 NTU=99.3 TDS=289 T=22.1 F=13.4 | buffer=1 BURST
+[21:50:12] [LIVE] node1 ph=6.34 NTU=227.2 TDS=480 T=20.3 F=11.5 | buffer=1 BURST
+[21:50:13] [LIVE] node3 ph=6.71 NTU=99.0 TDS=289 T=22.1 F=13.3 | buffer=1 BURST
+[21:50:13] [LIVE] node1 ph=6.34 NTU=226.8 TDS=479 T=20.3 F=11.4 | buffer=1 BURST
+[21:50:14] [LIVE] node3 ph=6.72 NTU=97.9 TDS=287 T=22.1 F=13.3 | buffer=1 BURST
+[21:50:15] [LIVE] node1 ph=6.33 NTU=226.3 TDS=477 T=20.3 F=11.3 | buffer=1 BURST
+[21:50:15] [LIVE] node3 ph=6.71 NTU=98.1 TDS=287 T=22.1 F=13.3 | buffer=1 BURST
+[21:50:15] [LIVE] node1 ph=6.33 NTU=224.4 TDS=478 T=20.3 F=11.3 | buffer=1 BURST
+[21:50:16] [LIVE] node3 ph=6.71 NTU=97.4 TDS=286 T=22.1 F=13.2 | buffer=1 BURST
+[21:50:16] [LIVE] node1 ph=6.34 NTU=224.5 TDS=476 T=20.3 F=11.3 | buffer=1 BURST
+[21:50:17] [LIVE] node2 ph=7.38 NTU=3.1 TDS=153 T=20.6 F=10.3 | buffer=1
+[21:50:17] [LIVE] node3 ph=6.71 NTU=97.1 TDS=287 T=22.1 F=13.3 | buffer=1 BURST
+[21:50:17] [LIVE] node1 ph=6.34 NTU=223.0 TDS=475 T=20.3 F=11.2 | buffer=1 BURST
+[21:50:18] [LIVE] node3 ph=6.70 NTU=96.7 TDS=286 T=22.1 F=13.2 | buffer=1 BURST
+[21:50:18] [LIVE] node1 ph=6.34 NTU=221.1 TDS=473 T=20.3 F=11.3 | buffer=1 BURST
+[21:50:19] [LIVE] node3 ph=6.70 NTU=96.9 TDS=286 T=22.1 F=13.1 | buffer=1 BURST
+[21:50:20] [LIVE] node1 ph=6.35 NTU=219.0 TDS=473 T=20.3 F=11.2 | buffer=1 BURST
+[21:50:20] [LIVE] node3 ph=6.70 NTU=96.2 TDS=286 T=22.1 F=13.4 | buffer=1 BURST
+[21:50:20] [LIVE] node1 ph=6.35 NTU=218.1 TDS=472 T=20.3 F=11.0 | buffer=1 BURST
+[21:50:21] [LIVE] node3 ph=6.70 NTU=96.0 TDS=286 T=22.1 F=13.4 | buffer=1 BURST
+[21:50:21] [LIVE] node1 ph=6.35 NTU=216.9 TDS=470 T=20.3 F=11.2 | buffer=1 BURST
+[21:50:22] [LIVE] node2 ph=7.38 NTU=3.1 TDS=154 T=20.6 F=10.5 | buffer=1
+[21:50:22] [LIVE] node3 ph=6.70 NTU=95.5 TDS=285 T=22.1 F=13.3 | buffer=1 BURST
+[21:50:23] [LIVE] node1 ph=6.35 NTU=216.0 TDS=471 T=20.3 F=11.1 | buffer=1 BURST
+[21:50:23] [LIVE] node3 ph=6.70 NTU=95.1 TDS=286 T=22.1 F=13.6 | buffer=1 BURST
+[21:50:23] [LIVE] node1 ph=6.34 NTU=217.3 TDS=469 T=20.4 F=11.2 | buffer=1 BURST
+[21:50:24] [LIVE] node3 ph=6.70 NTU=94.6 TDS=286 T=22.1 F=13.5 | buffer=1 BURST
+[21:50:24] [LIVE] node1 ph=6.35 NTU=216.9 TDS=468 T=20.3 F=11.1 | buffer=1 BURST
+[21:50:25] [LIVE] node3 ph=6.70 NTU=94.1 TDS=286 T=22.1 F=13.4 | buffer=1 BURST
+[21:50:26] [LIVE] node1 ph=6.35 NTU=215.5 TDS=468 T=20.4 F=11.1 | buffer=1 BURST
+[21:50:26] [LIVE] node3 ph=6.70 NTU=93.5 TDS=285 T=22.2 F=13.4 | buffer=1 BURST
+[21:50:26] [LIVE] node1 ph=6.34 NTU=213.1 TDS=469 T=20.4 F=11.2 | buffer=1 BURST
+[21:50:27] [LIVE] node2 ph=7.39 NTU=3.1 TDS=153 T=20.6 F=10.3 | buffer=1
+[21:50:27] [LIVE] node3 ph=6.71 NTU=93.2 TDS=283 T=22.1 F=13.5 | buffer=1 BURST
+[21:50:27] [LIVE] node1 ph=6.35 NTU=211.5 TDS=467 T=20.3 F=11.2 | buffer=1 BURST
+[21:50:28] [LIVE] node3 ph=6.70 NTU=92.7 TDS=283 T=22.1 F=13.5 | buffer=1 BURST
+[21:50:29] [LIVE] node1 ph=6.35 NTU=209.7 TDS=465 T=20.4 F=11.2 | buffer=1 BURST
+[21:50:29] [LIVE] node3 ph=6.70 NTU=92.9 TDS=282 T=22.1 F=13.4 | buffer=1 BURST
+[21:50:29] [LIVE] node1 ph=6.35 NTU=208.1 TDS=466 T=20.4 F=11.3 | buffer=1 BURST
+[21:50:30] [LIVE] node3 ph=6.70 NTU=93.2 TDS=283 T=22.2 F=13.4 | buffer=1 BURST
+[21:50:30] [LIVE] node1 ph=6.34 NTU=204.9 TDS=464 T=20.4 F=11.3 | buffer=1 BURST
+[21:50:31] [LIVE] node3 ph=6.70 NTU=93.0 TDS=281 T=22.2 F=13.3 | buffer=1 BURST
+[21:50:32] [OUTAGE] node1 link down, buffer=0
+[21:50:32] [OUTAGE] node2 link down, buffer=0
+[21:50:33] [OUTAGE] node3 link down, buffer=0
+[21:50:33] [OUTAGE] node1 ph=6.35 NTU=204.0 TDS=464 T=20.4 F=11.3 | buffer=1 BURST
+[21:50:33] [OUTAGE] node2 ph=7.39 NTU=3.1 TDS=154 T=20.6 F=10.3 | buffer=1
+[21:50:33] [OUTAGE] node3 ph=6.71 NTU=92.0 TDS=280 T=22.2 F=13.4 | buffer=1 BURST
+[21:50:33] [OUTAGE] node1 ph=6.35 NTU=201.8 TDS=461 T=20.4 F=11.2 | buffer=2 BURST
+[21:50:33] [OUTAGE] node3 ph=6.71 NTU=91.5 TDS=280 T=22.2 F=13.5 | buffer=2 BURST
+[21:50:34] [OUTAGE] node1 ph=6.35 NTU=202.7 TDS=461 T=20.4 F=11.0 | buffer=3 BURST
+[21:50:34] [OUTAGE] node3 ph=6.71 NTU=90.1 TDS=279 T=22.1 F=13.6 | buffer=3 BURST
+[21:50:35] [OUTAGE] node1 ph=6.34 NTU=201.5 TDS=460 T=20.4 F=11.1 | buffer=4 BURST
+[21:50:35] [OUTAGE] node3 ph=6.70 NTU=89.4 TDS=279 T=22.2 F=13.6 | buffer=4 BURST
+[21:50:36] [OUTAGE] node1 ph=6.35 NTU=201.1 TDS=459 T=20.4 F=11.1 | buffer=5 BURST
+[21:50:36] [OUTAGE] node3 ph=6.71 NTU=89.1 TDS=280 T=22.2 F=13.6 | buffer=5 BURST
+[21:50:37] [OUTAGE] node1 ph=6.34 NTU=200.4 TDS=458 T=20.4 F=11.2 | buffer=6 BURST
+[21:50:37] [OUTAGE] node2 ph=7.40 NTU=3.1 TDS=155 T=20.6 F=10.3 | buffer=2
+[21:50:37] [OUTAGE] node3 ph=6.71 NTU=89.0 TDS=279 T=22.2 F=13.8 | buffer=6 BURST
+[21:50:37] [OUTAGE] node1 ph=6.34 NTU=198.6 TDS=456 T=20.4 F=11.3 | buffer=7 BURST
+[21:50:37] [OUTAGE] node3 ph=6.71 NTU=88.7 TDS=278 T=22.2 F=13.7 | buffer=7 BURST
+[21:50:38] [OUTAGE] node1 ph=6.34 NTU=197.6 TDS=456 T=20.4 F=11.1 | buffer=8 BURST
+[21:50:38] [OUTAGE] node3 ph=6.70 NTU=88.7 TDS=278 T=22.2 F=13.7 | buffer=8 BURST
+[21:50:39] [OUTAGE] node1 ph=6.34 NTU=196.2 TDS=454 T=20.4 F=11.3 | buffer=9 BURST
+[21:50:39] [OUTAGE] node3 ph=6.70 NTU=88.3 TDS=276 T=22.2 F=13.7 | buffer=9 BURST
+[21:50:40] [OUTAGE] node1 ph=6.35 NTU=194.8 TDS=455 T=20.4 F=11.2 | buffer=10 BURST
+[21:50:40] [OUTAGE] node3 ph=6.70 NTU=88.4 TDS=278 T=22.2 F=13.6 | buffer=10 BURST
+[21:50:41] [OUTAGE] node1 ph=6.34 NTU=193.7 TDS=455 T=20.4 F=11.2 | buffer=11 BURST
+[21:50:41] [OUTAGE] node2 ph=7.41 NTU=3.0 TDS=154 T=20.6 F=10.0 | buffer=3
+[21:50:41] [OUTAGE] node3 ph=6.71 NTU=86.8 TDS=278 T=22.2 F=13.5 | buffer=11 BURST
+[21:50:42] [OUTAGE] node1 ph=6.34 NTU=191.2 TDS=452 T=20.4 F=11.3 | buffer=12 BURST
+[21:50:42] [OUTAGE] node3 ph=6.70 NTU=85.9 TDS=277 T=22.2 F=13.5 | buffer=12 BURST
+[21:50:43] [OUTAGE] node1 ph=6.34 NTU=191.3 TDS=453 T=20.4 F=11.2 | buffer=13 BURST
+[21:50:43] [OUTAGE] node3 ph=6.70 NTU=85.8 TDS=276 T=22.2 F=13.4 | buffer=13 BURST
+[21:50:44] [OUTAGE] node1 ph=6.34 NTU=190.6 TDS=451 T=20.4 F=11.0 | buffer=14 BURST
+[21:50:44] [OUTAGE] node3 ph=6.70 NTU=85.0 TDS=274 T=22.2 F=13.6 | buffer=14 BURST
+[21:50:45] [OUTAGE] node1 ph=6.35 NTU=189.4 TDS=451 T=20.4 F=10.9 | buffer=15 BURST
+[21:50:45] [OUTAGE] node3 ph=6.70 NTU=84.8 TDS=275 T=22.2 F=13.6 | buffer=15 BURST
+[21:50:46] [OUTAGE] node1 ph=6.34 NTU=189.6 TDS=450 T=20.4 F=10.9 | buffer=16 BURST
+[21:50:46] [OUTAGE] node2 ph=7.41 NTU=3.2 TDS=154 T=20.6 F=10.1 | buffer=4
+[21:50:46] [OUTAGE] node3 ph=6.70 NTU=84.3 TDS=275 T=22.2 F=13.7 | buffer=16 BURST
+[21:50:47] [OUTAGE] node1 ph=6.33 NTU=187.7 TDS=450 T=20.4 F=11.1 | buffer=17 BURST
+[21:50:47] [OUTAGE] node3 ph=6.69 NTU=83.7 TDS=274 T=22.2 F=13.5 | buffer=17 BURST
+[21:50:48] [OUTAGE] node1 ph=6.34 NTU=184.7 TDS=449 T=20.4 F=11.0 | buffer=18 BURST
+[21:50:48] [OUTAGE] node3 ph=6.70 NTU=82.8 TDS=273 T=22.2 F=13.7 | buffer=18 BURST
+[21:50:49] [OUTAGE] node1 ph=6.34 NTU=184.0 TDS=448 T=20.4 F=11.0 | buffer=19 BURST
+[21:50:49] [OUTAGE] node3 ph=6.69 NTU=82.1 TDS=274 T=22.2 F=13.6 | buffer=19 BURST
+[21:50:51] [OUTAGE] node1 ph=6.34 NTU=182.4 TDS=447 T=20.4 F=11.0 | buffer=20 BURST
+[21:50:51] [OUTAGE] node3 ph=6.69 NTU=81.6 TDS=273 T=22.2 F=13.6 | buffer=20 BURST
+[21:50:52] [OUTAGE] node1 ph=6.35 NTU=181.4 TDS=447 T=20.4 F=11.0 | buffer=21 BURST
+[21:50:52] [OUTAGE] node2 ph=7.42 NTU=3.4 TDS=152 T=20.6 F=10.3 | buffer=5
+[21:50:52] [OUTAGE] node3 ph=6.69 NTU=81.4 TDS=272 T=22.2 F=13.6 | buffer=21 BURST
+[21:50:53] [OUTAGE] node1 ph=6.34 NTU=180.1 TDS=447 T=20.4 F=11.1 | buffer=22 BURST
+[21:50:53] [OUTAGE] node3 ph=6.69 NTU=81.1 TDS=273 T=22.2 F=13.5 | buffer=22 BURST
+[21:50:54] [OUTAGE] node1 ph=6.34 NTU=178.9 TDS=445 T=20.5 F=11.2 | buffer=23 BURST
+[21:50:54] [OUTAGE] node3 ph=6.69 NTU=80.6 TDS=272 T=22.2 F=13.6 | buffer=23 BURST
+[21:50:55] [OUTAGE] node1 ph=6.34 NTU=177.3 TDS=445 T=20.5 F=11.2 | buffer=24 BURST
+[21:50:55] [OUTAGE] node3 ph=6.70 NTU=80.0 TDS=271 T=22.2 F=13.5 | buffer=24 BURST
+[21:50:56] [OUTAGE] node1 ph=6.34 NTU=176.4 TDS=445 T=20.4 F=11.1 | buffer=25 BURST
+[21:50:56] [OUTAGE] node3 ph=6.70 NTU=79.7 TDS=271 T=22.2 F=13.6 | buffer=25 BURST
+[21:50:57] [OUTAGE] node1 ph=6.34 NTU=176.1 TDS=445 T=20.4 F=11.2 | buffer=26 BURST
+[21:50:57] [OUTAGE] node2 ph=7.42 NTU=3.5 TDS=155 T=20.6 F=10.3 | buffer=6
+[21:50:57] [OUTAGE] node3 ph=6.70 NTU=78.9 TDS=270 T=22.2 F=13.4 | buffer=26 BURST
+[21:50:58] [OUTAGE] node1 ph=6.35 NTU=175.4 TDS=444 T=20.4 F=11.0 | buffer=27 BURST
+[21:50:58] [OUTAGE] node3 ph=6.70 NTU=78.3 TDS=270 T=22.2 F=13.5 | buffer=27 BURST
+[21:50:58] [OUTAGE] node1 ph=6.34 NTU=175.8 TDS=442 T=20.4 F=11.0 | buffer=28 BURST
+[21:50:58] [OUTAGE] node3 ph=6.70 NTU=78.2 TDS=270 T=22.2 F=13.5 | buffer=28 BURST
+[21:50:59] [OUTAGE] node1 ph=6.34 NTU=175.4 TDS=443 T=20.5 F=10.9 | buffer=29 BURST
+[21:50:59] [OUTAGE] node3 ph=6.71 NTU=77.6 TDS=270 T=22.2 F=13.5 | buffer=29 BURST
+[21:51:00] [OUTAGE] node1 ph=6.35 NTU=174.7 TDS=442 T=20.5 F=11.1 | buffer=30 BURST
+[21:51:00] [OUTAGE] node3 ph=6.69 NTU=77.0 TDS=270 T=22.2 F=13.6 | buffer=30 BURST
+[21:51:01] [OUTAGE] node1 ph=6.35 NTU=173.9 TDS=441 T=20.5 F=11.1 | buffer=31 BURST
+[21:51:01] [OUTAGE] node2 ph=7.43 NTU=3.5 TDS=155 T=20.6 F=9.9 | buffer=7
+[21:51:01] [OUTAGE] node3 ph=6.70 NTU=76.2 TDS=268 T=22.2 F=13.5 | buffer=31 BURST
+[21:51:02] [OUTAGE] node1 ph=6.34 NTU=173.3 TDS=441 T=20.5 F=11.2 | buffer=32 BURST
+[21:51:02] [OUTAGE] node3 ph=6.68 NTU=75.2 TDS=268 T=22.2 F=13.5 | buffer=32 BURST
+[21:51:03] [OUTAGE] node1 ph=6.35 NTU=172.3 TDS=439 T=20.5 F=11.2 | buffer=33 BURST
+[21:51:03] [OUTAGE] node3 ph=6.69 NTU=74.5 TDS=267 T=22.2 F=13.4 | buffer=33 BURST
+[21:51:04] [OUTAGE] node1 ph=6.35 NTU=170.4 TDS=438 T=20.5 F=11.2 | buffer=34 BURST
+[21:51:04] [OUTAGE] node3 ph=6.70 NTU=74.8 TDS=268 T=22.2 F=13.4 | buffer=34 BURST
+[21:51:06] [OUTAGE] node1 ph=6.35 NTU=168.8 TDS=439 T=20.5 F=10.9 | buffer=35 BURST
+[21:51:06] [OUTAGE] node3 ph=6.69 NTU=74.7 TDS=267 T=22.2 F=13.5 | buffer=35 BURST
+[21:51:06] [OUTAGE] node1 ph=6.36 NTU=166.5 TDS=437 T=20.5 F=11.1 | buffer=36 BURST
+[21:51:06] [OUTAGE] node2 ph=7.42 NTU=3.1 TDS=155 T=20.7 F=10.1 | buffer=8
+[21:51:06] [OUTAGE] node3 ph=6.70 NTU=73.6 TDS=267 T=22.2 F=13.3 | buffer=36 BURST
+[21:51:07] [OUTAGE] node1 ph=6.35 NTU=165.5 TDS=436 T=20.5 F=11.1 | buffer=37 BURST
+[21:51:07] [OUTAGE] node3 ph=6.69 NTU=72.8 TDS=266 T=22.2 F=13.5 | buffer=37 BURST
+[21:51:08] [OUTAGE] node1 ph=6.37 NTU=164.8 TDS=436 T=20.5 F=11.3 | buffer=38 BURST
+[21:51:08] [OUTAGE] node3 ph=6.69 NTU=72.3 TDS=266 T=22.2 F=13.3 | buffer=38 BURST
+[21:51:09] [OUTAGE] node1 ph=6.35 NTU=164.1 TDS=435 T=20.5 F=11.1 | buffer=39 BURST
+[21:51:09] [OUTAGE] node3 ph=6.69 NTU=72.3 TDS=267 T=22.2 F=13.4 | buffer=39 BURST
+[21:51:10] [OUTAGE] node1 ph=6.35 NTU=164.1 TDS=433 T=20.5 F=11.2 | buffer=40 BURST
+[21:51:10] [OUTAGE] node3 ph=6.70 NTU=72.0 TDS=266 T=22.2 F=13.4 | buffer=40 BURST
+[21:51:11] [OUTAGE] node1 ph=6.35 NTU=162.9 TDS=433 T=20.5 F=11.3 | buffer=41 BURST
+[21:51:11] [OUTAGE] node2 ph=7.42 NTU=3.2 TDS=155 T=20.7 F=10.1 | buffer=9
+[21:51:11] [OUTAGE] node3 ph=6.69 NTU=72.6 TDS=265 T=22.2 F=13.4 | buffer=41 BURST
+[21:51:12] [OUTAGE] node1 ph=6.36 NTU=160.7 TDS=433 T=20.5 F=11.3 | buffer=42 BURST
+[21:51:12] [OUTAGE] node3 ph=6.70 NTU=72.2 TDS=265 T=22.2 F=13.4 | buffer=42 BURST
+[21:51:13] [OUTAGE] node1 ph=6.34 NTU=159.4 TDS=431 T=20.5 F=11.4 | buffer=43 BURST
+[21:51:13] [OUTAGE] node3 ph=6.70 NTU=72.6 TDS=265 T=22.2 F=13.3 | buffer=43 BURST
+[21:51:14] [OUTAGE] node1 ph=6.35 NTU=158.7 TDS=431 T=20.5 F=11.4 | buffer=44 BURST
+[21:51:14] [OUTAGE] node3 ph=6.70 NTU=72.5 TDS=265 T=22.2 F=13.3 | buffer=44 BURST
+[21:51:15] [OUTAGE] node1 ph=6.37 NTU=156.5 TDS=429 T=20.5 F=11.4 | buffer=45 BURST
+[21:51:15] [OUTAGE] node3 ph=6.69 NTU=72.1 TDS=264 T=22.2 F=13.2 | buffer=45 BURST
+[21:51:16] [OUTAGE] node1 ph=6.37 NTU=155.0 TDS=429 T=20.5 F=11.3 | buffer=46 BURST
+[21:51:16] [OUTAGE] node2 ph=7.42 NTU=3.2 TDS=155 T=20.7 F=10.1 | buffer=10
+[21:51:16] [OUTAGE] node3 ph=6.69 NTU=72.1 TDS=264 T=22.2 F=13.3 | buffer=46 BURST
+[21:51:17] [OUTAGE] node1 ph=6.37 NTU=153.5 TDS=429 T=20.5 F=11.3 | buffer=47 BURST
+[21:51:17] [OUTAGE] node3 ph=6.69 NTU=71.7 TDS=264 T=22.2 F=13.3 | buffer=47 BURST
+[21:51:18] [OUTAGE] node1 ph=6.36 NTU=154.0 TDS=427 T=20.5 F=11.4 | buffer=48 BURST
+[21:51:18] [OUTAGE] node3 ph=6.71 NTU=71.4 TDS=263 T=22.2 F=13.2 | buffer=48 BURST
+[21:51:19] [OUTAGE] node1 ph=6.37 NTU=154.2 TDS=425 T=20.5 F=11.2 | buffer=49 BURST
+[21:51:19] [OUTAGE] node3 ph=6.70 NTU=70.5 TDS=264 T=22.2 F=13.2 | buffer=49 BURST
+[21:51:20] [OUTAGE] node1 ph=6.37 NTU=152.9 TDS=424 T=20.5 F=11.2 | buffer=50 BURST
+[21:51:20] [OUTAGE] node3 ph=6.71 NTU=69.7 TDS=263 T=22.2 F=13.3 | buffer=50 BURST
+[21:51:22] [OUTAGE] node1 ph=6.37 NTU=151.9 TDS=424 T=20.5 F=11.4 | buffer=51 BURST
+[21:51:22] [OUTAGE] node2 ph=7.43 NTU=3.0 TDS=155 T=20.7 F=9.9 | buffer=11
+[21:51:22] [OUTAGE] node3 ph=6.70 NTU=69.0 TDS=262 T=22.2 F=13.3 | buffer=51 BURST
+[21:51:23] [OUTAGE] node1 ph=6.38 NTU=151.1 TDS=423 T=20.5 F=11.4 | buffer=52 BURST
+[21:51:23] [OUTAGE] node3 ph=6.70 NTU=69.0 TDS=263 T=22.2 F=13.4 | buffer=52 BURST
+[21:51:24] [OUTAGE] node1 ph=6.36 NTU=150.6 TDS=423 T=20.5 F=11.5 | buffer=53 BURST
+[21:51:24] [OUTAGE] node3 ph=6.71 NTU=68.4 TDS=261 T=22.2 F=13.3 | buffer=53 BURST
+[21:51:24] [OUTAGE] node1 ph=6.37 NTU=150.1 TDS=422 T=20.5 F=11.5 | buffer=54 BURST
+[21:51:24] [OUTAGE] node3 ph=6.70 NTU=67.9 TDS=262 T=22.2 F=13.1 | buffer=54 BURST
+[21:51:25] [OUTAGE] node1 ph=6.37 NTU=148.6 TDS=420 T=20.5 F=11.2 | buffer=55 BURST
+[21:51:25] [OUTAGE] node3 ph=6.71 NTU=68.0 TDS=262 T=22.2 F=13.4 | buffer=55 BURST
+[21:51:26] [OUTAGE] node1 ph=6.38 NTU=147.3 TDS=420 T=20.5 F=11.3 | buffer=56 BURST
+[21:51:26] [OUTAGE] node2 ph=7.40 NTU=3.0 TDS=155 T=20.7 F=10.1 | buffer=12
+[21:51:26] [OUTAGE] node3 ph=6.71 NTU=68.0 TDS=262 T=22.2 F=13.3 | buffer=56 BURST
+[21:51:27] [OUTAGE] node1 ph=6.37 NTU=147.5 TDS=418 T=20.5 F=11.2 | buffer=57 BURST
+[21:51:27] [OUTAGE] node3 ph=6.71 NTU=66.8 TDS=262 T=22.2 F=13.3 | buffer=57 BURST
+[21:51:28] [OUTAGE] node1 ph=6.37 NTU=146.8 TDS=419 T=20.5 F=11.3 | buffer=58 BURST
+[21:51:28] [OUTAGE] node3 ph=6.71 NTU=66.6 TDS=261 T=22.2 F=13.4 | buffer=58 BURST
+[21:51:29] [OUTAGE] node1 ph=6.37 NTU=146.7 TDS=418 T=20.5 F=11.1 | buffer=59 BURST
+[21:51:29] [OUTAGE] node3 ph=6.71 NTU=66.3 TDS=260 T=22.2 F=13.5 | buffer=59 BURST
+[21:51:30] [OUTAGE] node1 ph=6.37 NTU=145.9 TDS=417 T=20.5 F=11.5 | buffer=60 BURST
+[21:51:30] [OUTAGE] node3 ph=6.71 NTU=65.8 TDS=261 T=22.2 F=13.3 | buffer=60 BURST
+[21:51:31] [OUTAGE] node1 ph=6.37 NTU=145.4 TDS=416 T=20.5 F=11.3 | buffer=61 BURST
+[21:51:31] [OUTAGE] node2 ph=7.41 NTU=3.0 TDS=155 T=20.7 F=10.3 | buffer=13
+[21:51:31] [OUTAGE] node3 ph=6.72 NTU=66.0 TDS=260 T=22.2 F=13.3 | buffer=61 BURST
+[21:51:32] [OUTAGE] node1 ph=6.37 NTU=144.8 TDS=416 T=20.5 F=11.3 | buffer=62 BURST
+[21:51:32] [OUTAGE] node3 ph=6.72 NTU=65.2 TDS=260 T=22.2 F=13.3 | buffer=62 BURST
+[21:51:33] [OUTAGE] node1 ph=6.37 NTU=143.9 TDS=415 T=20.5 F=11.6 | buffer=63 BURST
+[21:51:33] [OUTAGE] node3 ph=6.72 NTU=65.1 TDS=259 T=22.3 F=13.4 | buffer=63 BURST
+[21:51:34] [OUTAGE] node1 ph=6.37 NTU=143.9 TDS=413 T=20.5 F=11.5 | buffer=64 BURST
+[21:51:34] [OUTAGE] node3 ph=6.72 NTU=64.7 TDS=260 T=22.2 F=13.4 | buffer=64 BURST
+[21:51:35] [OUTAGE] node1 ph=6.38 NTU=143.6 TDS=412 T=20.5 F=11.5 | buffer=65 BURST
+[21:51:35] [OUTAGE] node3 ph=6.73 NTU=64.5 TDS=258 T=22.2 F=13.4 | buffer=65 BURST
+[21:51:37] [OUTAGE] node1 ph=6.38 NTU=142.9 TDS=410 T=20.5 F=11.6 | buffer=66 BURST
+[21:51:37] [OUTAGE] node2 ph=7.42 NTU=2.9 TDS=154 T=20.7 F=10.1 | buffer=14
+[21:51:37] [OUTAGE] node3 ph=6.73 NTU=63.9 TDS=258 T=22.2 F=13.4 | buffer=66 BURST
+[21:51:38] [OUTAGE] node1 ph=6.38 NTU=142.2 TDS=410 T=20.5 F=11.6 | buffer=67 BURST
+[21:51:38] [OUTAGE] node3 ph=6.71 NTU=63.8 TDS=259 T=22.3 F=13.4 | buffer=67 BURST
+[21:51:39] [OUTAGE] node1 ph=6.38 NTU=142.5 TDS=409 T=20.5 F=11.6 | buffer=68 BURST
+[21:51:39] [OUTAGE] node3 ph=6.71 NTU=63.1 TDS=258 T=22.3 F=13.4 | buffer=68 BURST
+[21:51:40] [OUTAGE] node1 ph=6.38 NTU=141.1 TDS=409 T=20.5 F=11.5 | buffer=69 BURST
+[21:51:40] [OUTAGE] node3 ph=6.72 NTU=62.8 TDS=258 T=22.3 F=13.3 | buffer=69 BURST
+[21:51:41] [OUTAGE] node1 ph=6.39 NTU=140.7 TDS=408 T=20.5 F=11.7 | buffer=70 BURST
+[21:51:41] [OUTAGE] node3 ph=6.73 NTU=62.6 TDS=257 T=22.3 F=13.4 | buffer=70 BURST
+[21:51:42] [OUTAGE] node1 ph=6.38 NTU=140.7 TDS=409 T=20.5 F=11.6 | buffer=71 BURST
+[21:51:42] [OUTAGE] node2 ph=7.42 NTU=3.0 TDS=154 T=20.7 F=10.1 | buffer=15
+[21:51:42] [OUTAGE] node3 ph=6.72 NTU=61.8 TDS=257 T=22.2 F=13.5 | buffer=71 BURST
+[21:51:43] [OUTAGE] node1 ph=6.39 NTU=140.9 TDS=406 T=20.5 F=11.5 | buffer=72 BURST
+[21:51:43] [OUTAGE] node3 ph=6.71 NTU=61.3 TDS=258 T=22.3 F=13.3 | buffer=72 BURST
+[21:51:43] [OUTAGE] node1 ph=6.39 NTU=141.1 TDS=406 T=20.5 F=11.7 | buffer=73 BURST
+[21:51:43] [OUTAGE] node3 ph=6.72 NTU=60.4 TDS=258 T=22.3 F=13.4 | buffer=73 BURST
+[21:51:44] [OUTAGE] node1 ph=6.38 NTU=139.6 TDS=405 T=20.5 F=11.7 | buffer=74 BURST
+[21:51:44] [OUTAGE] node3 ph=6.73 NTU=60.0 TDS=257 T=22.3 F=13.1 | buffer=74 BURST
+[21:51:45] [OUTAGE] node1 ph=6.40 NTU=139.2 TDS=405 T=20.5 F=11.9 | buffer=75 BURST
+[21:51:45] [OUTAGE] node3 ph=6.73 NTU=59.8 TDS=257 T=22.3 F=13.4 | buffer=75 BURST
+[21:51:46] [OUTAGE] node1 ph=6.40 NTU=138.2 TDS=403 T=20.5 F=11.9 | buffer=76 BURST
+[21:51:46] [OUTAGE] node2 ph=7.41 NTU=3.3 TDS=155 T=20.7 F=10.3 | buffer=16
+[21:51:46] [OUTAGE] node3 ph=6.72 NTU=59.8 TDS=257 T=22.3 F=13.3 | buffer=76 BURST
+[21:51:47] [OUTAGE] node1 ph=6.39 NTU=137.8 TDS=402 T=20.5 F=11.6 | buffer=77 BURST
+[21:51:47] [OUTAGE] node3 ph=6.72 NTU=59.6 TDS=255 T=22.3 F=13.3 | buffer=77 BURST
+[21:51:48] [OUTAGE] node1 ph=6.39 NTU=137.2 TDS=402 T=20.5 F=11.9 | buffer=78 BURST
+[21:51:48] [OUTAGE] node3 ph=6.72 NTU=59.3 TDS=255 T=22.3 F=13.3 | buffer=78 BURST
+[21:51:49] [OUTAGE] node1 ph=6.39 NTU=136.8 TDS=402 T=20.5 F=11.8 | buffer=79 BURST
+[21:51:49] [OUTAGE] node3 ph=6.71 NTU=59.2 TDS=256 T=22.3 F=13.6 | buffer=79 BURST
+[21:51:50] [OUTAGE] node1 ph=6.39 NTU=135.6 TDS=401 T=20.5 F=11.7 | buffer=80 BURST
+[21:51:50] [OUTAGE] node3 ph=6.72 NTU=58.4 TDS=255 T=22.3 F=13.4 | buffer=80 BURST
+[21:51:51] [OUTAGE] node1 ph=6.39 NTU=134.8 TDS=400 T=20.5 F=11.6 | buffer=81 BURST
+[21:51:51] [OUTAGE] node2 ph=7.40 NTU=3.5 TDS=154 T=20.8 F=10.2 | buffer=17
+[21:51:51] [OUTAGE] node3 ph=6.72 NTU=58.1 TDS=255 T=22.3 F=13.4 | buffer=81 BURST
+[21:51:52] [OUTAGE] node1 ph=6.40 NTU=134.4 TDS=399 T=20.5 F=11.6 | buffer=82 BURST
+[21:51:52] [OUTAGE] node3 ph=6.73 NTU=57.6 TDS=255 T=22.3 F=13.3 | buffer=82 BURST
+[21:51:53] [OUTAGE] node1 ph=6.40 NTU=133.9 TDS=399 T=20.5 F=11.6 | buffer=83 BURST
+[21:51:53] [OUTAGE] node3 ph=6.72 NTU=57.0 TDS=255 T=22.3 F=13.4 | buffer=83 BURST
+[21:51:54] [OUTAGE] node1 ph=6.40 NTU=133.6 TDS=396 T=20.6 F=11.8 | buffer=84 BURST
+[21:51:54] [OUTAGE] node3 ph=6.72 NTU=56.8 TDS=253 T=22.3 F=13.3 | buffer=84 BURST
+[21:51:55] [OUTAGE] node1 ph=6.39 NTU=133.7 TDS=397 T=20.5 F=11.7 | buffer=85 BURST
+[21:51:55] [OUTAGE] node3 ph=6.72 NTU=56.8 TDS=254 T=22.3 F=13.3 | buffer=85 BURST
+[21:51:56] [OUTAGE] node1 ph=6.40 NTU=132.4 TDS=396 T=20.6 F=11.8 | buffer=86 BURST
+[21:51:56] [OUTAGE] node2 ph=7.41 NTU=3.2 TDS=153 T=20.8 F=10.0 | buffer=18
+[21:51:56] [OUTAGE] node3 ph=6.72 NTU=56.7 TDS=253 T=22.3 F=13.3 | buffer=86 BURST
+[21:51:57] [OUTAGE] node1 ph=6.40 NTU=131.6 TDS=395 T=20.6 F=11.6 | buffer=87 BURST
+[21:51:57] [OUTAGE] node3 ph=6.72 NTU=56.7 TDS=253 T=22.3 F=13.1 | buffer=87 BURST
+[21:51:58] [OUTAGE] node1 ph=6.40 NTU=129.8 TDS=394 T=20.5 F=11.7 | buffer=88 BURST
+[21:51:58] [OUTAGE] node3 ph=6.72 NTU=56.7 TDS=253 T=22.3 F=13.3 | buffer=88 BURST
+[21:51:59] [OUTAGE] node1 ph=6.40 NTU=129.4 TDS=393 T=20.6 F=11.8 | buffer=89 BURST
+[21:51:59] [OUTAGE] node3 ph=6.72 NTU=56.5 TDS=251 T=22.3 F=13.3 | buffer=89 BURST
+[21:52:01] [OUTAGE] node1 ph=6.40 NTU=129.6 TDS=393 T=20.6 F=11.8 | buffer=90 BURST
+[21:52:01] [OUTAGE] node3 ph=6.73 NTU=56.1 TDS=251 T=22.3 F=13.4 | buffer=90 BURST
+[21:52:02] [OUTAGE] node1 ph=6.41 NTU=128.8 TDS=392 T=20.6 F=11.8 | buffer=91 BURST
+[21:52:02] [OUTAGE] node2 ph=7.41 NTU=3.1 TDS=152 T=20.8 F=10.1 | buffer=19
+[21:52:02] [OUTAGE] node3 ph=6.73 NTU=55.8 TDS=250 T=22.3 F=13.4 | buffer=91 BURST
+[21:52:03] [OUTAGE] node1 ph=6.42 NTU=128.7 TDS=392 T=20.6 F=12.0 | buffer=92 BURST
+[21:52:03] [OUTAGE] node3 ph=6.73 NTU=55.6 TDS=251 T=22.3 F=13.2 | buffer=92 BURST
+[21:52:04] [OUTAGE] node1 ph=6.41 NTU=129.0 TDS=390 T=20.5 F=11.9 | buffer=93 BURST
+[21:52:04] [OUTAGE] node3 ph=6.72 NTU=55.5 TDS=252 T=22.3 F=13.5 | buffer=93 BURST
+[21:52:05] [OUTAGE] node1 ph=6.41 NTU=128.3 TDS=390 T=20.6 F=11.9 | buffer=94 BURST
+[21:52:05] [OUTAGE] node3 ph=6.73 NTU=55.8 TDS=251 T=22.3 F=13.5 | buffer=94 BURST
+[21:52:06] [OUTAGE] node1 ph=6.42 NTU=128.0 TDS=390 T=20.6 F=11.8 | buffer=95 BURST
+[21:52:06] [OUTAGE] node3 ph=6.73 NTU=55.3 TDS=251 T=22.3 F=13.3 | buffer=95 BURST
+[21:52:06] [OUTAGE] node1 ph=6.41 NTU=127.7 TDS=389 T=20.6 F=11.7 | buffer=96 BURST
+[21:52:06] [OUTAGE] node2 ph=7.40 NTU=3.0 TDS=155 T=20.8 F=9.9 | buffer=20
+[21:52:06] [OUTAGE] node3 ph=6.73 NTU=54.6 TDS=250 T=22.3 F=13.3 | buffer=96 BURST
+[21:52:07] [OUTAGE] node1 ph=6.42 NTU=126.3 TDS=387 T=20.6 F=11.7 | buffer=97 BURST
+[21:52:07] [OUTAGE] node3 ph=6.72 NTU=54.0 TDS=250 T=22.3 F=13.2 | buffer=97 BURST
+[21:52:08] [OUTAGE] node1 ph=6.42 NTU=124.9 TDS=388 T=20.6 F=11.7 | buffer=98 BURST
+[21:52:08] [OUTAGE] node3 ph=6.73 NTU=53.9 TDS=250 T=22.3 F=13.3 | buffer=98 BURST
+[21:52:09] [OUTAGE] node1 ph=6.41 NTU=123.9 TDS=387 T=20.6 F=11.7 | buffer=99 BURST
+[21:52:09] [OUTAGE] node3 ph=6.72 NTU=53.5 TDS=249 T=22.4 F=13.2 | buffer=99 BURST
+[21:52:10] [OUTAGE] node1 ph=6.42 NTU=122.6 TDS=388 T=20.6 F=11.7 | buffer=100 BURST
+[21:52:10] [OUTAGE] node3 ph=6.73 NTU=53.1 TDS=249 T=22.3 F=13.2 | buffer=100 BURST
+[21:52:11] [OUTAGE] node1 ph=6.41 NTU=122.2 TDS=386 T=20.6 F=11.5 | buffer=101 BURST
+[21:52:11] [OUTAGE] node2 ph=7.41 NTU=3.1 TDS=153 T=20.8 F=9.6 | buffer=21
+[21:52:11] [OUTAGE] node3 ph=6.72 NTU=52.9 TDS=249 T=22.4 F=13.2 | buffer=101 BURST
+[21:52:12] [OUTAGE] node1 ph=6.41 NTU=120.2 TDS=386 T=20.6 F=11.7 | buffer=102 BURST
+[21:52:12] [OUTAGE] node3 ph=6.72 NTU=52.7 TDS=248 T=22.4 F=13.3 | buffer=102 BURST
+[21:52:13] [OUTAGE] node1 ph=6.41 NTU=118.5 TDS=385 T=20.6 F=11.6 | buffer=103 BURST
+[21:52:13] [OUTAGE] node3 ph=6.73 NTU=52.3 TDS=247 T=22.3 F=13.2 | buffer=103 BURST
+[21:52:14] [OUTAGE] node1 ph=6.42 NTU=116.8 TDS=384 T=20.6 F=11.4 | buffer=104 BURST
+[21:52:14] [OUTAGE] node3 ph=6.73 NTU=52.3 TDS=247 T=22.4 F=13.2 | buffer=104 BURST
+[21:52:15] [OUTAGE] node1 ph=6.41 NTU=116.2 TDS=384 T=20.6 F=11.4 | buffer=105 BURST
+[21:52:15] [OUTAGE] node3 ph=6.73 NTU=51.9 TDS=248 T=22.3 F=13.2 | buffer=105 BURST
+[21:52:16] [OUTAGE] node1 ph=6.42 NTU=115.5 TDS=384 T=20.6 F=11.4 | buffer=106 BURST
+[21:52:16] [OUTAGE] node2 ph=7.41 NTU=3.0 TDS=154 T=20.8 F=10.0 | buffer=22
+[21:52:16] [OUTAGE] node3 ph=6.73 NTU=51.5 TDS=248 T=22.4 F=13.1 | buffer=106 BURST
+[21:52:17] [OUTAGE] node1 ph=6.41 NTU=114.8 TDS=384 T=20.6 F=11.4 | buffer=107 BURST
+[21:52:17] [OUTAGE] node3 ph=6.73 NTU=51.2 TDS=248 T=22.3 F=13.0 | buffer=107 BURST
+[21:52:18] [OUTAGE] node1 ph=6.41 NTU=114.0 TDS=383 T=20.6 F=11.3 | buffer=108 BURST
+[21:52:18] [OUTAGE] node3 ph=6.73 NTU=51.2 TDS=248 T=22.4 F=13.0 | buffer=108 BURST
+[21:52:19] [OUTAGE] node1 ph=6.42 NTU=113.1 TDS=382 T=20.6 F=11.3 | buffer=109 BURST
+[21:52:19] [OUTAGE] node3 ph=6.72 NTU=50.9 TDS=248 T=22.4 F=13.3 | buffer=109 BURST
+[21:52:20] [OUTAGE] node1 ph=6.42 NTU=112.1 TDS=381 T=20.6 F=11.3 | buffer=110 BURST
+[21:52:20] [OUTAGE] node3 ph=6.73 NTU=50.5 TDS=247 T=22.4 F=13.0 | buffer=110 BURST
+[21:52:21] [OUTAGE] node1 ph=6.42 NTU=111.7 TDS=381 T=20.6 F=11.1 | buffer=111 BURST
+[21:52:21] [OUTAGE] node2 ph=7.41 NTU=2.8 TDS=156 T=20.8 F=9.8 | buffer=23
+[21:52:21] [OUTAGE] node3 ph=6.73 NTU=49.9 TDS=247 T=22.4 F=13.1 | buffer=111 BURST
+[21:52:22] [OUTAGE] node1 ph=6.41 NTU=110.9 TDS=381 T=20.6 F=11.2 | buffer=112 BURST
+[21:52:22] [OUTAGE] node3 ph=6.73 NTU=49.7 TDS=246 T=22.4 F=13.3 | buffer=112 BURST
+[21:52:23] [OUTAGE] node1 ph=6.43 NTU=110.6 TDS=380 T=20.6 F=11.2 | buffer=113 BURST
+[21:52:23] [OUTAGE] node3 ph=6.73 NTU=49.6 TDS=247 T=22.4 F=13.2 | buffer=113 BURST
+[21:52:24] [OUTAGE] node1 ph=6.43 NTU=109.9 TDS=381 T=20.6 F=11.2 | buffer=114 BURST
+[21:52:24] [OUTAGE] node3 ph=6.73 NTU=49.2 TDS=247 T=22.4 F=13.3 | buffer=114 BURST
+[21:52:26] [OUTAGE] node1 ph=6.43 NTU=109.4 TDS=379 T=20.6 F=11.2 | buffer=115 BURST
+[21:52:26] [OUTAGE] node3 ph=6.72 NTU=49.0 TDS=245 T=22.4 F=13.4 | buffer=115 BURST
+[21:52:27] [OUTAGE] node1 ph=6.43 NTU=108.8 TDS=378 T=20.6 F=11.1 | buffer=116 BURST
+[21:52:27] [OUTAGE] node2 ph=7.41 NTU=3.1 TDS=157 T=20.8 F=9.9 | buffer=24
+[21:52:27] [OUTAGE] node3 ph=6.73 NTU=48.9 TDS=245 T=22.4 F=13.2 | buffer=116 BURST
+[21:52:28] [OUTAGE] node1 ph=6.42 NTU=109.3 TDS=378 T=20.6 F=11.3 | buffer=117 BURST
+[21:52:28] [OUTAGE] node3 ph=6.73 NTU=48.8 TDS=245 T=22.4 F=13.5 | buffer=117 BURST
+[21:52:29] [OUTAGE] node1 ph=6.42 NTU=109.6 TDS=375 T=20.6 F=11.1 | buffer=118 BURST
+[21:52:29] [OUTAGE] node3 ph=6.72 NTU=48.5 TDS=245 T=22.4 F=13.1 | buffer=118 BURST
+[21:52:29] [OUTAGE] node1 ph=6.42 NTU=109.5 TDS=377 T=20.6 F=11.0 | buffer=119 BURST
+[21:52:29] [OUTAGE] node3 ph=6.72 NTU=48.1 TDS=246 T=22.4 F=13.3 | buffer=119 BURST
+[21:52:30] [OUTAGE] node1 ph=6.42 NTU=108.1 TDS=376 T=20.6 F=11.2 | buffer=120 BURST
+[21:52:30] [OUTAGE] node3 ph=6.73 NTU=48.2 TDS=245 T=22.4 F=13.3 | buffer=120 BURST
+[21:52:31] [RECONNECTING] node1 outage ended
+[21:52:31] [RECONNECTING] node2 outage ended
+[21:52:31] [RECONNECTING] node3 outage ended
+[21:52:31] [OFFLINE] node1 ph=6.43 NTU=107.6 TDS=376 T=20.6 F=11.2 | buffer=121 BURST
+[21:52:32] [ONLINE] node1 connected
+[21:52:32] [FLUSHING] node1 0/121 batch=2
+[21:52:32] [OFFLINE] node2 ph=7.40 NTU=3.0 TDS=153 T=20.8 F=9.9 | buffer=25
+[21:52:33] [ONLINE] node2 connected
+[21:52:33] [FLUSHING] node2 0/25 batch=2
+[21:52:33] [OFFLINE] node3 ph=6.72 NTU=47.8 TDS=245 T=22.4 F=13.5 | buffer=121 BURST
+[21:52:34] [ONLINE] node3 connected
+[21:52:34] [FLUSHING] node3 0/121 batch=2
+[21:52:34] [LIVE] node1 ph=6.43 NTU=107.7 TDS=375 T=20.6 F=11.0 | buffer=120 BURST
+[21:52:34] [LIVE] node1 ph=6.43 NTU=107.3 TDS=374 T=20.6 F=11.0 | buffer=121 BURST
+[21:52:34] [FLUSHING] node1 2/121 batch=2
+[21:52:34] [FLUSHING] node2 2/25 batch=2
+[21:52:35] [LIVE] node3 ph=6.72 NTU=47.6 TDS=246 T=22.4 F=13.2 | buffer=120 BURST
+[21:52:35] [LIVE] node3 ph=6.71 NTU=47.7 TDS=244 T=22.4 F=13.2 | buffer=121 BURST
+[21:52:35] [LIVE] node1 ph=6.43 NTU=106.0 TDS=373 T=20.6 F=11.4 | buffer=120 BURST
+[21:52:35] [LIVE] node3 ph=6.72 NTU=47.1 TDS=243 T=22.4 F=13.2 | buffer=122 BURST
+[21:52:35] [FLUSHING] node3 2/121 batch=2
+[21:52:35] [FLUSHING] node1 4/123 batch=2
+[21:52:35] [FLUSHING] node2 4/25 batch=2
+[21:52:36] [LIVE] node1 ph=6.43 NTU=105.1 TDS=373 T=20.6 F=11.0 | buffer=119 BURST
+[21:52:36] [LIVE] node3 ph=6.72 NTU=46.8 TDS=244 T=22.4 F=13.3 | buffer=121 BURST
+[21:52:36] [FLUSHING] node3 4/124 batch=2
+[21:52:36] [LIVE] node1 ph=6.44 NTU=105.8 TDS=373 T=20.6 F=11.1 | buffer=120 BURST
+[21:52:36] [FLUSHING] node1 6/124 batch=2
+[21:52:37] [LIVE] node2 ph=7.40 NTU=3.0 TDS=155 T=20.8 F=10.0 | buffer=20
+[21:52:37] [FLUSHING] node2 6/25 batch=2
+[21:52:37] [LIVE] node3 ph=6.71 NTU=46.7 TDS=244 T=22.4 F=13.2 | buffer=120 BURST
+[21:52:37] [FLUSHING] node3 6/125 batch=2
+[21:52:38] [LIVE] node1 ph=6.44 NTU=105.1 TDS=373 T=20.6 F=11.3 | buffer=119 BURST
+[21:52:38] [FLUSHING] node1 8/126 batch=2
+[21:52:38] [FLUSHING] node2 8/26 batch=2
+[21:52:38] [LIVE] node3 ph=6.71 NTU=46.5 TDS=245 T=22.4 F=13.3 | buffer=119 BURST
+[21:52:38] [FLUSHING] node3 8/126 batch=2
+[21:52:39] [LIVE] node1 ph=6.44 NTU=103.8 TDS=372 T=20.6 F=11.1 | buffer=118 BURST
+[21:52:39] [FLUSHING] node1 10/127 batch=2
+[21:52:39] [FLUSHING] node2 10/26 batch=2
+[21:52:39] [LIVE] node3 ph=6.72 NTU=46.3 TDS=244 T=22.4 F=13.4 | buffer=118 BURST
+[21:52:39] [LIVE] node1 ph=6.44 NTU=103.1 TDS=372 T=20.6 F=11.2 | buffer=117 BURST
+[21:52:39] [LIVE] node3 ph=6.72 NTU=45.9 TDS=243 T=22.4 F=13.1 | buffer=119 BURST
+[21:52:39] [FLUSHING] node3 10/127 batch=2
+[21:52:40] [FLUSHING] node1 12/128 batch=2
+[21:52:40] [FLUSHING] node2 12/26 batch=2
+[21:52:40] [LIVE] node1 ph=6.44 NTU=102.9 TDS=370 T=20.6 F=11.2 | buffer=116 BURST
+[21:52:40] [LIVE] node3 ph=6.72 NTU=44.9 TDS=244 T=22.4 F=13.3 | buffer=118 BURST
+[21:52:40] [FLUSHING] node3 12/129 batch=2
+[21:52:41] [FLUSHING] node1 14/129 batch=2
+[21:52:41] [FLUSHING] node2 14/26 batch=2
+[21:52:41] [LIVE] node1 ph=6.44 NTU=102.4 TDS=369 T=20.6 F=11.2 | buffer=115 BURST
+[21:52:41] [LIVE] node2 ph=7.39 NTU=3.0 TDS=156 T=20.8 F=10.0 | buffer=11
+[21:52:41] [LIVE] node3 ph=6.72 NTU=45.0 TDS=242 T=22.4 F=13.1 | buffer=117 BURST
+[21:52:42] [FLUSHING] node3 14/130 batch=2
+[21:52:42] [FLUSHING] node1 16/130 batch=2
+[21:52:42] [FLUSHING] node2 16/26 batch=2
+[21:52:42] [LIVE] node1 ph=6.45 NTU=101.3 TDS=369 T=20.6 F=11.0 | buffer=114 BURST
+[21:52:42] [LIVE] node3 ph=6.73 NTU=44.7 TDS=242 T=22.4 F=13.3 | buffer=116 BURST
+[21:52:43] [FLUSHING] node3 16/131 batch=2
+[21:52:43] [FLUSHING] node1 18/131 batch=2
+[21:52:43] [FLUSHING] node2 18/27 batch=2
+[21:52:44] [LIVE] node1 ph=6.44 NTU=99.6 TDS=370 T=20.6 F=11.1 | buffer=113 BURST
+[21:52:44] [LIVE] node3 ph=6.72 NTU=44.5 TDS=242 T=22.4 F=13.1 | buffer=115 BURST
+[21:52:44] [FLUSHING] node3 18/132 batch=2
+[21:52:44] [FLUSHING] node1 20/132 batch=2
+[21:52:44] [FLUSHING] node2 20/27 batch=2
+[21:52:45] [LIVE] node1 ph=6.45 NTU=99.2 TDS=368 T=20.6 F=11.4 | buffer=112 BURST
+[21:52:45] [LIVE] node3 ph=6.72 NTU=44.2 TDS=241 T=22.4 F=13.2 | buffer=114 BURST
+[21:52:45] [FLUSHING] node3 20/133 batch=2
+[21:52:45] [FLUSHING] node1 22/133 batch=2
+[21:52:45] [FLUSHING] node2 22/27 batch=2
+[21:52:46] [LIVE] node1 ph=6.45 NTU=97.9 TDS=368 T=20.6 F=11.2 | buffer=111 BURST
+[21:52:46] [LIVE] node3 ph=6.72 NTU=43.9 TDS=240 T=22.4 F=13.2 | buffer=113 BURST
+[21:52:46] [FLUSHING] node3 22/134 batch=2
+[21:52:46] [LIVE] node1 ph=6.44 NTU=97.8 TDS=367 T=20.6 F=11.1 | buffer=112 BURST
+[21:52:46] [FLUSHING] node1 24/134 batch=2
+[21:52:47] [LIVE] node2 ph=7.39 NTU=3.1 TDS=158 T=20.8 F=10.0 | buffer=4
+[21:52:47] [FLUSHING] node2 24/27 batch=2
+[21:52:47] [LIVE] node3 ph=6.72 NTU=44.3 TDS=240 T=22.4 F=13.1 | buffer=112 BURST
+[21:52:47] [FLUSHING] node3 24/135 batch=2
+[21:52:48] [LIVE] node1 ph=6.45 NTU=97.9 TDS=366 T=20.6 F=11.1 | buffer=111 BURST
+[21:52:48] [FLUSHING] node1 26/136 batch=2
+[21:52:48] [FLUSHING] node2 26/28 batch=2
+[21:52:48] [FLUSHED] node2 28 rows in 15.0s = 1.9 rows/s, buffer empty
+[21:52:48] [LIVE] node3 ph=6.73 NTU=43.6 TDS=242 T=22.4 F=13.2 | buffer=111 BURST
+[21:52:48] [FLUSHING] node3 26/136 batch=2
+[21:52:49] [LIVE] node1 ph=6.46 NTU=97.4 TDS=366 T=20.6 F=11.2 | buffer=110 BURST
+[21:52:49] [FLUSHING] node1 28/137 batch=2
+[21:52:49] [LIVE] node3 ph=6.73 NTU=43.0 TDS=241 T=22.4 F=13.1 | buffer=110 BURST
+[21:52:49] [FLUSHING] node3 28/137 batch=2
+[21:52:50] [LIVE] node1 ph=6.45 NTU=96.9 TDS=365 T=20.7 F=11.4 | buffer=109 BURST
+[21:52:50] [FLUSHING] node1 30/138 batch=2
+[21:52:50] [LIVE] node3 ph=6.73 NTU=42.9 TDS=240 T=22.4 F=13.3 | buffer=109 BURST
+[21:52:50] [FLUSHING] node3 30/138 batch=2
+[21:52:51] [LIVE] node1 ph=6.45 NTU=96.3 TDS=364 T=20.6 F=11.3 | buffer=108 BURST
+[21:52:51] [FLUSHING] node1 32/139 batch=2
+[21:52:51] [LIVE] node3 ph=6.74 NTU=43.2 TDS=240 T=22.4 F=13.2 | buffer=108 BURST
+[21:52:51] [FLUSHING] node3 32/139 batch=2
+[21:52:51] [LIVE] node1 ph=6.45 NTU=95.7 TDS=364 T=20.6 F=11.3 | buffer=107 BURST
+[21:52:51] [FLUSHING] node1 34/140 batch=2
+[21:52:52] [LIVE] node2 ph=7.39 NTU=3.1 TDS=159 T=20.8 F=9.9 | buffer=1
+[21:52:52] [LIVE] node3 ph=6.73 NTU=43.1 TDS=241 T=22.4 F=13.3 | buffer=107 BURST
+[21:52:52] [FLUSHING] node3 34/140 batch=2
+[21:52:53] [LIVE] node1 ph=6.45 NTU=94.8 TDS=364 T=20.7 F=10.9 | buffer=106 BURST
+[21:52:53] [FLUSHING] node1 36/141 batch=2
+[21:52:53] [LIVE] node3 ph=6.74 NTU=42.7 TDS=240 T=22.4 F=13.2 | buffer=106 BURST
+[21:52:53] [FLUSHING] node3 36/141 batch=2
+[21:52:54] [LIVE] node1 ph=6.45 NTU=93.9 TDS=363 T=20.7 F=11.0 | buffer=105 BURST
+[21:52:54] [FLUSHING] node1 38/142 batch=2
+[21:52:54] [LIVE] node3 ph=6.74 NTU=42.8 TDS=239 T=22.4 F=13.2 | buffer=105 BURST
+[21:52:54] [FLUSHING] node3 38/142 batch=2
+[21:52:55] [LIVE] node1 ph=6.46 NTU=93.1 TDS=362 T=20.6 F=10.8 | buffer=104 BURST
+[21:52:55] [FLUSHING] node1 40/143 batch=2
+[21:52:55] [LIVE] node3 ph=6.74 NTU=42.6 TDS=238 T=22.4 F=13.2 | buffer=104 BURST
+[21:52:55] [FLUSHING] node3 40/143 batch=2
+[21:52:55] [LIVE] node1 ph=6.47 NTU=93.3 TDS=361 T=20.7 F=10.7 | buffer=103 BURST
+[21:52:55] [FLUSHING] node1 42/144 batch=2
+[21:52:56] [LIVE] node3 ph=6.74 NTU=42.5 TDS=238 T=22.4 F=13.1 | buffer=103 BURST
+[21:52:56] [FLUSHING] node3 42/144 batch=2
+[21:52:57] [LIVE] node1 ph=6.46 NTU=93.6 TDS=362 T=20.6 F=10.9 | buffer=102 BURST
+[21:52:57] [FLUSHING] node1 44/145 batch=2
+[21:52:57] [LIVE] node2 ph=7.39 NTU=3.0 TDS=159 T=20.8 F=10.0 | buffer=1
+[21:52:57] [LIVE] node3 ph=6.75 NTU=41.9 TDS=239 T=22.4 F=13.2 | buffer=102 BURST
+[21:52:57] [FLUSHING] node3 44/145 batch=2
+[21:52:58] [LIVE] node1 ph=6.46 NTU=92.9 TDS=361 T=20.7 F=10.9 | buffer=101 BURST
+[21:52:58] [FLUSHING] node1 46/146 batch=2
+[21:52:58] [LIVE] node3 ph=6.74 NTU=41.4 TDS=237 T=22.4 F=13.0 | buffer=101 BURST
+[21:52:58] [LIVE] node1 ph=6.46 NTU=92.7 TDS=361 T=20.7 F=10.9 | buffer=100 BURST
+[21:52:58] [LIVE] node3 ph=6.75 NTU=40.9 TDS=238 T=22.5 F=13.3 | buffer=102 BURST
+[21:52:58] [FLUSHING] node3 46/146 batch=2
+[21:52:59] [FLUSHING] node1 48/147 batch=2
+[21:52:59] [LIVE] node1 ph=6.46 NTU=92.1 TDS=361 T=20.6 F=11.0 | buffer=99 BURST
+[21:52:59] [LIVE] node3 ph=6.75 NTU=40.8 TDS=238 T=22.5 F=13.2 | buffer=101 BURST
+[21:53:00] [FLUSHING] node3 48/148 batch=2
+[21:53:00] [FLUSHING] node1 50/148 batch=2
+[21:53:00] [LIVE] node1 ph=6.46 NTU=91.6 TDS=360 T=20.7 F=10.9 | buffer=98 BURST
+[21:53:00] [LIVE] node3 ph=6.74 NTU=40.6 TDS=238 T=22.5 F=13.2 | buffer=100 BURST
+[21:53:01] [FLUSHING] node3 50/149 batch=2
+[21:53:01] [FLUSHING] node1 52/149 batch=2
+[21:53:02] [LIVE] node1 ph=6.47 NTU=91.6 TDS=360 T=20.7 F=11.1 | buffer=97 BURST
+[21:53:02] [LIVE] node2 ph=7.39 NTU=3.2 TDS=158 T=20.8 F=10.2 | buffer=1
+[21:53:02] [LIVE] node3 ph=6.75 NTU=40.8 TDS=238 T=22.5 F=13.3 | buffer=99 BURST
+[21:53:02] [FLUSHING] node3 52/150 batch=2
+[21:53:02] [FLUSHING] node1 54/150 batch=2
+[21:53:03] [LIVE] node1 ph=6.46 NTU=91.6 TDS=359 T=20.7 F=11.2 | buffer=96 BURST
+[21:53:03] [LIVE] node3 ph=6.75 NTU=40.2 TDS=238 T=22.5 F=13.4 | buffer=98 BURST
+[21:53:03] [FLUSHING] node3 54/151 batch=2
+[21:53:03] [LIVE] node1 ph=6.46 NTU=91.4 TDS=357 T=20.6 F=10.9 | buffer=97 BURST
+[21:53:03] [FLUSHING] node1 56/151 batch=2
+[21:53:04] [LIVE] node3 ph=6.75 NTU=39.7 TDS=238 T=22.5 F=13.2 | buffer=97
+[21:53:04] [FLUSHING] node3 56/152 batch=2
+[21:53:05] [LIVE] node1 ph=6.47 NTU=91.2 TDS=359 T=20.7 F=10.9 | buffer=96 BURST
+[21:53:05] [FLUSHING] node1 58/153 batch=2
+[21:53:05] [FLUSHING] node3 58/153 batch=2
+[21:53:06] [LIVE] node1 ph=6.46 NTU=91.0 TDS=359 T=20.7 F=11.0 | buffer=95 BURST
+[21:53:06] [FLUSHING] node1 60/154 batch=2
+[21:53:06] [FLUSHING] node3 60/153 batch=2
+[21:53:07] [LIVE] node1 ph=6.46 NTU=90.1 TDS=358 T=20.7 F=11.1 | buffer=94 BURST
+[21:53:07] [FLUSHING] node1 62/155 batch=2
+[21:53:07] [LIVE] node2 ph=7.39 NTU=3.2 TDS=156 T=20.8 F=10.0 | buffer=1
+[21:53:07] [LIVE] node1 ph=6.47 NTU=89.9 TDS=357 T=20.7 F=10.9 | buffer=93 BURST
+[21:53:07] [FLUSHING] node3 62/153 batch=2
+[21:53:08] [FLUSHING] node1 64/156 batch=2
+[21:53:09] [LIVE] node1 ph=6.47 NTU=88.6 TDS=356 T=20.7 F=11.2 | buffer=92 BURST
+[21:53:09] [LIVE] node3 ph=6.76 NTU=38.3 TDS=237 T=22.5 F=13.4 | buffer=90
+[21:53:09] [FLUSHING] node3 64/153 batch=2
+[21:53:09] [FLUSHING] node1 66/157 batch=2
+[21:53:09] [LIVE] node1 ph=6.47 NTU=88.1 TDS=356 T=20.7 F=11.2 | buffer=91 BURST
+[21:53:09] [FLUSHING] node3 66/154 batch=2
+[21:53:10] [FLUSHING] node1 68/158 batch=2
+[21:53:10] [LIVE] node1 ph=6.47 NTU=87.9 TDS=355 T=20.7 F=11.2 | buffer=90 BURST
+[21:53:11] [FLUSHING] node3 68/154 batch=2
+[21:53:11] [FLUSHING] node1 70/159 batch=2
+[21:53:11] [LIVE] node1 ph=6.47 NTU=87.5 TDS=356 T=20.7 F=11.2 | buffer=89 BURST
+[21:53:11] [LIVE] node2 ph=7.40 NTU=3.0 TDS=156 T=20.8 F=10.1 | buffer=1
+[21:53:12] [FLUSHING] node3 70/154 batch=2
+[21:53:12] [FLUSHING] node1 72/160 batch=2
+[21:53:12] [LIVE] node1 ph=6.48 NTU=86.3 TDS=356 T=20.7 F=11.3 | buffer=88 BURST
+[21:53:13] [FLUSHING] node3 72/154 batch=2
+[21:53:13] [FLUSHING] node1 74/161 batch=2
+[21:53:14] [LIVE] node1 ph=6.48 NTU=86.1 TDS=354 T=20.7 F=11.4 | buffer=87 BURST
+[21:53:14] [LIVE] node3 ph=6.76 NTU=37.6 TDS=238 T=22.5 F=13.3 | buffer=81
+[21:53:14] [FLUSHING] node3 74/154 batch=2
+[21:53:14] [LIVE] node1 ph=6.48 NTU=85.2 TDS=355 T=20.7 F=11.2 | buffer=88 BURST
+[21:53:14] [FLUSHING] node1 76/162 batch=2
+[21:53:15] [FLUSHING] node3 76/155 batch=2
+[21:53:16] [LIVE] node1 ph=6.49 NTU=83.7 TDS=354 T=20.7 F=11.3 | buffer=87 BURST
+[21:53:16] [FLUSHING] node1 78/164 batch=2
+[21:53:16] [FLUSHING] node3 78/155 batch=2
+[21:53:17] [LIVE] node1 ph=6.49 NTU=83.2 TDS=354 T=20.7 F=11.4 | buffer=86 BURST
+[21:53:17] [FLUSHING] node1 80/165 batch=2
+[21:53:17] [LIVE] node2 ph=7.40 NTU=3.2 TDS=156 T=20.8 F=10.3 | buffer=1
+[21:53:17] [FLUSHING] node3 80/155 batch=2
+[21:53:18] [LIVE] node1 ph=6.48 NTU=82.7 TDS=353 T=20.7 F=11.2 | buffer=85 BURST
+[21:53:18] [FLUSHING] node1 82/166 batch=2
+[21:53:18] [LIVE] node1 ph=6.49 NTU=81.7 TDS=353 T=20.7 F=11.1 | buffer=84 BURST
+[21:53:18] [LIVE] node3 ph=6.76 NTU=37.4 TDS=234 T=22.5 F=13.3 | buffer=74
+[21:53:18] [FLUSHING] node3 82/155 batch=2
+[21:53:19] [FLUSHING] node1 84/167 batch=2
+[21:53:19] [LIVE] node1 ph=6.48 NTU=81.4 TDS=353 T=20.7 F=11.2 | buffer=83 BURST
+[21:53:19] [FLUSHING] node3 84/156 batch=2
+[21:53:20] [FLUSHING] node1 86/168 batch=2
+[21:53:21] [LIVE] node1 ph=6.49 NTU=80.9 TDS=351 T=20.7 F=11.5 | buffer=82 BURST
+[21:53:21] [FLUSHING] node3 86/156 batch=2
+[21:53:21] [FLUSHING] node1 88/169 batch=2
+[21:53:21] [LIVE] node1 ph=6.50 NTU=80.5 TDS=351 T=20.7 F=11.5 | buffer=81 BURST
+[21:53:21] [LIVE] node2 ph=7.40 NTU=3.2 TDS=157 T=20.8 F=10.4 | buffer=1
+[21:53:22] [FLUSHING] node3 88/156 batch=2
+[21:53:22] [FLUSHING] node1 90/170 batch=2
+[21:53:22] [LIVE] node1 ph=6.50 NTU=79.6 TDS=349 T=20.7 F=11.3 | buffer=80 BURST
+[21:53:23] [FLUSHING] node3 90/156 batch=2
+[21:53:23] [FLUSHING] node1 92/171 batch=2
+[21:53:24] [LIVE] node1 ph=6.50 NTU=79.6 TDS=349 T=20.7 F=11.3 | buffer=79 BURST
+[21:53:24] [LIVE] node3 ph=6.77 NTU=37.1 TDS=233 T=22.5 F=13.2 | buffer=65
+[21:53:24] [FLUSHING] node3 92/156 batch=2
+[21:53:24] [FLUSHING] node1 94/172 batch=2
+[21:53:24] [LIVE] node1 ph=6.50 NTU=79.1 TDS=349 T=20.7 F=11.4 | buffer=78 BURST
+[21:53:25] [FLUSHING] node3 94/157 batch=2
+[21:53:25] [FLUSHING] node1 96/173 batch=2
+[21:53:26] [LIVE] node1 ph=6.50 NTU=78.6 TDS=348 T=20.7 F=11.4 | buffer=77 BURST
+[21:53:26] [FLUSHING] node3 96/157 batch=2
+[21:53:26] [LIVE] node1 ph=6.49 NTU=77.8 TDS=347 T=20.7 F=11.2 | buffer=78 BURST
+[21:53:26] [FLUSHING] node1 98/174 batch=2
+[21:53:27] [LIVE] node2 ph=7.40 NTU=3.1 TDS=156 T=20.9 F=10.4 | buffer=1
+[21:53:27] [FLUSHING] node3 98/157 batch=2
+[21:53:27] [LIVE] node1 ph=6.50 NTU=77.1 TDS=347 T=20.7 F=11.4 | buffer=77 BURST
+[21:53:27] [FLUSHING] node1 100/176 batch=2
+[21:53:28] [FLUSHING] node3 100/157 batch=2
+[21:53:29] [LIVE] node1 ph=6.49 NTU=76.7 TDS=348 T=20.7 F=11.2 | buffer=76 BURST
+[21:53:29] [FLUSHING] node1 102/177 batch=2
+[21:53:29] [LIVE] node3 ph=6.78 NTU=35.6 TDS=234 T=22.5 F=13.2 | buffer=56
+[21:53:29] [LIVE] node1 ph=6.50 NTU=75.5 TDS=347 T=20.7 F=11.1 | buffer=75 BURST
+[21:53:29] [FLUSHING] node3 102/157 batch=2
+[21:53:30] [FLUSHING] node1 104/178 batch=2
+[21:53:30] [LIVE] node1 ph=6.50 NTU=75.1 TDS=346 T=20.7 F=11.2 | buffer=74 BURST
+[21:53:31] [FLUSHING] node3 104/158 batch=2
+[21:53:31] [FLUSHING] node1 106/179 batch=2
+[21:53:32] [EVENT] intrusion on node2, peak 120 NTU (silent: flow unchanged)
+[21:53:32] [LIVE] node1 ph=6.51 NTU=75.2 TDS=345 T=20.7 F=11.0 | buffer=73 BURST
+[21:53:32] [LIVE] node2 ph=7.40 NTU=3.1 TDS=156 T=20.9 F=10.3 | buffer=1
+[21:53:32] [FLUSHING] node3 106/158 batch=2
+[21:53:32] [FLUSHING] node1 108/180 batch=2
+[21:53:32] [LIVE] node1 ph=6.51 NTU=74.9 TDS=345 T=20.7 F=11.0 | buffer=72 BURST
+[21:53:33] [FLUSHING] node3 108/158 batch=2
+[21:53:33] [FLUSHING] node1 110/181 batch=2
+[21:53:34] [LIVE] node1 ph=6.51 NTU=74.4 TDS=343 T=20.7 F=11.0 | buffer=71 BURST
+[21:53:34] [LIVE] node3 ph=6.78 NTU=34.4 TDS=233 T=22.5 F=13.3 | buffer=49
+[21:53:34] [FLUSHING] node3 110/158 batch=2
+[21:53:34] [LIVE] node1 ph=6.50 NTU=74.1 TDS=342 T=20.7 F=11.1 | buffer=72 BURST
+[21:53:34] [FLUSHING] node1 112/182 batch=2
+[21:53:35] [FLUSHING] node3 112/159 batch=2
+[21:53:36] [LIVE] node1 ph=6.51 NTU=73.9 TDS=340 T=20.7 F=11.1 | buffer=71 BURST
+[21:53:36] [FLUSHING] node1 114/184 batch=2
+[21:53:36] [FLUSHING] node3 114/159 batch=2
+[21:53:36] [LIVE] node1 ph=6.52 NTU=74.0 TDS=340 T=20.7 F=11.2 | buffer=70 BURST
+[21:53:36] [FLUSHING] node1 116/185 batch=2
+[21:53:37] [LIVE] node2 ph=7.37 NTU=35.1 TDS=190 T=20.9 F=10.3 | buffer=1
+[21:53:37] [FLUSHING] node3 116/159 batch=2
+[21:53:38] [LIVE] node1 ph=6.52 NTU=73.7 TDS=340 T=20.7 F=11.2 | buffer=69 BURST
+[21:53:38] [FLUSHING] node1 118/186 batch=2
+[21:53:38] [FLUSHING] node3 118/159 batch=2
+[21:53:39] [LIVE] node1 ph=6.52 NTU=73.1 TDS=339 T=20.7 F=11.0 | buffer=68 BURST
+[21:53:39] [FLUSHING] node1 120/187 batch=2
+[21:53:39] [LIVE] node3 ph=6.77 NTU=33.5 TDS=232 T=22.5 F=13.1 | buffer=40
+[21:53:39] [FLUSHING] node3 120/159 batch=2
+[21:53:40] [LIVE] node1 ph=6.52 NTU=73.1 TDS=339 T=20.7 F=11.0 | buffer=67 BURST
+[21:53:40] [FLUSHING] node1 122/188 batch=2
+[21:53:40] [FLUSHING] node3 122/160 batch=2
+[21:53:41] [LIVE] node1 ph=6.51 NTU=73.1 TDS=338 T=20.7 F=11.1 | buffer=66 BURST
+[21:53:41] [FLUSHING] node1 124/189 batch=2
+[21:53:41] [LIVE] node1 ph=6.53 NTU=72.5 TDS=338 T=20.7 F=10.9 | buffer=65 BURST
+[21:53:41] [LIVE] node2 ph=7.34 NTU=68.9 TDS=223 T=20.9 F=10.2 | buffer=1 BURST
+[21:53:42] [FLUSHING] node3 124/160 batch=2
+[21:53:42] [FLUSHING] node1 126/190 batch=2
+[21:53:42] [LIVE] node1 ph=6.52 NTU=72.4 TDS=337 T=20.7 F=11.0 | buffer=64 BURST
+[21:53:42] [LIVE] node2 ph=7.33 NTU=75.0 TDS=229 T=20.9 F=10.0 | buffer=1 BURST
+[21:53:43] [FLUSHING] node3 126/160 batch=2
+[21:53:43] [FLUSHING] node1 128/191 batch=2
+[21:53:43] [LIVE] node1 ph=6.52 NTU=72.2 TDS=338 T=20.7 F=11.0 | buffer=63 BURST
+[21:53:43] [LIVE] node2 ph=7.32 NTU=81.9 TDS=236 T=20.9 F=10.0 | buffer=1 BURST
+[21:53:44] [LIVE] node3 ph=6.79 NTU=32.5 TDS=231 T=22.5 F=13.0 | buffer=33
+[21:53:44] [FLUSHING] node3 128/160 batch=2
+[21:53:44] [FLUSHING] node1 130/192 batch=2
+[21:53:45] [LIVE] node1 ph=6.52 NTU=72.1 TDS=338 T=20.7 F=10.9 | buffer=62 BURST
+[21:53:45] [LIVE] node2 ph=7.32 NTU=89.0 TDS=242 T=20.9 F=10.1 | buffer=1 BURST
+[21:53:45] [FLUSHING] node3 130/161 batch=2
+[21:53:45] [FLUSHING] node1 132/193 batch=2
+[21:53:46] [LIVE] node1 ph=6.52 NTU=71.7 TDS=336 T=20.7 F=10.9 | buffer=61 BURST
+[21:53:46] [LIVE] node2 ph=7.30 NTU=95.9 TDS=247 T=20.9 F=10.2 | buffer=1 BURST
+[21:53:46] [FLUSHING] node3 132/161 batch=2
+[21:53:46] [LIVE] node1 ph=6.52 NTU=71.2 TDS=336 T=20.7 F=11.0 | buffer=62 BURST
+[21:53:46] [FLUSHING] node1 134/194 batch=2
+[21:53:47] [LIVE] node2 ph=7.29 NTU=102.6 TDS=255 T=20.9 F=10.0 | buffer=1 BURST
+[21:53:47] [FLUSHING] node3 134/161 batch=2
+[21:53:47] [LIVE] node1 ph=6.51 NTU=70.9 TDS=335 T=20.7 F=10.9 | buffer=61 BURST
+[21:53:47] [FLUSHING] node1 136/196 batch=2
+[21:53:48] [LIVE] node2 ph=7.29 NTU=109.5 TDS=260 T=20.9 F=10.0 | buffer=1 BURST
+[21:53:48] [FLUSHING] node3 136/161 batch=2
+[21:53:49] [LIVE] node1 ph=6.51 NTU=70.4 TDS=335 T=20.7 F=10.7 | buffer=60 BURST
+[21:53:49] [FLUSHING] node1 138/197 batch=2
+[21:53:49] [LIVE] node2 ph=7.27 NTU=115.6 TDS=267 T=20.9 F=10.0 | buffer=1 BURST
+[21:53:49] [LIVE] node3 ph=6.79 NTU=31.5 TDS=231 T=22.5 F=13.1 | buffer=24
+[21:53:49] [FLUSHING] node3 138/161 batch=2
+[21:53:50] [LIVE] node1 ph=6.52 NTU=70.0 TDS=334 T=20.7 F=10.9 | buffer=59 BURST
+[21:53:50] [FLUSHING] node1 140/198 batch=2
+[21:53:50] [LIVE] node2 ph=7.26 NTU=122.4 TDS=275 T=20.9 F=10.0 | buffer=1 BURST
+[21:53:50] [LIVE] node1 ph=6.52 NTU=70.1 TDS=334 T=20.7 F=10.7 | buffer=58 BURST
+[21:53:50] [LIVE] node2 ph=7.26 NTU=121.5 TDS=273 T=20.9 F=10.1 | buffer=1 BURST
+[21:53:51] [FLUSHING] node3 140/162 batch=2
+[21:53:51] [FLUSHING] node1 142/199 batch=2
+[21:53:51] [LIVE] node1 ph=6.52 NTU=70.1 TDS=332 T=20.7 F=11.0 | buffer=57 BURST
+[21:53:51] [LIVE] node2 ph=7.25 NTU=121.9 TDS=274 T=20.9 F=10.1 | buffer=1 BURST
+[21:53:52] [FLUSHING] node3 142/162 batch=2
+[21:53:52] [FLUSHING] node1 144/200 batch=2
+[21:53:52] [LIVE] node1 ph=6.52 NTU=69.6 TDS=332 T=20.7 F=10.8 | buffer=56 BURST
+[21:53:52] [LIVE] node2 ph=7.23 NTU=121.0 TDS=273 T=20.9 F=9.8 | buffer=1 BURST
+[21:53:53] [FLUSHING] node3 144/162 batch=2
+[21:53:53] [FLUSHING] node1 146/201 batch=2
+[21:53:54] [LIVE] node1 ph=6.52 NTU=69.4 TDS=332 T=20.7 F=10.9 | buffer=55 BURST
+[21:53:54] [LIVE] node2 ph=7.23 NTU=120.8 TDS=273 T=20.9 F=10.1 | buffer=1 BURST
+[21:53:54] [LIVE] node3 ph=6.80 NTU=31.5 TDS=229 T=22.5 F=13.2 | buffer=17
+[21:53:54] [FLUSHING] node3 146/162 batch=2
+[21:53:54] [FLUSHING] node1 148/202 batch=2
+[21:53:55] [LIVE] node1 ph=6.52 NTU=69.2 TDS=331 T=20.7 F=10.9 | buffer=54 BURST
+[21:53:55] [LIVE] node2 ph=7.22 NTU=119.9 TDS=273 T=20.9 F=9.9 | buffer=1 BURST
+[21:53:55] [FLUSHING] node3 148/163 batch=2
+[21:53:55] [LIVE] node1 ph=6.52 NTU=69.1 TDS=330 T=20.7 F=10.8 | buffer=55 BURST
+[21:53:55] [FLUSHING] node1 150/203 batch=2
+[21:53:56] [LIVE] node2 ph=7.20 NTU=118.8 TDS=273 T=20.9 F=10.1 | buffer=1 BURST
+[21:53:56] [FLUSHING] node3 150/163 batch=2
+[21:53:57] [LIVE] node1 ph=6.52 NTU=68.6 TDS=330 T=20.7 F=11.1 | buffer=54 BURST
+[21:53:57] [FLUSHING] node1 152/205 batch=2
+[21:53:57] [LIVE] node2 ph=7.21 NTU=118.9 TDS=272 T=20.9 F=10.1 | buffer=1 BURST
+[21:53:57] [FLUSHING] node3 152/163 batch=2
+[21:53:58] [LIVE] node1 ph=6.52 NTU=67.9 TDS=330 T=20.7 F=10.8 | buffer=53 BURST
+[21:53:58] [FLUSHING] node1 154/206 batch=2
+[21:53:58] [LIVE] node2 ph=7.19 NTU=118.7 TDS=272 T=20.9 F=10.0 | buffer=1 BURST
+[21:53:58] [LIVE] node1 ph=6.53 NTU=66.9 TDS=329 T=20.7 F=11.1 | buffer=52 BURST
+[21:53:58] [LIVE] node2 ph=7.19 NTU=118.1 TDS=272 T=20.9 F=10.2 | buffer=1 BURST
+[21:53:59] [LIVE] node3 ph=6.81 NTU=29.6 TDS=229 T=22.5 F=13.1 | buffer=10
+[21:53:59] [FLUSHING] node3 154/163 batch=2
+[21:53:59] [FLUSHING] node1 156/207 batch=2
+[21:54:00] [LIVE] node1 ph=6.53 NTU=66.5 TDS=329 T=20.7 F=10.9 | buffer=51 BURST
+[21:54:00] [LIVE] node2 ph=7.18 NTU=117.6 TDS=271 T=20.9 F=10.1 | buffer=1 BURST
+[21:54:00] [FLUSHING] node3 156/164 batch=2
+[21:54:00] [FLUSHING] node1 158/208 batch=2
+[21:54:00] [LIVE] node1 ph=6.53 NTU=66.8 TDS=329 T=20.7 F=10.8 | buffer=50 BURST
+[21:54:00] [LIVE] node2 ph=7.18 NTU=117.1 TDS=270 T=20.9 F=10.3 | buffer=1 BURST
+[21:54:01] [FLUSHING] node3 158/164 batch=2
+[21:54:01] [FLUSHING] node1 160/209 batch=2
+[21:54:02] [LIVE] node1 ph=6.53 NTU=66.2 TDS=328 T=20.7 F=11.1 | buffer=49 BURST
+[21:54:02] [LIVE] node2 ph=7.16 NTU=116.3 TDS=270 T=20.9 F=10.1 | buffer=1 BURST
+[21:54:02] [FLUSHING] node3 160/164 batch=2
+[21:54:02] [FLUSHING] node1 162/210 batch=2
+[21:54:03] [LIVE] node1 ph=6.53 NTU=66.4 TDS=327 T=20.7 F=11.1 | buffer=48 BURST
+[21:54:03] [LIVE] node2 ph=7.15 NTU=115.2 TDS=270 T=20.9 F=10.1 | buffer=1 BURST
+[21:54:03] [FLUSHING] node3 162/164 batch=2
+[21:54:03] [FLUSHED] node3 164 rows in 89.4s = 1.8 rows/s, buffer empty
+[21:54:03] [LIVE] node1 ph=6.53 NTU=65.7 TDS=327 T=20.7 F=11.1 | buffer=49 BURST
+[21:54:03] [FLUSHING] node1 164/211 batch=2
+[21:54:04] [LIVE] node2 ph=7.15 NTU=115.3 TDS=270 T=20.9 F=10.1 | buffer=1 BURST
+[21:54:04] [LIVE] node3 ph=6.80 NTU=28.4 TDS=227 T=22.5 F=13.2 | buffer=1
+[21:54:05] [LIVE] node1 ph=6.53 NTU=65.3 TDS=326 T=20.7 F=11.2 | buffer=48 BURST
+[21:54:05] [FLUSHING] node1 166/213 batch=2
+[21:54:05] [LIVE] node2 ph=7.13 NTU=114.4 TDS=269 T=20.9 F=10.2 | buffer=1 BURST
+[21:54:05] [LIVE] node1 ph=6.53 NTU=65.2 TDS=326 T=20.7 F=11.2 | buffer=47 BURST
+[21:54:05] [LIVE] node2 ph=7.13 NTU=113.2 TDS=268 T=20.9 F=10.2 | buffer=1 BURST
+[21:54:06] [FLUSHING] node1 168/214 batch=2
+[21:54:06] [LIVE] node1 ph=6.53 NTU=64.6 TDS=325 T=20.7 F=11.3 | buffer=46 BURST
+[21:54:06] [LIVE] node2 ph=7.13 NTU=112.1 TDS=269 T=20.9 F=10.3 | buffer=1 BURST
+[21:54:07] [FLUSHING] node1 170/215 batch=2
+[21:54:08] [LIVE] node1 ph=6.53 NTU=64.0 TDS=325 T=20.7 F=11.2 | buffer=45 BURST
+[21:54:08] [LIVE] node2 ph=7.12 NTU=111.5 TDS=267 T=21.0 F=10.1 | buffer=1 BURST
+[21:54:08] [FLUSHING] node1 172/216 batch=2
+[21:54:09] [LIVE] node1 ph=6.53 NTU=64.0 TDS=324 T=20.7 F=11.1 | buffer=44 BURST
+[21:54:09] [LIVE] node2 ph=7.12 NTU=111.9 TDS=268 T=20.9 F=10.2 | buffer=1 BURST
+[21:54:09] [LIVE] node3 ph=6.81 NTU=28.2 TDS=226 T=22.6 F=13.0 | buffer=1
+[21:54:09] [FLUSHING] node1 174/217 batch=2
+[21:54:10] [LIVE] node1 ph=6.53 NTU=63.6 TDS=324 T=20.8 F=11.1 | buffer=43 BURST
+[21:54:10] [LIVE] node2 ph=7.11 NTU=112.3 TDS=267 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:10] [FLUSHING] node1 176/218 batch=2
+[21:54:11] [LIVE] node1 ph=6.54 NTU=63.6 TDS=324 T=20.7 F=10.9 | buffer=42 BURST
+[21:54:11] [LIVE] node2 ph=7.10 NTU=111.8 TDS=265 T=21.0 F=10.5 | buffer=1 BURST
+[21:54:11] [FLUSHING] node1 178/219 batch=2
+[21:54:12] [LIVE] node1 ph=6.54 NTU=63.8 TDS=324 T=20.8 F=11.1 | buffer=41 BURST
+[21:54:12] [LIVE] node2 ph=7.09 NTU=110.4 TDS=264 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:12] [LIVE] node1 ph=6.54 NTU=63.3 TDS=322 T=20.7 F=11.0 | buffer=42 BURST
+[21:54:12] [FLUSHING] node1 180/220 batch=2
+[21:54:13] [LIVE] node2 ph=7.09 NTU=109.5 TDS=264 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:13] [LIVE] node1 ph=6.53 NTU=63.2 TDS=323 T=20.7 F=11.3 | buffer=41 BURST
+[21:54:13] [FLUSHING] node1 182/222 batch=2
+[21:54:14] [LIVE] node2 ph=7.09 NTU=108.4 TDS=264 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:14] [LIVE] node3 ph=6.81 NTU=27.8 TDS=226 T=22.5 F=13.1 | buffer=1
+[21:54:14] [LIVE] node1 ph=6.53 NTU=63.3 TDS=323 T=20.7 F=11.0 | buffer=40 BURST
+[21:54:14] [LIVE] node2 ph=7.09 NTU=107.5 TDS=263 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:15] [FLUSHING] node1 184/223 batch=2
+[21:54:16] [LIVE] node1 ph=6.54 NTU=63.0 TDS=321 T=20.7 F=11.3 | buffer=39 BURST
+[21:54:16] [LIVE] node2 ph=7.08 NTU=107.2 TDS=264 T=20.9 F=10.4 | buffer=1 BURST
+[21:54:16] [FLUSHING] node1 186/224 batch=2
+[21:54:16] [LIVE] node1 ph=6.54 NTU=62.6 TDS=321 T=20.7 F=11.2 | buffer=38 BURST
+[21:54:16] [LIVE] node2 ph=7.07 NTU=106.9 TDS=263 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:17] [FLUSHING] node1 188/225 batch=2
+[21:54:17] [LIVE] node1 ph=6.54 NTU=62.5 TDS=319 T=20.7 F=11.4 | buffer=37 BURST
+[21:54:17] [LIVE] node2 ph=7.08 NTU=106.0 TDS=263 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:18] [FLUSHING] node1 190/226 batch=2
+[21:54:19] [LIVE] node1 ph=6.54 NTU=62.2 TDS=318 T=20.7 F=11.2 | buffer=36 BURST
+[21:54:19] [LIVE] node2 ph=7.08 NTU=105.0 TDS=262 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:19] [LIVE] node3 ph=6.81 NTU=27.0 TDS=225 T=22.5 F=13.0 | buffer=1
+[21:54:19] [FLUSHING] node1 192/227 batch=2
+[21:54:19] [LIVE] node1 ph=6.55 NTU=62.3 TDS=319 T=20.7 F=11.1 | buffer=35 BURST
+[21:54:19] [LIVE] node2 ph=7.07 NTU=104.6 TDS=263 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:20] [FLUSHING] node1 194/228 batch=2
+[21:54:20] [LIVE] node1 ph=6.54 NTU=61.5 TDS=318 T=20.7 F=11.2 | buffer=34 BURST
+[21:54:20] [LIVE] node2 ph=7.07 NTU=103.2 TDS=263 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:21] [FLUSHING] node1 196/229 batch=2
+[21:54:22] [LIVE] node1 ph=6.55 NTU=61.2 TDS=318 T=20.7 F=11.2 | buffer=33 BURST
+[21:54:22] [LIVE] node2 ph=7.07 NTU=102.8 TDS=261 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:22] [FLUSHING] node1 198/230 batch=2
+[21:54:23] [LIVE] node1 ph=6.54 NTU=61.0 TDS=319 T=20.7 F=11.2 | buffer=32 BURST
+[21:54:23] [LIVE] node2 ph=7.06 NTU=102.3 TDS=260 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:23] [LIVE] node1 ph=6.56 NTU=60.8 TDS=318 T=20.7 F=11.1 | buffer=33 BURST
+[21:54:23] [FLUSHING] node1 200/231 batch=2
+[21:54:24] [LIVE] node2 ph=7.06 NTU=102.0 TDS=260 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:24] [LIVE] node3 ph=6.82 NTU=25.9 TDS=224 T=22.6 F=13.0 | buffer=1
+[21:54:25] [LIVE] node1 ph=6.55 NTU=60.5 TDS=316 T=20.7 F=10.9 | buffer=32 BURST
+[21:54:25] [FLUSHING] node1 202/233 batch=2
+[21:54:25] [LIVE] node2 ph=7.05 NTU=100.9 TDS=259 T=21.0 F=10.1 | buffer=1 BURST
+[21:54:25] [LIVE] node1 ph=6.55 NTU=60.2 TDS=317 T=20.7 F=10.9 | buffer=31 BURST
+[21:54:25] [LIVE] node2 ph=7.05 NTU=100.7 TDS=259 T=21.0 F=10.1 | buffer=1 BURST
+[21:54:26] [FLUSHING] node1 204/234 batch=2
+[21:54:26] [LIVE] node1 ph=6.56 NTU=60.1 TDS=317 T=20.7 F=11.0 | buffer=30 BURST
+[21:54:26] [LIVE] node2 ph=7.05 NTU=100.5 TDS=259 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:27] [FLUSHING] node1 206/235 batch=2
+[21:54:28] [LIVE] node1 ph=6.56 NTU=59.4 TDS=316 T=20.7 F=11.0 | buffer=29 BURST
+[21:54:28] [LIVE] node2 ph=7.03 NTU=99.4 TDS=258 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:28] [FLUSHING] node1 208/236 batch=2
+[21:54:28] [LIVE] node1 ph=6.55 NTU=58.5 TDS=316 T=20.8 F=11.0 | buffer=28 BURST
+[21:54:28] [LIVE] node2 ph=7.03 NTU=98.5 TDS=258 T=21.0 F=10.1 | buffer=1 BURST
+[21:54:29] [LIVE] node3 ph=6.82 NTU=24.8 TDS=223 T=22.5 F=13.3 | buffer=1
+[21:54:29] [FLUSHING] node1 210/237 batch=2
+[21:54:29] [LIVE] node1 ph=6.55 NTU=58.2 TDS=314 T=20.7 F=11.1 | buffer=27 BURST
+[21:54:29] [LIVE] node2 ph=7.03 NTU=96.8 TDS=257 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:30] [FLUSHING] node1 212/238 batch=2
+[21:54:30] [LIVE] node1 ph=6.56 NTU=57.7 TDS=315 T=20.7 F=11.0 | buffer=26 BURST
+[21:54:30] [LIVE] node2 ph=7.03 NTU=96.4 TDS=256 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:31] [FLUSHING] node1 214/239 batch=2
+[21:54:32] [LIVE] node1 ph=6.56 NTU=57.5 TDS=313 T=20.7 F=10.8 | buffer=25 BURST
+[21:54:32] [LIVE] node2 ph=7.03 NTU=96.9 TDS=257 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:32] [FLUSHING] node1 216/240 batch=2
+[21:54:32] [LIVE] node1 ph=6.56 NTU=57.2 TDS=314 T=20.7 F=10.8 | buffer=24 BURST
+[21:54:32] [LIVE] node2 ph=7.02 NTU=96.4 TDS=257 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:33] [FLUSHING] node1 218/241 batch=2
+[21:54:34] [LIVE] node1 ph=6.56 NTU=56.7 TDS=313 T=20.7 F=10.7 | buffer=23 BURST
+[21:54:34] [LIVE] node2 ph=7.01 NTU=95.7 TDS=255 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:34] [LIVE] node3 ph=6.82 NTU=23.5 TDS=222 T=22.5 F=13.1 | buffer=1
+[21:54:34] [FLUSHING] node1 220/242 batch=2
+[21:54:35] [LIVE] node1 ph=6.56 NTU=56.2 TDS=312 T=20.7 F=10.9 | buffer=22 BURST
+[21:54:35] [LIVE] node2 ph=7.02 NTU=94.8 TDS=255 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:35] [LIVE] node1 ph=6.55 NTU=56.3 TDS=313 T=20.7 F=10.9 | buffer=23 BURST
+[21:54:35] [FLUSHING] node1 222/243 batch=2
+[21:54:36] [LIVE] node2 ph=7.02 NTU=94.5 TDS=253 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:36] [LIVE] node1 ph=6.57 NTU=55.8 TDS=313 T=20.7 F=10.8 | buffer=22 BURST
+[21:54:36] [LIVE] node2 ph=7.00 NTU=94.0 TDS=254 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:37] [FLUSHING] node1 224/245 batch=2
+[21:54:38] [LIVE] node1 ph=6.56 NTU=55.1 TDS=311 T=20.7 F=10.9 | buffer=21 BURST
+[21:54:38] [LIVE] node2 ph=7.00 NTU=93.4 TDS=253 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:38] [FLUSHING] node1 226/246 batch=2
+[21:54:38] [LIVE] node1 ph=6.56 NTU=54.6 TDS=311 T=20.7 F=10.9 | buffer=20 BURST
+[21:54:38] [LIVE] node2 ph=7.00 NTU=92.3 TDS=253 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:39] [LIVE] node3 ph=6.83 NTU=23.3 TDS=220 T=22.6 F=13.2 | buffer=1
+[21:54:39] [FLUSHING] node1 228/247 batch=2
+[21:54:40] [LIVE] node1 ph=6.56 NTU=54.5 TDS=309 T=20.7 F=11.0 | buffer=19 BURST
+[21:54:40] [LIVE] node2 ph=6.99 NTU=91.6 TDS=253 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:40] [FLUSHING] node1 230/248 batch=2
+[21:54:41] [LIVE] node1 ph=6.57 NTU=54.7 TDS=309 T=20.7 F=10.8 | buffer=18 BURST
+[21:54:41] [LIVE] node2 ph=6.98 NTU=91.0 TDS=253 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:41] [EVENT] supply cut on node3 (flow 0, ph/NTU/TDS withheld)
+[21:54:41] [LIVE] node1 ph=6.57 NTU=54.7 TDS=309 T=20.7 F=10.7 | buffer=19 BURST
+[21:54:41] [FLUSHING] node1 232/249 batch=2
+[21:54:42] [LIVE] node2 ph=6.99 NTU=91.0 TDS=252 T=21.0 F=10.5 | buffer=1 BURST
+[21:54:43] [LIVE] node1 ph=6.57 NTU=53.9 TDS=309 T=20.7 F=10.6 | buffer=18 BURST
+[21:54:43] [FLUSHING] node1 234/251 batch=2
+[21:54:43] [LIVE] node2 ph=6.98 NTU=90.8 TDS=252 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:44] [LIVE] node1 ph=6.57 NTU=53.6 TDS=309 T=20.7 F=10.8 | buffer=17 BURST
+[21:54:44] [LIVE] node2 ph=6.97 NTU=90.5 TDS=252 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:44] [LIVE] node3 ph=-- NTU=-- TDS=-- T=22.6 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:54:44] [FLUSHING] node1 236/252 batch=2
+[21:54:44] [LIVE] node1 ph=6.57 NTU=53.2 TDS=308 T=20.7 F=10.9 | buffer=16 BURST
+[21:54:44] [LIVE] node2 ph=6.97 NTU=90.3 TDS=251 T=21.0 F=10.3 | buffer=1 BURST
+[21:54:45] [FLUSHING] node1 238/253 batch=2
+[21:54:46] [LIVE] node1 ph=6.57 NTU=53.2 TDS=309 T=20.8 F=10.9 | buffer=15 BURST
+[21:54:46] [LIVE] node2 ph=6.96 NTU=90.0 TDS=251 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:46] [FLUSHING] node1 240/254 batch=2
+[21:54:47] [LIVE] node1 ph=6.57 NTU=52.9 TDS=308 T=20.7 F=10.7 | buffer=14 BURST
+[21:54:47] [LIVE] node2 ph=6.97 NTU=89.5 TDS=249 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:47] [LIVE] node1 ph=6.58 NTU=52.5 TDS=308 T=20.8 F=10.8 | buffer=15 BURST
+[21:54:47] [FLUSHING] node1 242/255 batch=2
+[21:54:48] [LIVE] node2 ph=6.96 NTU=88.3 TDS=250 T=21.0 F=10.1 | buffer=1 BURST
+[21:54:48] [LIVE] node1 ph=6.58 NTU=52.2 TDS=308 T=20.7 F=10.8 | buffer=14 BURST
+[21:54:48] [LIVE] node2 ph=6.96 NTU=87.6 TDS=248 T=21.1 F=10.0 | buffer=1 BURST
+[21:54:49] [LIVE] node3 ph=-- NTU=-- TDS=-- T=22.7 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:54:49] [FLUSHING] node1 244/257 batch=2
+[21:54:50] [LIVE] node1 ph=6.58 NTU=52.1 TDS=308 T=20.8 F=10.8 | buffer=13 BURST
+[21:54:50] [LIVE] node2 ph=6.96 NTU=87.4 TDS=248 T=21.0 F=10.4 | buffer=1 BURST
+[21:54:50] [FLUSHING] node1 246/258 batch=2
+[21:54:50] [LIVE] node1 ph=6.58 NTU=51.5 TDS=308 T=20.8 F=10.7 | buffer=12 BURST
+[21:54:50] [LIVE] node2 ph=6.96 NTU=87.0 TDS=248 T=21.0 F=10.1 | buffer=1 BURST
+[21:54:51] [FLUSHING] node1 248/259 batch=2
+[21:54:51] [LIVE] node1 ph=6.58 NTU=51.1 TDS=308 T=20.7 F=10.8 | buffer=11 BURST
+[21:54:51] [LIVE] node2 ph=6.97 NTU=86.4 TDS=248 T=21.1 F=10.2 | buffer=1 BURST
+[21:54:52] [FLUSHING] node1 250/260 batch=2
+[21:54:53] [LIVE] node1 ph=6.58 NTU=50.5 TDS=307 T=20.7 F=10.7 | buffer=10 BURST
+[21:54:53] [LIVE] node2 ph=6.96 NTU=86.3 TDS=249 T=21.0 F=10.1 | buffer=1 BURST
+[21:54:53] [LIVE] node1 ph=6.58 NTU=50.6 TDS=307 T=20.7 F=10.7 | buffer=11 BURST
+[21:54:53] [FLUSHING] node1 252/261 batch=2
+[21:54:54] [LIVE] node2 ph=6.96 NTU=85.7 TDS=248 T=21.1 F=10.1 | buffer=1 BURST
+[21:54:54] [LIVE] node3 ph=-- NTU=-- TDS=-- T=22.8 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:54:54] [LIVE] node1 ph=6.58 NTU=50.6 TDS=307 T=20.8 F=10.8 | buffer=10 BURST
+[21:54:55] [FLUSHING] node1 254/263 batch=2
+[21:54:55] [LIVE] node2 ph=6.96 NTU=85.1 TDS=246 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:55] [LIVE] node1 ph=6.59 NTU=50.5 TDS=307 T=20.7 F=10.8 | buffer=9 BURST
+[21:54:55] [FLUSHING] node1 256/264 batch=2
+[21:54:56] [LIVE] node2 ph=6.97 NTU=84.8 TDS=245 T=21.0 F=10.2 | buffer=1 BURST
+[21:54:56] [LIVE] node1 ph=6.58 NTU=50.5 TDS=306 T=20.7 F=10.8 | buffer=8 BURST
+[21:54:56] [LIVE] node2 ph=6.96 NTU=84.7 TDS=246 T=21.0 F=10.1 | buffer=1 BURST
+[21:54:57] [FLUSHING] node1 258/265 batch=2
+[21:54:58] [LIVE] node1 ph=6.59 NTU=50.1 TDS=306 T=20.7 F=10.8 | buffer=7 BURST
+[21:54:58] [LIVE] node2 ph=6.96 NTU=84.4 TDS=246 T=21.1 F=10.1 | buffer=1 BURST
+[21:54:58] [FLUSHING] node1 260/266 batch=2
+[21:54:58] [LIVE] node1 ph=6.59 NTU=49.5 TDS=306 T=20.7 F=10.9 | buffer=6 BURST
+[21:54:58] [LIVE] node2 ph=6.96 NTU=83.6 TDS=244 T=21.1 F=10.0 | buffer=1 BURST
+[21:54:59] [LIVE] node3 ph=-- NTU=-- TDS=-- T=22.9 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:54:59] [FLUSHING] node1 262/267 batch=2
+[21:54:59] [LIVE] node1 ph=6.59 NTU=49.3 TDS=308 T=20.7 F=10.8 | buffer=5 BURST
+[21:54:59] [LIVE] node2 ph=6.96 NTU=82.9 TDS=244 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:00] [FLUSHING] node1 264/268 batch=2
+[21:55:01] [LIVE] node1 ph=6.58 NTU=49.5 TDS=305 T=20.7 F=10.7 | buffer=4 BURST
+[21:55:01] [LIVE] node2 ph=6.96 NTU=82.0 TDS=245 T=21.1 F=10.1 | buffer=1 BURST
+[21:55:01] [FLUSHING] node1 266/269 batch=2
+[21:55:02] [LIVE] node1 ph=6.58 NTU=49.1 TDS=305 T=20.7 F=10.9 | buffer=3 BURST
+[21:55:02] [LIVE] node2 ph=6.96 NTU=81.3 TDS=244 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:02] [FLUSHING] node1 268/270 batch=2
+[21:55:03] [LIVE] node1 ph=6.59 NTU=49.1 TDS=306 T=20.7 F=11.0 | buffer=2 BURST
+[21:55:03] [LIVE] node2 ph=6.95 NTU=80.6 TDS=243 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:03] [LIVE] node1 ph=6.58 NTU=48.4 TDS=305 T=20.7 F=10.8 | buffer=3 BURST
+[21:55:03] [FLUSHING] node1 270/271 batch=2
+[21:55:04] [LIVE] node2 ph=6.95 NTU=80.0 TDS=244 T=21.1 F=9.8 | buffer=1 BURST
+[21:55:04] [LIVE] node3 ph=-- NTU=-- TDS=-- T=22.9 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:04] [LIVE] node1 ph=6.59 NTU=48.2 TDS=305 T=20.7 F=10.8 | buffer=2 BURST
+[21:55:04] [LIVE] node2 ph=6.96 NTU=79.9 TDS=244 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:05] [FLUSHING] node1 272/273 batch=2
+[21:55:05] [FLUSHED] node1 274 rows in 152.8s = 1.8 rows/s, buffer empty
+[21:55:05] [LIVE] node1 ph=6.59 NTU=48.4 TDS=305 T=20.7 F=10.8 | buffer=1 BURST
+[21:55:05] [LIVE] node2 ph=6.95 NTU=79.4 TDS=243 T=21.1 F=9.9 | buffer=1 BURST
+[21:55:06] [LIVE] node1 ph=6.59 NTU=48.1 TDS=303 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:07] [LIVE] node2 ph=6.95 NTU=79.1 TDS=244 T=21.1 F=9.8 | buffer=1 BURST
+[21:55:07] [LIVE] node1 ph=6.59 NTU=47.4 TDS=304 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:08] [LIVE] node2 ph=6.95 NTU=78.7 TDS=243 T=21.1 F=9.8 | buffer=1 BURST
+[21:55:09] [LIVE] node1 ph=6.59 NTU=47.2 TDS=303 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:09] [LIVE] node2 ph=6.94 NTU=78.3 TDS=243 T=21.1 F=9.8 | buffer=1 BURST
+[21:55:09] [LIVE] node3 ph=-- NTU=-- TDS=-- T=22.9 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:09] [LIVE] node1 ph=6.60 NTU=46.7 TDS=302 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:10] [LIVE] node2 ph=6.95 NTU=77.7 TDS=242 T=21.1 F=9.8 | buffer=1 BURST
+[21:55:10] [LIVE] node1 ph=6.60 NTU=46.7 TDS=303 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:11] [LIVE] node2 ph=6.94 NTU=77.0 TDS=242 T=21.1 F=9.7 | buffer=1 BURST
+[21:55:12] [LIVE] node1 ph=6.61 NTU=46.5 TDS=301 T=20.7 F=11.0 | buffer=1 BURST
+[21:55:12] [LIVE] node2 ph=6.94 NTU=77.0 TDS=241 T=21.1 F=9.6 | buffer=1 BURST
+[21:55:12] [LIVE] node1 ph=6.60 NTU=46.2 TDS=301 T=20.7 F=11.0 | buffer=1 BURST
+[21:55:13] [LIVE] node2 ph=6.94 NTU=76.5 TDS=241 T=21.1 F=9.6 | buffer=1 BURST
+[21:55:13] [LIVE] node1 ph=6.61 NTU=46.0 TDS=301 T=20.7 F=10.9 | buffer=1 BURST
+[21:55:14] [LIVE] node2 ph=6.94 NTU=76.6 TDS=241 T=21.1 F=9.6 | buffer=1 BURST
+[21:55:14] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.0 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:15] [LIVE] node1 ph=6.62 NTU=45.5 TDS=301 T=20.7 F=11.1 | buffer=1 BURST
+[21:55:15] [LIVE] node2 ph=6.94 NTU=76.5 TDS=242 T=21.1 F=9.6 | buffer=1 BURST
+[21:55:15] [LIVE] node1 ph=6.61 NTU=45.2 TDS=300 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:16] [LIVE] node2 ph=6.94 NTU=75.1 TDS=240 T=21.1 F=9.5 | buffer=1 BURST
+[21:55:16] [LIVE] node1 ph=6.62 NTU=45.1 TDS=301 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:17] [LIVE] node2 ph=6.94 NTU=74.4 TDS=241 T=21.1 F=9.6 | buffer=1 BURST
+[21:55:18] [LIVE] node1 ph=6.62 NTU=45.0 TDS=300 T=20.8 F=10.7 | buffer=1 BURST
+[21:55:18] [LIVE] node2 ph=6.93 NTU=74.4 TDS=242 T=21.1 F=9.7 | buffer=1 BURST
+[21:55:18] [LIVE] node1 ph=6.61 NTU=45.2 TDS=301 T=20.8 F=10.7 | buffer=1 BURST
+[21:55:19] [LIVE] node2 ph=6.95 NTU=74.3 TDS=240 T=21.1 F=9.7 | buffer=1 BURST
+[21:55:19] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.1 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:20] [LIVE] node1 ph=6.62 NTU=45.0 TDS=300 T=20.8 F=10.6 | buffer=1 BURST
+[21:55:20] [LIVE] node2 ph=6.94 NTU=74.1 TDS=240 T=21.1 F=9.7 | buffer=1 BURST
+[21:55:20] [LIVE] node1 ph=6.62 NTU=45.3 TDS=300 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:21] [LIVE] node2 ph=6.94 NTU=73.4 TDS=239 T=21.1 F=9.7 | buffer=1 BURST
+[21:55:21] [LIVE] node1 ph=6.62 NTU=44.9 TDS=299 T=20.8 F=10.7 | buffer=1 BURST
+[21:55:22] [LIVE] node2 ph=6.93 NTU=72.6 TDS=239 T=21.1 F=9.8 | buffer=1 BURST
+[21:55:23] [LIVE] node1 ph=6.62 NTU=44.6 TDS=299 T=20.7 F=10.9 | buffer=1 BURST
+[21:55:23] [LIVE] node2 ph=6.94 NTU=72.3 TDS=239 T=21.1 F=9.7 | buffer=1 BURST
+[21:55:23] [LIVE] node1 ph=6.62 NTU=44.4 TDS=299 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:24] [LIVE] node2 ph=6.94 NTU=72.4 TDS=239 T=21.1 F=9.9 | buffer=1 BURST
+[21:55:24] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.2 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:24] [LIVE] node1 ph=6.63 NTU=43.9 TDS=299 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:25] [LIVE] node2 ph=6.93 NTU=72.2 TDS=239 T=21.2 F=9.8 | buffer=1 BURST
+[21:55:25] [LIVE] node1 ph=6.63 NTU=43.7 TDS=298 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:26] [LIVE] node2 ph=6.93 NTU=72.3 TDS=238 T=21.1 F=9.9 | buffer=1 BURST
+[21:55:26] [LIVE] node1 ph=6.63 NTU=43.3 TDS=297 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:27] [LIVE] node2 ph=6.93 NTU=71.5 TDS=239 T=21.1 F=9.9 | buffer=1 BURST
+[21:55:27] [LIVE] node1 ph=6.63 NTU=43.0 TDS=296 T=20.8 F=11.1 | buffer=1 BURST
+[21:55:28] [LIVE] node2 ph=6.93 NTU=71.1 TDS=239 T=21.1 F=9.9 | buffer=1 BURST
+[21:55:28] [LIVE] node1 ph=6.63 NTU=42.7 TDS=296 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:29] [LIVE] node2 ph=6.93 NTU=70.8 TDS=238 T=21.2 F=10.1 | buffer=1 BURST
+[21:55:29] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.2 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:30] [LIVE] node1 ph=6.64 NTU=42.6 TDS=295 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:30] [LIVE] node2 ph=6.93 NTU=70.2 TDS=237 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:30] [LIVE] node1 ph=6.64 NTU=42.6 TDS=296 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:31] [LIVE] node2 ph=6.93 NTU=69.3 TDS=237 T=21.1 F=9.7 | buffer=1 BURST
+[21:55:31] [LIVE] node1 ph=6.64 NTU=42.2 TDS=294 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:32] [LIVE] node2 ph=6.92 NTU=68.8 TDS=236 T=21.1 F=9.9 | buffer=1 BURST
+[21:55:32] [LIVE] node1 ph=6.64 NTU=42.1 TDS=295 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:33] [LIVE] node2 ph=6.93 NTU=68.8 TDS=236 T=21.1 F=9.8 | buffer=1 BURST
+[21:55:33] [LIVE] node1 ph=6.64 NTU=41.6 TDS=293 T=20.8 F=11.2 | buffer=1 BURST
+[21:55:34] [LIVE] node2 ph=6.93 NTU=68.3 TDS=235 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:34] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.3 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:34] [LIVE] node1 ph=6.64 NTU=41.1 TDS=293 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:35] [LIVE] node2 ph=6.93 NTU=67.7 TDS=235 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:35] [LIVE] node1 ph=6.64 NTU=40.7 TDS=293 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:36] [LIVE] node2 ph=6.93 NTU=67.6 TDS=234 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:36] [LIVE] node1 ph=6.66 NTU=40.6 TDS=293 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:37] [LIVE] node2 ph=6.93 NTU=67.1 TDS=234 T=21.2 F=10.0 | buffer=1 BURST
+[21:55:38] [LIVE] node1 ph=6.64 NTU=40.4 TDS=292 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:38] [LIVE] node2 ph=6.94 NTU=67.0 TDS=233 T=21.2 F=10.0 | buffer=1 BURST
+[21:55:38] [LIVE] node1 ph=6.65 NTU=40.0 TDS=292 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:39] [LIVE] node2 ph=6.93 NTU=66.4 TDS=233 T=21.1 F=10.1 | buffer=1 BURST
+[21:55:39] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.3 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:39] [LIVE] node1 ph=6.64 NTU=39.8 TDS=292 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:40] [LIVE] node2 ph=6.93 NTU=65.6 TDS=234 T=21.1 F=10.0 | buffer=1 BURST
+[21:55:41] [LIVE] node1 ph=6.65 NTU=39.6 TDS=293 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:41] [LIVE] node2 ph=6.94 NTU=65.7 TDS=233 T=21.1 F=10.1 | buffer=1 BURST
+[21:55:42] [LIVE] node1 ph=6.65 NTU=39.2 TDS=292 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:42] [LIVE] node2 ph=6.94 NTU=65.8 TDS=233 T=21.2 F=10.2 | buffer=1 BURST
+[21:55:42] [LIVE] node1 ph=6.65 NTU=39.3 TDS=292 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:43] [LIVE] node2 ph=6.94 NTU=65.0 TDS=232 T=21.2 F=10.2 | buffer=1 BURST
+[21:55:43] [LIVE] node1 ph=6.65 NTU=39.0 TDS=291 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:44] [LIVE] node2 ph=6.94 NTU=64.7 TDS=232 T=21.2 F=10.1 | buffer=1 BURST
+[21:55:44] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.4 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:44] [LIVE] node1 ph=6.65 NTU=39.1 TDS=291 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:45] [LIVE] node2 ph=6.93 NTU=64.6 TDS=232 T=21.1 F=10.4 | buffer=1 BURST
+[21:55:45] [LIVE] node1 ph=6.65 NTU=39.1 TDS=291 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:46] [LIVE] node2 ph=6.94 NTU=63.8 TDS=232 T=21.2 F=10.4 | buffer=1 BURST
+[21:55:47] [LIVE] node1 ph=6.65 NTU=39.4 TDS=290 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:47] [LIVE] node2 ph=6.94 NTU=63.3 TDS=232 T=21.1 F=10.4 | buffer=1 BURST
+[21:55:47] [LIVE] node1 ph=6.65 NTU=39.2 TDS=291 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:48] [LIVE] node2 ph=6.93 NTU=62.8 TDS=231 T=21.2 F=10.1 | buffer=1 BURST
+[21:55:48] [LIVE] node1 ph=6.66 NTU=38.9 TDS=290 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:49] [LIVE] node2 ph=6.94 NTU=62.4 TDS=231 T=21.1 F=10.1 | buffer=1 BURST
+[21:55:49] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.4 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:50] [LIVE] node1 ph=6.65 NTU=38.6 TDS=290 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:50] [LIVE] node2 ph=6.94 NTU=61.8 TDS=232 T=21.2 F=10.2 | buffer=1 BURST
+[21:55:50] [LIVE] node1 ph=6.65 NTU=38.3 TDS=290 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:51] [LIVE] node2 ph=6.94 NTU=61.0 TDS=230 T=21.2 F=10.2 | buffer=1 BURST
+[21:55:52] [LIVE] node1 ph=6.66 NTU=38.2 TDS=290 T=20.8 F=10.7 | buffer=1 BURST
+[21:55:52] [LIVE] node2 ph=6.94 NTU=60.5 TDS=230 T=21.2 F=10.1 | buffer=1 BURST
+[21:55:52] [LIVE] node1 ph=6.66 NTU=38.0 TDS=288 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:53] [LIVE] node2 ph=6.95 NTU=60.5 TDS=229 T=21.2 F=10.1 | buffer=1 BURST
+[21:55:53] [LIVE] node1 ph=6.66 NTU=37.7 TDS=289 T=20.8 F=10.6 | buffer=1 BURST
+[21:55:54] [LIVE] node2 ph=6.95 NTU=60.0 TDS=230 T=21.2 F=10.0 | buffer=1 BURST
+[21:55:54] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.5 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:55:55] [LIVE] node1 ph=6.67 NTU=37.3 TDS=287 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:55] [LIVE] node2 ph=6.95 NTU=59.0 TDS=228 T=21.2 F=10.2 | buffer=1 BURST
+[21:55:55] [LIVE] node1 ph=6.67 NTU=37.0 TDS=287 T=20.8 F=10.8 | buffer=1 BURST
+[21:55:56] [LIVE] node2 ph=6.95 NTU=59.6 TDS=228 T=21.2 F=10.0 | buffer=1 BURST
+[21:55:56] [LIVE] node1 ph=6.67 NTU=37.0 TDS=288 T=20.8 F=11.0 | buffer=1 BURST
+[21:55:57] [LIVE] node2 ph=6.95 NTU=59.4 TDS=229 T=21.2 F=10.0 | buffer=1 BURST
+[21:55:58] [LIVE] node1 ph=6.67 NTU=37.0 TDS=286 T=20.9 F=10.9 | buffer=1 BURST
+[21:55:58] [LIVE] node2 ph=6.95 NTU=59.1 TDS=228 T=21.2 F=9.9 | buffer=1 BURST
+[21:55:58] [LIVE] node1 ph=6.67 NTU=36.9 TDS=285 T=20.8 F=10.9 | buffer=1 BURST
+[21:55:59] [LIVE] node2 ph=6.96 NTU=58.6 TDS=229 T=21.2 F=10.1 | buffer=1 BURST
+[21:55:59] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.5 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:00] [LIVE] node1 ph=6.68 NTU=37.0 TDS=286 T=20.8 F=11.0 | buffer=1 BURST
+[21:56:00] [LIVE] node2 ph=6.95 NTU=58.5 TDS=228 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:00] [LIVE] node1 ph=6.68 NTU=36.8 TDS=287 T=20.8 F=11.0 | buffer=1 BURST
+[21:56:01] [LIVE] node2 ph=6.95 NTU=58.4 TDS=227 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:01] [LIVE] node1 ph=6.68 NTU=36.4 TDS=285 T=20.8 F=10.8 | buffer=1 BURST
+[21:56:02] [LIVE] node2 ph=6.94 NTU=57.9 TDS=227 T=21.2 F=10.1 | buffer=1 BURST
+[21:56:03] [LIVE] node1 ph=6.68 NTU=36.4 TDS=287 T=20.8 F=11.0 | buffer=1 BURST
+[21:56:03] [LIVE] node2 ph=6.94 NTU=57.5 TDS=227 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:03] [LIVE] node1 ph=6.69 NTU=36.1 TDS=286 T=20.8 F=10.9 | buffer=1 BURST
+[21:56:04] [LIVE] node2 ph=6.94 NTU=56.8 TDS=226 T=21.2 F=9.8 | buffer=1 BURST
+[21:56:04] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.6 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:04] [LIVE] node1 ph=6.68 NTU=36.1 TDS=286 T=20.9 F=11.0 | buffer=1 BURST
+[21:56:05] [LIVE] node2 ph=6.94 NTU=56.8 TDS=226 T=21.2 F=9.8 | buffer=1 BURST
+[21:56:05] [LIVE] node1 ph=6.67 NTU=35.8 TDS=286 T=20.8 F=10.8 | buffer=1 BURST
+[21:56:06] [LIVE] node2 ph=6.94 NTU=56.0 TDS=226 T=21.2 F=9.9 | buffer=1 BURST
+[21:56:07] [LIVE] node1 ph=6.68 NTU=35.4 TDS=286 T=20.8 F=10.8 | buffer=1 BURST
+[21:56:07] [LIVE] node2 ph=6.94 NTU=55.8 TDS=225 T=21.2 F=9.7 | buffer=1 BURST
+[21:56:07] [LIVE] node1 ph=6.68 NTU=34.9 TDS=287 T=20.9 F=10.9 | buffer=1 BURST
+[21:56:08] [LIVE] node2 ph=6.94 NTU=55.4 TDS=224 T=21.2 F=9.8 | buffer=1 BURST
+[21:56:08] [LIVE] node1 ph=6.68 NTU=34.7 TDS=286 T=20.9 F=11.0 | buffer=1 BURST
+[21:56:09] [LIVE] node2 ph=6.94 NTU=54.7 TDS=224 T=21.2 F=9.9 | buffer=1 BURST
+[21:56:09] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.6 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:09] [LIVE] node1 ph=6.68 NTU=34.4 TDS=285 T=20.8 F=11.1 | buffer=1 BURST
+[21:56:10] [LIVE] node2 ph=6.94 NTU=54.5 TDS=225 T=21.2 F=9.8 | buffer=1 BURST
+[21:56:10] [LIVE] node1 ph=6.69 NTU=34.4 TDS=284 T=20.9 F=11.0 | buffer=1 BURST
+[21:56:11] [LIVE] node2 ph=6.94 NTU=54.4 TDS=223 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:12] [LIVE] node1 ph=6.68 NTU=34.4 TDS=284 T=20.9 F=11.0 | buffer=1 BURST
+[21:56:12] [LIVE] node2 ph=6.94 NTU=53.8 TDS=224 T=21.2 F=10.2 | buffer=1 BURST
+[21:56:12] [LIVE] node1 ph=6.69 NTU=34.3 TDS=284 T=20.9 F=10.9 | buffer=1 BURST
+[21:56:13] [LIVE] node2 ph=6.94 NTU=53.6 TDS=223 T=21.2 F=9.9 | buffer=1 BURST
+[21:56:13] [LIVE] node1 ph=6.68 NTU=34.3 TDS=284 T=20.8 F=11.0 | buffer=1 BURST
+[21:56:14] [LIVE] node2 ph=6.94 NTU=53.7 TDS=223 T=21.2 F=9.9 | buffer=1 BURST
+[21:56:14] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.7 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:15] [LIVE] node1 ph=6.69 NTU=34.2 TDS=283 T=20.8 F=11.0 | buffer=1 BURST
+[21:56:15] [LIVE] node2 ph=6.94 NTU=53.2 TDS=223 T=21.2 F=10.1 | buffer=1 BURST
+[21:56:15] [LIVE] node1 ph=6.70 NTU=34.1 TDS=283 T=20.8 F=11.0 | buffer=1
+[21:56:16] [LIVE] node2 ph=6.94 NTU=53.3 TDS=222 T=21.2 F=10.1 | buffer=1 BURST
+[21:56:16] [LIVE] node2 ph=6.94 NTU=53.4 TDS=223 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:17] [LIVE] node2 ph=6.95 NTU=53.5 TDS=222 T=21.2 F=10.1 | buffer=1 BURST
+[21:56:19] [LIVE] node2 ph=6.94 NTU=52.8 TDS=223 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:19] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.7 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:19] [LIVE] node2 ph=6.95 NTU=52.7 TDS=221 T=21.2 F=10.1 | buffer=1 BURST
+[21:56:20] [LIVE] node1 ph=6.71 NTU=33.5 TDS=280 T=20.9 F=11.0 | buffer=1
+[21:56:21] [LIVE] node2 ph=6.96 NTU=52.5 TDS=221 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:21] [LIVE] node2 ph=6.95 NTU=52.1 TDS=222 T=21.2 F=9.9 | buffer=1 BURST
+[21:56:22] [LIVE] node2 ph=6.95 NTU=51.8 TDS=221 T=21.2 F=10.1 | buffer=1 BURST
+[21:56:24] [LIVE] node2 ph=6.94 NTU=51.5 TDS=221 T=21.2 F=10.1 | buffer=1 BURST
+[21:56:24] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.8 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:24] [LIVE] node2 ph=6.96 NTU=51.6 TDS=220 T=21.2 F=10.1 | buffer=1 BURST
+[21:56:25] [LIVE] node1 ph=6.71 NTU=32.3 TDS=279 T=20.9 F=11.1 | buffer=1
+[21:56:26] [LIVE] node2 ph=6.95 NTU=51.4 TDS=220 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:26] [LIVE] node2 ph=6.94 NTU=50.8 TDS=220 T=21.2 F=9.9 | buffer=1 BURST
+[21:56:28] [LIVE] node2 ph=6.95 NTU=51.0 TDS=218 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:29] [LIVE] node2 ph=6.96 NTU=50.5 TDS=219 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:29] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.8 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:29] [LIVE] node2 ph=6.95 NTU=50.5 TDS=218 T=21.2 F=9.9 | buffer=1 BURST
+[21:56:30] [LIVE] node1 ph=6.72 NTU=32.0 TDS=277 T=20.9 F=11.2 | buffer=1
+[21:56:31] [LIVE] node2 ph=6.95 NTU=50.4 TDS=218 T=21.2 F=9.9 | buffer=1 BURST
+[21:56:31] [LIVE] node2 ph=6.96 NTU=50.0 TDS=218 T=21.3 F=10.2 | buffer=1 BURST
+[21:56:33] [LIVE] node2 ph=6.96 NTU=50.4 TDS=218 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:34] [LIVE] node2 ph=6.95 NTU=50.0 TDS=218 T=21.3 F=10.1 | buffer=1 BURST
+[21:56:34] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.9 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:34] [LIVE] node2 ph=6.96 NTU=49.8 TDS=218 T=21.2 F=10.0 | buffer=1 BURST
+[21:56:35] [LIVE] node1 ph=6.74 NTU=31.4 TDS=276 T=20.9 F=11.0 | buffer=1
+[21:56:36] [LIVE] node2 ph=6.97 NTU=49.9 TDS=216 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:36] [LIVE] node2 ph=6.96 NTU=49.2 TDS=218 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:38] [LIVE] node2 ph=6.96 NTU=48.9 TDS=217 T=21.3 F=9.8 | buffer=1 BURST
+[21:56:38] [LIVE] node2 ph=6.95 NTU=48.7 TDS=216 T=21.3 F=9.8 | buffer=1 BURST
+[21:56:39] [LIVE] node3 ph=-- NTU=-- TDS=-- T=23.9 F=0.0 | buffer=1 SUPPLY-CUT (ph/NTU/TDS withheld)
+[21:56:39] [LIVE] node2 ph=6.96 NTU=48.5 TDS=216 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:40] [LIVE] node1 ph=6.73 NTU=29.6 TDS=275 T=20.9 F=11.1 | buffer=1
+[21:56:41] [LIVE] node2 ph=6.96 NTU=48.3 TDS=215 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:42] [EVENT] supply restored on node3
+[21:56:42] [LIVE] node2 ph=6.97 NTU=48.0 TDS=215 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:43] [LIVE] node2 ph=6.96 NTU=47.7 TDS=215 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:44] [LIVE] node2 ph=6.95 NTU=47.9 TDS=215 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:44] [LIVE] node3 ph=6.87 NTU=23.1 TDS=224 T=23.8 F=12.7 | buffer=1
+[21:56:44] [LIVE] node2 ph=6.96 NTU=47.6 TDS=214 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:45] [LIVE] node1 ph=6.74 NTU=28.0 TDS=272 T=20.9 F=11.2 | buffer=1
+[21:56:46] [LIVE] node2 ph=6.97 NTU=47.2 TDS=215 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:46] [LIVE] node2 ph=6.97 NTU=47.2 TDS=215 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:48] [LIVE] node2 ph=6.97 NTU=46.9 TDS=215 T=21.3 F=9.8 | buffer=1 BURST
+[21:56:48] [LIVE] node2 ph=6.96 NTU=46.7 TDS=215 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:49] [LIVE] node3 ph=6.87 NTU=22.9 TDS=222 T=23.6 F=13.0 | buffer=1
+[21:56:49] [LIVE] node2 ph=6.96 NTU=46.2 TDS=214 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:50] [LIVE] node1 ph=6.74 NTU=27.7 TDS=272 T=20.9 F=11.3 | buffer=1
+[21:56:51] [LIVE] node2 ph=6.96 NTU=45.5 TDS=214 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:51] [LIVE] node2 ph=6.96 NTU=44.8 TDS=212 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:53] [LIVE] node2 ph=6.96 NTU=44.5 TDS=213 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:53] [LIVE] node2 ph=6.96 NTU=44.3 TDS=212 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:54] [LIVE] node3 ph=6.88 NTU=22.6 TDS=220 T=23.5 F=12.9 | buffer=1
+[21:56:54] [LIVE] node2 ph=6.96 NTU=44.1 TDS=213 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:55] [LIVE] node1 ph=6.74 NTU=27.2 TDS=272 T=21.0 F=11.2 | buffer=1
+[21:56:56] [LIVE] node2 ph=6.95 NTU=44.1 TDS=213 T=21.3 F=10.0 | buffer=1 BURST
+[21:56:57] [LIVE] node2 ph=6.95 NTU=44.5 TDS=213 T=21.3 F=10.2 | buffer=1 BURST
+[21:56:57] [LIVE] node2 ph=6.95 NTU=44.3 TDS=212 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:58] [LIVE] node2 ph=6.96 NTU=44.3 TDS=213 T=21.3 F=9.9 | buffer=1 BURST
+[21:56:59] [LIVE] node3 ph=6.88 NTU=21.8 TDS=219 T=23.3 F=12.9 | buffer=1
+[21:56:59] [LIVE] node2 ph=6.95 NTU=44.3 TDS=212 T=21.3 F=10.0 | buffer=1 BURST
+[21:57:00] [LIVE] node1 ph=6.74 NTU=26.4 TDS=269 T=21.0 F=11.4 | buffer=1
+[21:57:01] [LIVE] node2 ph=6.95 NTU=44.2 TDS=213 T=21.3 F=10.2 | buffer=1 BURST
+[21:57:01] [LIVE] node2 ph=6.96 NTU=43.8 TDS=212 T=21.3 F=9.9 | buffer=1 BURST
+[21:57:02] [LIVE] node2 ph=6.95 NTU=43.8 TDS=211 T=21.3 F=10.0 | buffer=1 BURST
+[21:57:03] [LIVE] node2 ph=6.95 NTU=43.8 TDS=211 T=21.3 F=9.8 | buffer=1 BURST
+[21:57:04] [LIVE] node3 ph=6.87 NTU=21.1 TDS=216 T=23.3 F=13.0 | buffer=1
+[21:57:04] [LIVE] node2 ph=6.95 NTU=43.5 TDS=212 T=21.3 F=9.8 | buffer=1 BURST
+[21:57:06] [LIVE] node1 ph=6.75 NTU=26.4 TDS=268 T=21.0 F=11.6 | buffer=1
+[21:57:06] [LIVE] node2 ph=6.96 NTU=43.8 TDS=211 T=21.3 F=9.8 | buffer=1 BURST
+[21:57:06] [LIVE] node2 ph=6.96 NTU=43.6 TDS=210 T=21.3 F=9.8 | buffer=1 BURST
+[21:57:07] [LIVE] node2 ph=6.96 NTU=43.4 TDS=209 T=21.3 F=9.5 | buffer=1 BURST
+[21:57:08] [LIVE] node2 ph=6.97 NTU=42.9 TDS=209 T=21.3 F=9.7 | buffer=1 BURST
+[21:57:09] [LIVE] node3 ph=6.88 NTU=20.4 TDS=216 T=23.2 F=13.1 | buffer=1
+[21:57:10] [LIVE] node2 ph=6.96 NTU=42.8 TDS=209 T=21.3 F=9.6 | buffer=1 BURST
+[21:57:11] [LIVE] node1 ph=6.75 NTU=25.5 TDS=265 T=21.0 F=11.2 | buffer=1
+[21:57:11] [LIVE] node2 ph=6.96 NTU=42.6 TDS=208 T=21.3 F=9.8 | buffer=1 BURST
+[21:57:11] [LIVE] node2 ph=6.96 NTU=42.1 TDS=209 T=21.3 F=9.7 | buffer=1 BURST
+[21:57:12] [LIVE] node2 ph=6.96 NTU=41.8 TDS=209 T=21.3 F=9.7 | buffer=1 BURST
+[21:57:13] [LIVE] node2 ph=6.96 NTU=41.6 TDS=208 T=21.3 F=9.8 | buffer=1 BURST
+[21:57:14] [LIVE] node3 ph=6.88 NTU=19.9 TDS=216 T=23.2 F=13.1 | buffer=1
+[21:57:15] [LIVE] node2 ph=6.96 NTU=41.0 TDS=208 T=21.3 F=9.8 | buffer=1 BURST
+[21:57:15] [LIVE] node1 ph=6.75 NTU=25.2 TDS=264 T=21.0 F=11.1 | buffer=1
+[21:57:16] [LIVE] node2 ph=6.97 NTU=41.1 TDS=208 T=21.3 F=9.7 | buffer=1 BURST
+[21:57:16] [LIVE] node2 ph=6.97 NTU=40.9 TDS=206 T=21.3 F=9.8 | buffer=1 BURST
+[21:57:18] [LIVE] node2 ph=6.97 NTU=40.9 TDS=207 T=21.3 F=9.6 | buffer=1 BURST
+[21:57:19] [LIVE] node2 ph=6.98 NTU=40.7 TDS=206 T=21.3 F=9.7 | buffer=1 BURST
+[21:57:19] [LIVE] node3 ph=6.88 NTU=19.3 TDS=215 T=23.1 F=13.0 | buffer=1
+[21:57:19] [LIVE] node2 ph=6.98 NTU=40.6 TDS=206 T=21.3 F=9.7 | buffer=1 BURST
+[21:57:20] [LIVE] node1 ph=6.76 NTU=24.9 TDS=262 T=21.0 F=11.1 | buffer=1
+[21:57:21] [LIVE] node2 ph=6.98 NTU=40.5 TDS=207 T=21.3 F=9.7 | buffer=1 BURST
+[21:57:21] [LIVE] node2 ph=6.98 NTU=40.5 TDS=207 T=21.3 F=9.9 | buffer=1 BURST
+[21:57:22] [LIVE] node2 ph=6.98 NTU=40.6 TDS=206 T=21.3 F=9.9 | buffer=1 BURST
+[21:57:23] [LIVE] node2 ph=6.98 NTU=40.0 TDS=206 T=21.3 F=10.0 | buffer=1 BURST
+[21:57:24] [LIVE] node3 ph=6.87 NTU=18.9 TDS=217 T=23.1 F=13.0 | buffer=1
+[21:57:25] [LIVE] node2 ph=6.98 NTU=39.9 TDS=207 T=21.3 F=9.7 | buffer=1
+[21:57:25] [LIVE] node1 ph=6.76 NTU=24.1 TDS=261 T=21.0 F=10.8 | buffer=1
+[21:57:28] [LIVE] node3 ph=6.87 NTU=18.7 TDS=215 T=23.0 F=12.7 | buffer=1
+[21:57:29] [LIVE] node2 ph=7.00 NTU=39.0 TDS=207 T=21.4 F=10.1 | buffer=1
+[21:57:31] [LIVE] node1 ph=6.74 NTU=23.0 TDS=261 T=21.0 F=10.7 | buffer=1
+[21:57:34] [LIVE] node3 ph=6.87 NTU=18.2 TDS=214 T=23.0 F=12.5 | buffer=1
+[21:57:34] [LIVE] node2 ph=7.00 NTU=38.0 TDS=208 T=21.4 F=10.0 | buffer=1
+[21:57:35] [LIVE] node1 ph=6.77 NTU=22.3 TDS=261 T=21.0 F=10.9 | buffer=1
+[21:57:38] [LIVE] node3 ph=6.88 NTU=17.8 TDS=213 T=23.0 F=12.7 | buffer=1
+[21:57:39] [LIVE] node2 ph=6.99 NTU=36.4 TDS=207 T=21.4 F=10.1 | buffer=1
+[21:57:40] [LIVE] node1 ph=6.78 NTU=21.5 TDS=259 T=21.0 F=10.8 | buffer=1
+[21:57:43] [LIVE] node3 ph=6.89 NTU=17.0 TDS=214 T=23.0 F=12.7 | buffer=1
+[21:57:45] [LIVE] node2 ph=6.98 NTU=35.3 TDS=206 T=21.4 F=10.0 | buffer=1
+[21:57:45] [LIVE] node1 ph=6.78 NTU=21.3 TDS=258 T=21.0 F=11.0 | buffer=1
+[21:57:48] [LIVE] node3 ph=6.89 NTU=16.5 TDS=214 T=22.9 F=12.8 | buffer=1
+[21:57:49] [LIVE] node2 ph=7.00 NTU=35.0 TDS=205 T=21.4 F=10.1 | buffer=1
+[21:57:50] [LIVE] node1 ph=6.79 NTU=20.4 TDS=258 T=21.0 F=11.0 | buffer=1
+[21:57:51] [EVENT] pH excursion on node3, +1.8 pH (alkaline dosing fault)
+[21:57:53] [LIVE] node3 ph=7.18 NTU=15.9 TDS=216 T=22.9 F=12.6 | buffer=1
+[21:57:54] [LIVE] node2 ph=7.00 NTU=34.3 TDS=203 T=21.4 F=10.0 | buffer=1
+[21:57:55] [LIVE] node1 ph=6.80 NTU=20.2 TDS=258 T=21.0 F=10.9 | buffer=1
+[21:57:59] [LIVE] node3 ph=7.93 NTU=15.4 TDS=225 T=22.9 F=12.8 | buffer=1
+[21:58:00] [LIVE] node2 ph=7.01 NTU=32.7 TDS=203 T=21.4 F=10.0 | buffer=1
+[21:58:00] [LIVE] node1 ph=6.80 NTU=20.4 TDS=256 T=21.1 F=11.0 | buffer=1
+[21:58:03] [LIVE] node3 ph=8.69 NTU=14.9 TDS=236 T=22.9 F=13.0 | buffer=1 BURST
+[21:58:04] [LIVE] node2 ph=7.01 NTU=31.5 TDS=203 T=21.4 F=10.2 | buffer=1
+[21:58:05] [LIVE] node3 ph=8.68 NTU=15.0 TDS=234 T=22.9 F=12.9 | buffer=1 BURST
+[21:58:05] [LIVE] node1 ph=6.79 NTU=19.8 TDS=254 T=21.0 F=11.0 | buffer=1
+[21:58:06] [LIVE] node3 ph=8.68 NTU=14.8 TDS=234 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:06] [LIVE] node3 ph=8.67 NTU=14.9 TDS=234 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:08] [LIVE] node3 ph=8.67 NTU=14.5 TDS=235 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:09] [LIVE] node3 ph=8.66 NTU=14.5 TDS=235 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:10] [LIVE] node2 ph=7.01 NTU=31.4 TDS=201 T=21.4 F=10.0 | buffer=1
+[21:58:10] [LIVE] node3 ph=8.65 NTU=14.6 TDS=234 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:10] [LIVE] node1 ph=6.79 NTU=19.2 TDS=254 T=21.1 F=10.9 | buffer=1
+[21:58:11] [LIVE] node3 ph=8.65 NTU=14.8 TDS=234 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:11] [LIVE] node3 ph=8.64 NTU=14.8 TDS=235 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:12] [LIVE] node3 ph=8.64 NTU=14.8 TDS=233 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:13] [LIVE] node3 ph=8.63 NTU=14.8 TDS=234 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:15] [LIVE] node2 ph=7.01 NTU=30.4 TDS=200 T=21.4 F=10.0 | buffer=1
+[21:58:15] [LIVE] node3 ph=8.63 NTU=14.8 TDS=232 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:15] [LIVE] node1 ph=6.80 NTU=18.9 TDS=252 T=21.1 F=10.8 | buffer=1
+[21:58:16] [LIVE] node3 ph=8.63 NTU=14.6 TDS=234 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:16] [LIVE] node3 ph=8.62 NTU=14.6 TDS=233 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:17] [LIVE] node3 ph=8.61 NTU=14.5 TDS=233 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:18] [LIVE] node3 ph=8.61 NTU=14.3 TDS=233 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:19] [LIVE] node2 ph=7.03 NTU=29.6 TDS=199 T=21.4 F=10.1 | buffer=1
+[21:58:20] [LIVE] node3 ph=8.61 NTU=14.5 TDS=233 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:20] [LIVE] node1 ph=6.80 NTU=18.4 TDS=253 T=21.0 F=11.0 | buffer=1
+[21:58:21] [LIVE] node3 ph=8.60 NTU=14.5 TDS=233 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:22] [LIVE] node3 ph=8.59 NTU=14.4 TDS=233 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:22] [LIVE] node3 ph=8.58 NTU=14.7 TDS=233 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:23] [LIVE] node3 ph=8.58 NTU=14.6 TDS=233 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:24] [LIVE] node2 ph=7.02 NTU=29.4 TDS=199 T=21.4 F=9.9 | buffer=1
+[21:58:25] [LIVE] node3 ph=8.58 NTU=14.5 TDS=234 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:25] [LIVE] node1 ph=6.80 NTU=17.8 TDS=253 T=21.0 F=10.7 | buffer=1
+[21:58:26] [LIVE] node3 ph=8.57 NTU=14.1 TDS=233 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:27] [LIVE] node3 ph=8.57 NTU=14.2 TDS=233 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:27] [LIVE] node3 ph=8.57 NTU=14.2 TDS=232 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:28] [LIVE] node3 ph=8.57 NTU=14.0 TDS=232 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:30] [LIVE] node2 ph=7.02 NTU=28.5 TDS=197 T=21.4 F=10.0 | buffer=1
+[21:58:30] [LIVE] node3 ph=8.56 NTU=14.2 TDS=232 T=22.9 F=12.9 | buffer=1 BURST
+[21:58:30] [LIVE] node1 ph=6.81 NTU=17.0 TDS=251 T=21.0 F=10.7 | buffer=1
+[21:58:31] [LIVE] node3 ph=8.56 NTU=14.1 TDS=232 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:31] [LIVE] node3 ph=8.55 NTU=14.0 TDS=231 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:32] [LIVE] node3 ph=8.54 NTU=13.9 TDS=231 T=22.9 F=12.5 | buffer=1 BURST
+[21:58:33] [LIVE] node3 ph=8.53 NTU=14.0 TDS=230 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:34] [LIVE] node2 ph=7.04 NTU=27.8 TDS=195 T=21.4 F=10.0 | buffer=1
+[21:58:35] [LIVE] node3 ph=8.53 NTU=13.8 TDS=231 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:35] [LIVE] node1 ph=6.81 NTU=17.1 TDS=248 T=21.1 F=10.8 | buffer=1
+[21:58:36] [LIVE] node3 ph=8.52 NTU=13.9 TDS=231 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:36] [LIVE] node3 ph=8.52 NTU=13.6 TDS=231 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:37] [LIVE] node3 ph=8.52 NTU=13.6 TDS=231 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:38] [LIVE] node3 ph=8.51 NTU=13.8 TDS=229 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:39] [LIVE] node2 ph=7.04 NTU=26.8 TDS=195 T=21.4 F=9.8 | buffer=1
+[21:58:40] [LIVE] node3 ph=8.51 NTU=13.5 TDS=230 T=22.9 F=12.9 | buffer=1 BURST
+[21:58:41] [LIVE] node1 ph=6.81 NTU=16.5 TDS=249 T=21.1 F=10.7 | buffer=1
+[21:58:41] [LIVE] node3 ph=8.49 NTU=13.2 TDS=230 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:41] [LIVE] node3 ph=8.49 NTU=13.2 TDS=230 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:42] [LIVE] node3 ph=8.50 NTU=13.1 TDS=230 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:43] [LIVE] node3 ph=8.50 NTU=13.1 TDS=231 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:44] [LIVE] node2 ph=7.04 NTU=26.0 TDS=194 T=21.5 F=9.8 | buffer=1
+[21:58:45] [LIVE] node3 ph=8.49 NTU=13.0 TDS=231 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:45] [LIVE] node1 ph=6.82 NTU=16.1 TDS=248 T=21.1 F=10.9 | buffer=1
+[21:58:46] [LIVE] node3 ph=8.48 NTU=12.8 TDS=229 T=22.9 F=12.5 | buffer=1 BURST
+[21:58:46] [LIVE] node3 ph=8.48 NTU=12.7 TDS=229 T=22.9 F=12.8 | buffer=1 BURST
+[21:58:47] [LIVE] node3 ph=8.47 NTU=12.7 TDS=228 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:48] [LIVE] node3 ph=8.46 NTU=12.7 TDS=229 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:49] [LIVE] node2 ph=7.05 NTU=25.6 TDS=192 T=21.5 F=10.2 | buffer=1
+[21:58:50] [LIVE] node3 ph=8.46 NTU=12.8 TDS=229 T=22.9 F=12.9 | buffer=1 BURST
+[21:58:50] [LIVE] node1 ph=6.83 NTU=15.9 TDS=247 T=21.1 F=10.8 | buffer=1
+[21:58:51] [LIVE] node3 ph=8.46 NTU=12.8 TDS=228 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:51] [LIVE] node3 ph=8.45 NTU=12.8 TDS=228 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:52] [LIVE] node3 ph=8.45 NTU=12.9 TDS=227 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:53] [LIVE] node3 ph=8.45 NTU=13.0 TDS=228 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:55] [LIVE] node2 ph=7.06 NTU=25.2 TDS=190 T=21.5 F=10.4 | buffer=1
+[21:58:55] [LIVE] node3 ph=8.44 NTU=12.8 TDS=228 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:55] [LIVE] node1 ph=6.84 NTU=15.7 TDS=246 T=21.1 F=11.0 | buffer=1
+[21:58:56] [LIVE] node3 ph=8.43 NTU=12.9 TDS=228 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:56] [LIVE] node3 ph=8.43 NTU=12.8 TDS=227 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:57] [LIVE] node3 ph=8.43 NTU=12.7 TDS=227 T=22.9 F=12.7 | buffer=1 BURST
+[21:58:58] [LIVE] node3 ph=8.42 NTU=12.7 TDS=227 T=22.9 F=12.6 | buffer=1 BURST
+[21:58:59] [LIVE] node2 ph=7.08 NTU=24.7 TDS=190 T=21.5 F=10.2 | buffer=1
+[21:59:00] [LIVE] node3 ph=8.42 NTU=12.7 TDS=227 T=22.9 F=12.6 | buffer=1 BURST
+[21:59:01] [LIVE] node1 ph=6.84 NTU=15.5 TDS=244 T=21.1 F=11.1 | buffer=1
+[21:59:01] [LIVE] node3 ph=8.41 NTU=12.6 TDS=227 T=22.9 F=12.7 | buffer=1 BURST
+[21:59:01] [LIVE] node3 ph=8.41 NTU=12.6 TDS=227 T=22.9 F=12.7 | buffer=1 BURST
+[21:59:03] [LIVE] node3 ph=8.40 NTU=12.6 TDS=227 T=22.9 F=12.9 | buffer=1 BURST
+[21:59:04] [LIVE] node3 ph=8.40 NTU=12.5 TDS=227 T=22.9 F=12.7 | buffer=1 BURST
+[21:59:05] [LIVE] node2 ph=7.08 NTU=24.8 TDS=190 T=21.5 F=10.2 | buffer=1
+[21:59:05] [LIVE] node3 ph=8.39 NTU=12.5 TDS=227 T=22.9 F=12.8 | buffer=1 BURST
+[21:59:05] [LIVE] node1 ph=6.85 NTU=14.9 TDS=245 T=21.1 F=11.2 | buffer=1
+[21:59:06] [LIVE] node3 ph=8.39 NTU=12.4 TDS=226 T=22.9 F=12.8 | buffer=1 BURST
+[21:59:06] [LIVE] node3 ph=8.39 NTU=12.2 TDS=225 T=23.0 F=12.7 | buffer=1 BURST
+[21:59:07] [LIVE] node3 ph=8.38 NTU=11.9 TDS=224 T=23.0 F=12.9 | buffer=1 BURST
+[21:59:08] [LIVE] node3 ph=8.39 NTU=11.9 TDS=225 T=22.9 F=12.5 | buffer=1 BURST
+[21:59:09] [LIVE] node2 ph=7.08 NTU=24.2 TDS=190 T=21.5 F=10.4 | buffer=1
+[21:59:10] [LIVE] node3 ph=8.38 NTU=12.0 TDS=224 T=23.0 F=12.7 | buffer=1 BURST
+[21:59:11] [LIVE] node1 ph=6.85 NTU=14.7 TDS=244 T=21.1 F=11.0 | buffer=1
+[21:59:11] [LIVE] node3 ph=8.37 NTU=11.8 TDS=224 T=23.0 F=12.6 | buffer=1 BURST
+[21:59:11] [LIVE] node3 ph=8.37 NTU=11.7 TDS=223 T=23.0 F=12.7 | buffer=1 BURST
+[21:59:12] [LIVE] node3 ph=8.36 NTU=11.6 TDS=223 T=23.0 F=12.8 | buffer=1 BURST
+[21:59:13] [LIVE] node3 ph=8.37 NTU=11.7 TDS=224 T=23.0 F=12.7 | buffer=1 BURST
+[21:59:14] [LIVE] node2 ph=7.09 NTU=23.3 TDS=189 T=21.5 F=10.4 | buffer=1
+[21:59:15] [LIVE] node3 ph=8.35 NTU=11.8 TDS=224 T=23.0 F=12.5 | buffer=1 BURST
+[21:59:15] [LIVE] node1 ph=6.85 NTU=14.4 TDS=242 T=21.1 F=11.1 | buffer=1
+[21:59:16] [LIVE] node3 ph=8.36 NTU=11.7 TDS=223 T=23.0 F=12.4 | buffer=1 BURST
+[21:59:16] [LIVE] node3 ph=8.34 NTU=11.7 TDS=223 T=23.0 F=12.6 | buffer=1 BURST
+[21:59:18] [LIVE] node3 ph=8.36 NTU=11.6 TDS=222 T=23.0 F=12.6 | buffer=1 BURST
+[21:59:18] [LIVE] node3 ph=8.33 NTU=11.6 TDS=223 T=23.0 F=12.5 | buffer=1 BURST
+[21:59:20] [LIVE] node2 ph=7.09 NTU=22.9 TDS=187 T=21.5 F=10.1 | buffer=1
+[21:59:20] [LIVE] node3 ph=8.33 NTU=11.5 TDS=222 T=23.0 F=12.5 | buffer=1 BURST
+[21:59:20] [LIVE] node1 ph=6.86 NTU=13.8 TDS=242 T=21.1 F=10.8 | buffer=1
+[21:59:21] [LIVE] node3 ph=8.33 NTU=11.3 TDS=223 T=23.0 F=12.5 | buffer=1 BURST
+[21:59:21] [LIVE] node3 ph=8.32 NTU=11.0 TDS=222 T=23.0 F=12.6 | buffer=1 BURST
+[21:59:22] [LIVE] node3 ph=8.32 NTU=11.1 TDS=221 T=23.0 F=12.4 | buffer=1 BURST
+[21:59:23] [LIVE] node3 ph=8.32 NTU=11.0 TDS=221 T=23.0 F=12.3 | buffer=1 BURST
+[21:59:24] [LIVE] node2 ph=7.10 NTU=22.1 TDS=188 T=21.5 F=10.1 | buffer=1
+[21:59:25] [LIVE] node3 ph=8.31 NTU=10.9 TDS=221 T=23.0 F=12.4 | buffer=1 BURST
+[21:59:26] [LIVE] node1 ph=6.86 NTU=13.7 TDS=242 T=21.1 F=11.0 | buffer=1
+[21:59:26] [LIVE] node3 ph=8.30 NTU=11.0 TDS=221 T=23.0 F=12.5 | buffer=1
+[21:59:29] [LIVE] node2 ph=7.09 NTU=21.2 TDS=187 T=21.5 F=10.0 | buffer=1
+[21:59:30] [LIVE] node1 ph=6.85 NTU=13.0 TDS=243 T=21.1 F=11.0 | buffer=1
+[21:59:31] [LIVE] node3 ph=8.28 NTU=11.1 TDS=219 T=23.0 F=12.7 | buffer=1
+[21:59:34] [LIVE] node2 ph=7.10 NTU=20.2 TDS=187 T=21.5 F=9.9 | buffer=1
+[21:59:35] [LIVE] node1 ph=6.85 NTU=12.6 TDS=242 T=21.1 F=11.1 | buffer=1
+[21:59:36] [LIVE] node3 ph=8.26 NTU=10.8 TDS=217 T=23.0 F=12.9 | buffer=1
+[21:59:40] [LIVE] node2 ph=7.10 NTU=19.6 TDS=188 T=21.5 F=10.0 | buffer=1
+[21:59:40] [LIVE] node1 ph=6.86 NTU=12.2 TDS=241 T=21.1 F=10.9 | buffer=1
+[21:59:41] [LIVE] node3 ph=8.24 NTU=10.2 TDS=215 T=23.0 F=12.7 | buffer=1
+[21:59:44] [LIVE] node2 ph=7.10 NTU=19.6 TDS=186 T=21.5 F=10.0 | buffer=1
+[21:59:45] [LIVE] node1 ph=6.87 NTU=11.7 TDS=242 T=21.1 F=10.9 | buffer=1
+[21:59:46] [LIVE] node3 ph=8.23 NTU=10.2 TDS=214 T=23.0 F=12.7 | buffer=1
+[21:59:49] [LIVE] node2 ph=7.10 NTU=18.9 TDS=185 T=21.5 F=9.9 | buffer=1
+[21:59:50] [LIVE] node1 ph=6.86 NTU=11.8 TDS=242 T=21.2 F=10.9 | buffer=1
+[21:59:51] [LIVE] node3 ph=8.21 NTU=10.1 TDS=216 T=23.0 F=12.7 | buffer=1
+[21:59:55] [LIVE] node2 ph=7.11 NTU=18.6 TDS=186 T=21.5 F=9.9 | buffer=1
+[21:59:55] [LIVE] node1 ph=6.87 NTU=11.3 TDS=242 T=21.2 F=11.0 | buffer=1
+[21:59:56] [LIVE] node3 ph=8.19 NTU=9.5 TDS=215 T=23.0 F=12.8 | buffer=1
+[21:59:59] [LIVE] node2 ph=7.12 NTU=18.2 TDS=185 T=21.6 F=10.1 | buffer=1
+[22:00:00] [LIVE] node1 ph=6.88 NTU=11.2 TDS=240 T=21.2 F=10.9 | buffer=1
+[22:00:01] [LIVE] node3 ph=8.16 NTU=9.7 TDS=213 T=23.1 F=12.8 | buffer=1
+[22:00:05] [LIVE] node2 ph=7.12 NTU=17.6 TDS=185 T=21.6 F=10.5 | buffer=1
+[22:00:05] [LIVE] node1 ph=6.89 NTU=11.2 TDS=240 T=21.2 F=11.2 | buffer=1
+[22:00:06] [LIVE] node3 ph=8.15 NTU=9.4 TDS=214 T=23.1 F=12.7 | buffer=1
+[22:00:10] [LIVE] node2 ph=7.12 NTU=17.3 TDS=184 T=21.6 F=10.4 | buffer=1
+[22:00:10] [LIVE] node1 ph=6.88 NTU=10.7 TDS=239 T=21.2 F=11.0 | buffer=1
+[22:00:11] [LIVE] node3 ph=8.14 NTU=9.0 TDS=213 T=23.1 F=12.5 | buffer=1
+[22:00:14] [LIVE] node2 ph=7.11 NTU=16.3 TDS=184 T=21.6 F=10.2 | buffer=1
+[22:00:15] [LIVE] node1 ph=6.89 NTU=10.7 TDS=240 T=21.2 F=10.9 | buffer=1
+[22:00:16] [LIVE] node3 ph=8.12 NTU=9.1 TDS=212 T=23.1 F=12.5 | buffer=1
+[22:00:19] [LIVE] node2 ph=7.12 NTU=15.5 TDS=183 T=21.6 F=10.3 | buffer=1
+[22:00:20] [LIVE] node1 ph=6.90 NTU=10.7 TDS=240 T=21.2 F=10.8 | buffer=1
+[22:00:21] [LIVE] node3 ph=8.10 NTU=9.0 TDS=211 T=23.1 F=12.7 | buffer=1
+[22:00:24] [LIVE] node2 ph=7.12 NTU=15.8 TDS=184 T=21.6 F=10.2 | buffer=1
+[22:00:25] [LIVE] node1 ph=6.89 NTU=10.4 TDS=237 T=21.2 F=10.8 | buffer=1
+[22:00:26] [LIVE] node3 ph=8.07 NTU=8.4 TDS=212 T=23.1 F=12.4 | buffer=1
+[22:00:30] [LIVE] node2 ph=7.13 NTU=15.5 TDS=181 T=21.6 F=10.1 | buffer=1
+[22:00:30] [LIVE] node1 ph=6.89 NTU=10.3 TDS=234 T=21.2 F=10.8 | buffer=1
+[22:00:31] [LIVE] node3 ph=8.08 NTU=7.8 TDS=212 T=23.1 F=12.6 | buffer=1
+[22:00:34] [LIVE] node2 ph=7.13 NTU=14.8 TDS=181 T=21.6 F=10.0 | buffer=1
+[22:00:35] [LIVE] node1 ph=6.90 NTU=10.3 TDS=233 T=21.2 F=11.0 | buffer=1
+[22:00:36] [LIVE] node3 ph=8.05 NTU=7.6 TDS=210 T=23.1 F=12.5 | buffer=1
+[22:00:39] [LIVE] node2 ph=7.14 NTU=14.2 TDS=180 T=21.6 F=10.0 | buffer=1
+[22:00:40] [LIVE] node1 ph=6.90 NTU=10.2 TDS=233 T=21.3 F=11.1 | buffer=1
+[22:00:41] [LIVE] node3 ph=8.03 NTU=7.4 TDS=212 T=23.1 F=12.7 | buffer=1
+[22:00:44] [LIVE] node2 ph=7.14 NTU=13.9 TDS=179 T=21.6 F=10.0 | buffer=1
+[22:00:46] [LIVE] node1 ph=6.91 NTU=10.3 TDS=233 T=21.3 F=10.9 | buffer=1
+[22:00:46] [LIVE] node3 ph=8.01 NTU=8.0 TDS=211 T=23.1 F=12.6 | buffer=1
+[22:00:49] [LIVE] node2 ph=7.15 NTU=13.8 TDS=179 T=21.6 F=9.8 | buffer=1
+[22:00:50] [LIVE] node1 ph=6.91 NTU=9.9 TDS=233 T=21.3 F=11.0 | buffer=1
+[22:00:51] [LIVE] node3 ph=8.00 NTU=7.6 TDS=210 T=23.2 F=12.5 | buffer=1
+[22:00:54] [LIVE] node2 ph=7.16 NTU=13.7 TDS=177 T=21.6 F=9.9 | buffer=1
+[22:00:56] [LIVE] node1 ph=6.92 NTU=10.1 TDS=232 T=21.3 F=10.8 | buffer=1
+[22:00:56] [LIVE] node3 ph=7.99 NTU=7.5 TDS=208 T=23.1 F=12.7 | buffer=1
+[22:00:59] [LIVE] node2 ph=7.16 NTU=13.8 TDS=176 T=21.7 F=10.0 | buffer=1
+[22:01:00] [LIVE] node1 ph=6.92 NTU=10.0 TDS=231 T=21.3 F=10.9 | buffer=1
+[22:01:01] [LIVE] node3 ph=7.97 NTU=7.4 TDS=208 T=23.2 F=12.6 | buffer=1
+[22:01:04] [LIVE] node2 ph=7.17 NTU=13.1 TDS=177 T=21.7 F=10.0 | buffer=1
+[22:01:06] [LIVE] node1 ph=6.92 NTU=9.6 TDS=229 T=21.3 F=10.8 | buffer=1
+[22:01:06] [LIVE] node3 ph=7.95 NTU=6.8 TDS=207 T=23.1 F=12.6 | buffer=1
+[22:01:09] [LIVE] node2 ph=7.17 NTU=12.7 TDS=177 T=21.7 F=10.1 | buffer=1
+[22:01:10] [LIVE] node1 ph=6.92 NTU=9.1 TDS=229 T=21.4 F=11.0 | buffer=1
+[22:01:11] [LIVE] node3 ph=7.94 NTU=6.5 TDS=207 T=23.2 F=12.9 | buffer=1
+[22:01:14] [LIVE] node2 ph=7.17 NTU=12.1 TDS=176 T=21.7 F=9.9 | buffer=1
+[22:01:16] [LIVE] node1 ph=6.92 NTU=9.2 TDS=227 T=21.4 F=10.9 | buffer=1
+[22:01:16] [LIVE] node3 ph=7.93 NTU=6.4 TDS=206 T=23.2 F=12.9 | buffer=1
+[22:01:19] [LIVE] node2 ph=7.17 NTU=12.4 TDS=177 T=21.7 F=9.9 | buffer=1
+[22:01:20] [LIVE] node1 ph=6.92 NTU=8.9 TDS=226 T=21.3 F=11.0 | buffer=1
+[22:01:21] [LIVE] node3 ph=7.93 NTU=6.4 TDS=206 T=23.2 F=12.7 | buffer=1
+[22:01:24] [LIVE] node2 ph=7.18 NTU=12.0 TDS=175 T=21.7 F=10.0 | buffer=1
+[22:01:25] [LIVE] node1 ph=6.92 NTU=8.7 TDS=226 T=21.3 F=10.9 | buffer=1
+[22:01:26] [LIVE] node3 ph=7.90 NTU=6.4 TDS=206 T=23.2 F=12.6 | buffer=1
+[22:01:30] [LIVE] node2 ph=7.17 NTU=12.0 TDS=177 T=21.7 F=10.0 | buffer=1
+[22:01:31] [LIVE] node1 ph=6.93 NTU=8.6 TDS=227 T=21.4 F=10.8 | buffer=1
+[22:01:31] [LIVE] node3 ph=7.89 NTU=6.2 TDS=207 T=23.2 F=12.5 | buffer=1
+[22:01:34] [LIVE] node2 ph=7.18 NTU=11.7 TDS=175 T=21.7 F=9.9 | buffer=1
+[22:01:35] [LIVE] node1 ph=6.93 NTU=8.6 TDS=224 T=21.4 F=10.9 | buffer=1
+[22:01:36] [LIVE] node3 ph=7.87 NTU=6.3 TDS=205 T=23.2 F=12.5 | buffer=1
+[22:01:39] [LIVE] node2 ph=7.18 NTU=11.9 TDS=176 T=21.7 F=10.0 | buffer=1
+[22:01:40] [LIVE] node1 ph=6.93 NTU=8.6 TDS=226 T=21.4 F=11.3 | buffer=1
+[22:01:41] [LIVE] node3 ph=7.85 NTU=5.9 TDS=205 T=23.2 F=12.6 | buffer=1
+[22:01:44] [LIVE] node2 ph=7.19 NTU=11.7 TDS=174 T=21.7 F=9.7 | buffer=1
+[22:01:45] [LIVE] node1 ph=6.94 NTU=8.2 TDS=225 T=21.4 F=11.3 | buffer=1
+[22:01:46] [LIVE] node3 ph=7.84 NTU=6.1 TDS=204 T=23.2 F=12.8 | buffer=1
+[22:01:49] [LIVE] node2 ph=7.19 NTU=11.7 TDS=174 T=21.7 F=9.7 | buffer=1
+[22:01:50] [LIVE] node1 ph=6.93 NTU=7.7 TDS=224 T=21.4 F=11.1 | buffer=1
+[22:01:51] [LIVE] node3 ph=7.84 NTU=6.2 TDS=205 T=23.2 F=12.7 | buffer=1
+[22:01:54] [LIVE] node2 ph=7.18 NTU=11.1 TDS=174 T=21.7 F=9.4 | buffer=1
+[22:01:55] [LIVE] node1 ph=6.94 NTU=7.4 TDS=223 T=21.4 F=11.1 | buffer=1
+[22:01:56] [LIVE] node3 ph=7.82 NTU=6.1 TDS=205 T=23.2 F=12.9 | buffer=1
+[22:01:59] [LIVE] node2 ph=7.19 NTU=11.0 TDS=174 T=21.7 F=9.4 | buffer=1
+[22:02:00] [LIVE] node1 ph=6.94 NTU=7.3 TDS=223 T=21.4 F=10.8 | buffer=1
+[22:02:01] [LIVE] node3 ph=7.81 NTU=5.7 TDS=205 T=23.2 F=12.8 | buffer=1
+[22:02:04] [LIVE] node2 ph=7.20 NTU=10.9 TDS=174 T=21.7 F=9.4 | buffer=1
+[22:02:06] [LIVE] node1 ph=6.94 NTU=7.6 TDS=223 T=21.4 F=10.9 | buffer=1
+[22:02:06] [LIVE] node3 ph=7.81 NTU=5.7 TDS=203 T=23.3 F=12.9 | buffer=1
+[22:02:09] [LIVE] node2 ph=7.20 NTU=10.6 TDS=173 T=21.7 F=9.6 | buffer=1
+[22:02:10] [LIVE] node1 ph=6.93 NTU=7.6 TDS=224 T=21.4 F=11.0 | buffer=1
+[22:02:11] [LIVE] node3 ph=7.79 NTU=5.4 TDS=202 T=23.3 F=12.8 | buffer=1
+[22:02:14] [LIVE] node2 ph=7.21 NTU=10.5 TDS=172 T=21.7 F=9.7 | buffer=1
+[22:02:15] [LIVE] node1 ph=6.93 NTU=7.6 TDS=222 T=21.4 F=10.7 | buffer=1
+[22:02:16] [LIVE] node3 ph=7.78 NTU=5.2 TDS=201 T=23.3 F=12.8 | buffer=1
+[22:02:19] [LIVE] node2 ph=7.21 NTU=10.2 TDS=172 T=21.8 F=9.6 | buffer=1
+[22:02:21] [LIVE] node1 ph=6.93 NTU=7.3 TDS=222 T=21.4 F=10.8 | buffer=1
+[22:02:21] [LIVE] node3 ph=7.77 NTU=5.3 TDS=202 T=23.3 F=12.9 | buffer=1
+[22:02:25] [LIVE] node2 ph=7.22 NTU=9.8 TDS=173 T=21.7 F=10.0 | buffer=1
+[22:02:25] [LIVE] node1 ph=6.93 NTU=7.1 TDS=222 T=21.4 F=11.0 | buffer=1
+[22:02:26] [LIVE] node3 ph=7.75 NTU=5.5 TDS=200 T=23.3 F=12.6 | buffer=1
+[22:02:30] [LIVE] node2 ph=7.22 NTU=10.0 TDS=173 T=21.8 F=9.8 | buffer=1
+[22:02:30] [LIVE] node1 ph=6.94 NTU=6.9 TDS=222 T=21.4 F=11.1 | buffer=1
+[22:02:31] [LIVE] node3 ph=7.73 NTU=6.1 TDS=200 T=23.3 F=13.0 | buffer=1
+[22:02:34] [LIVE] node2 ph=7.22 NTU=9.6 TDS=172 T=21.8 F=9.9 | buffer=1
+[22:02:35] [LIVE] node1 ph=6.93 NTU=6.7 TDS=222 T=21.4 F=11.0 | buffer=1
+[22:02:36] [LIVE] node3 ph=7.72 NTU=5.8 TDS=200 T=23.3 F=12.6 | buffer=1
+[22:02:39] [LIVE] node2 ph=7.23 NTU=9.4 TDS=173 T=21.7 F=10.0 | buffer=1
+[22:02:40] [LIVE] node1 ph=6.94 NTU=6.7 TDS=221 T=21.4 F=11.0 | buffer=1
+[22:02:41] [LIVE] node3 ph=7.71 NTU=5.8 TDS=200 T=23.3 F=12.8 | buffer=1
+[22:02:45] [LIVE] node2 ph=7.23 NTU=9.3 TDS=171 T=21.8 F=9.9 | buffer=1
+[22:02:45] [LIVE] node1 ph=6.93 NTU=6.6 TDS=219 T=21.5 F=10.8 | buffer=1
+[22:02:46] [LIVE] node3 ph=7.69 NTU=5.7 TDS=198 T=23.3 F=12.9 | buffer=1
+[22:02:49] [LIVE] node2 ph=7.23 NTU=8.6 TDS=171 T=21.7 F=9.9 | buffer=1
+[22:02:50] [LIVE] node1 ph=6.92 NTU=6.2 TDS=219 T=21.4 F=10.8 | buffer=1
+[22:02:51] [LIVE] node3 ph=7.68 NTU=6.0 TDS=198 T=23.3 F=12.9 | buffer=1
+[22:02:54] [LIVE] node2 ph=7.22 NTU=8.1 TDS=170 T=21.8 F=10.1 | buffer=1
+[22:02:56] [LIVE] node1 ph=6.92 NTU=6.4 TDS=218 T=21.5 F=10.7 | buffer=1
+[22:02:56] [LIVE] node3 ph=7.67 NTU=5.7 TDS=197 T=23.4 F=12.7 | buffer=1
+[22:02:59] [LIVE] node2 ph=7.25 NTU=8.2 TDS=171 T=21.7 F=10.0 | buffer=1
+[22:03:00] [LIVE] node1 ph=6.92 NTU=6.2 TDS=217 T=21.5 F=10.8 | buffer=1
+[22:03:01] [LIVE] node3 ph=7.66 NTU=5.5 TDS=197 T=23.3 F=13.0 | buffer=1
+[22:03:04] [LIVE] node2 ph=7.24 NTU=8.0 TDS=170 T=21.8 F=9.6 | buffer=1
+[22:03:05] [LIVE] node1 ph=6.92 NTU=6.2 TDS=216 T=21.5 F=10.7 | buffer=1
+[22:03:06] [LIVE] node3 ph=7.64 NTU=5.1 TDS=197 T=23.3 F=12.8 | buffer=1
+[22:03:09] [LIVE] node2 ph=7.24 NTU=8.0 TDS=170 T=21.8 F=9.8 | buffer=1
+[22:03:11] [LIVE] node1 ph=6.93 NTU=5.8 TDS=215 T=21.5 F=10.7 | buffer=1
+[22:03:11] [LIVE] node3 ph=7.64 NTU=4.8 TDS=198 T=23.4 F=12.7 | buffer=1
+[22:03:14] [LIVE] node2 ph=7.25 NTU=8.1 TDS=170 T=21.8 F=9.9 | buffer=1
+[22:03:15] [LIVE] node1 ph=6.94 NTU=5.9 TDS=215 T=21.5 F=10.8 | buffer=1
+[22:03:16] [LIVE] node3 ph=7.63 NTU=4.5 TDS=197 T=23.4 F=12.6 | buffer=1
+[22:03:19] [LIVE] node2 ph=7.25 NTU=7.8 TDS=169 T=21.8 F=9.7 | buffer=1
+[22:03:20] [LIVE] node1 ph=6.94 NTU=5.8 TDS=215 T=21.5 F=10.7 | buffer=1
+[22:03:21] [LIVE] node3 ph=7.62 NTU=4.2 TDS=198 T=23.4 F=12.7 | buffer=1
+[22:03:25] [LIVE] node2 ph=7.25 NTU=7.8 TDS=169 T=21.8 F=9.7 | buffer=1
+[22:03:26] [LIVE] node1 ph=6.94 NTU=6.1 TDS=215 T=21.5 F=11.0 | buffer=1
+[22:03:26] [LIVE] node3 ph=7.61 NTU=4.6 TDS=197 T=23.4 F=12.4 | buffer=1
+[22:03:29] [LIVE] node2 ph=7.26 NTU=7.9 TDS=171 T=21.8 F=9.6 | buffer=1
+[22:03:30] [LIVE] node1 ph=6.94 NTU=5.7 TDS=215 T=21.5 F=10.9 | buffer=1
+[22:03:31] [LIVE] node3 ph=7.61 NTU=4.7 TDS=197 T=23.4 F=12.8 | buffer=1
+[22:03:34] [LIVE] node2 ph=7.26 NTU=7.7 TDS=170 T=21.8 F=9.6 | buffer=1
+[22:03:35] [LIVE] node1 ph=6.95 NTU=5.6 TDS=216 T=21.5 F=11.0 | buffer=1
+[22:03:36] [LIVE] node3 ph=7.61 NTU=4.7 TDS=198 T=23.4 F=12.5 | buffer=1
+[22:03:40] [LIVE] node2 ph=7.26 NTU=7.3 TDS=171 T=21.8 F=9.8 | buffer=1
+[22:03:41] [LIVE] node1 ph=6.95 NTU=5.3 TDS=213 T=21.5 F=10.8 | buffer=1
+[22:03:41] [LIVE] node3 ph=7.58 NTU=4.4 TDS=197 T=23.4 F=12.8 | buffer=1
+[22:03:44] [LIVE] node2 ph=7.26 NTU=7.1 TDS=171 T=21.8 F=9.7 | buffer=1
+[22:03:45] [LIVE] node1 ph=6.95 NTU=4.9 TDS=214 T=21.5 F=10.8 | buffer=1
+[22:03:46] [LIVE] node3 ph=7.57 NTU=4.7 TDS=198 T=23.4 F=12.6 | buffer=1
+[22:03:49] [LIVE] node2 ph=7.25 NTU=6.9 TDS=171 T=21.9 F=9.9 | buffer=1
+[22:03:50] [LIVE] node1 ph=6.95 NTU=5.2 TDS=213 T=21.5 F=11.0 | buffer=1
+[22:03:51] [LIVE] node3 ph=7.57 NTU=4.7 TDS=198 T=23.4 F=12.5 | buffer=1
+[22:03:55] [LIVE] node2 ph=7.26 NTU=7.0 TDS=170 T=21.8 F=9.7 | buffer=1
+[22:03:55] [LIVE] node1 ph=6.96 NTU=5.1 TDS=215 T=21.6 F=10.8 | buffer=1
+[22:03:56] [LIVE] node3 ph=7.56 NTU=4.4 TDS=196 T=23.4 F=12.5 | buffer=1
+[22:03:59] [LIVE] node2 ph=7.25 NTU=7.5 TDS=169 T=21.9 F=9.8 | buffer=1
+[22:04:00] [LIVE] node1 ph=6.95 NTU=5.2 TDS=214 T=21.6 F=10.5 | buffer=1
+[22:04:01] [LIVE] node3 ph=7.55 NTU=4.2 TDS=195 T=23.4 F=12.6 | buffer=1
+[22:04:04] [LIVE] node2 ph=7.26 NTU=7.4 TDS=169 T=21.8 F=9.8 | buffer=1
+[22:04:05] [LIVE] node1 ph=6.96 NTU=5.2 TDS=213 T=21.6 F=10.9 | buffer=1
+[22:04:06] [LIVE] node3 ph=7.54 NTU=4.1 TDS=195 T=23.5 F=12.8 | buffer=1
+[22:04:10] [LIVE] node2 ph=7.26 NTU=7.8 TDS=169 T=21.8 F=10.0 | buffer=1
+[22:04:11] [LIVE] node1 ph=6.97 NTU=5.1 TDS=212 T=21.5 F=10.8 | buffer=1
+[22:04:11] [LIVE] node3 ph=7.53 NTU=4.3 TDS=194 T=23.4 F=12.6 | buffer=1
+[22:04:14] [LIVE] node2 ph=7.27 NTU=7.5 TDS=168 T=21.9 F=10.0 | buffer=1
+[22:04:15] [LIVE] node1 ph=6.98 NTU=5.0 TDS=213 T=21.6 F=10.9 | buffer=1
+[22:04:16] [LIVE] node3 ph=7.53 NTU=4.0 TDS=194 T=23.4 F=12.7 | buffer=1
+[22:04:19] [LIVE] node2 ph=7.26 NTU=7.2 TDS=168 T=21.9 F=9.8 | buffer=1
+[22:04:20] [LIVE] node1 ph=6.98 NTU=4.8 TDS=212 T=21.6 F=11.1 | buffer=1
+[22:04:21] [LIVE] node3 ph=7.51 NTU=3.8 TDS=194 T=23.4 F=12.5 | buffer=1
+[22:04:25] [LIVE] node2 ph=7.26 NTU=7.1 TDS=167 T=21.9 F=9.4 | buffer=1
+[22:04:25] [LIVE] node1 ph=6.98 NTU=4.9 TDS=212 T=21.6 F=10.9 | buffer=1
+[22:04:26] [LIVE] node3 ph=7.51 NTU=3.7 TDS=195 T=23.4 F=12.5 | buffer=1
+[22:04:29] [LIVE] node2 ph=7.28 NTU=7.2 TDS=166 T=21.9 F=9.7 | buffer=1
+[22:04:30] [LIVE] node1 ph=6.97 NTU=5.0 TDS=209 T=21.6 F=10.6 | buffer=1
+[22:04:31] [LIVE] node3 ph=7.51 NTU=3.7 TDS=196 T=23.4 F=12.8 | buffer=1

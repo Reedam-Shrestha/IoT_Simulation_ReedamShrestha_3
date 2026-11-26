@@ -1,0 +1,11 @@
+NODE1= "device access token"
+NODE2=
+NODE3=
+DHARA_NODE= "node red device access token"
+BROKER=mqtt.eu.thingsboard.cloud
+TOPIC=v1/devices/me/telemetry
+EMAIL=PASTE_THINGSBOARD_LOGIN_EMAIL
+PASSWORD=PASTE_THINGSBOARD_LOGIN_PASSWORD
+ID_NODE1= "device ID"
+ID_NODE2=
+ID_NODE3=

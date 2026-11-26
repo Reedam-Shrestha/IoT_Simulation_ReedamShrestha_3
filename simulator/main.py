@@ -1,234 +1,289 @@
 """
-main.py - runs the virtual edge nodes: generate -> SQLite -> MQTT/TLS.
+main.py - runs virtual edge nodes: sensor model -> sqlite -> mqtt/tls -> thingsboard.
+readings go to sqlite first, network only empties the buffer.
+runs until q / ctrl+c unless duration_s > 0 in scenario.json.
 
-Every reading is written to SQLite first. The network only drains the buffer.
-Scenario events come from scenario.json; keys also work during a run:
-  i = intrusion on selected node   1/2/3 = select node
-  o = toggle outage (all nodes)    s = toggle supply cut (selected node)
-  q = quit
+keys while running (on linux/mac type letter + enter):
+    1 / 2 / 3 = select node     i = intrusion
+    s = supply cut on/off       p = ph excursion
+    o = outage all nodes        n = outage selected node
+    q = quit
 """
 import argparse
 import json
 import os
 import queue
+import random
 import sys
 import threading
 import time
 
-from generator import NodeGenerator
+from generator import NodeGenerator, LOCAL_UTC_OFFSET_H
 from buffer import Buffer
-from mqtt_client import TBClient, log
+from mqtt_client import TBClient
+from simulator.logger import log, open_log
+from dotenv import load_dotenv
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-
-
-class Tee:
-    """Copy everything printed to a log file as well."""
-    def __init__(self, *streams):
-        self.streams = streams
-
-    def write(self, s):
-        for st in self.streams:
-            st.write(s)
-            st.flush()
-
-    def flush(self):
-        for st in self.streams:
-            st.flush()
-
-
-def start_keys(q):
-    def run():
-        try:
-            import msvcrt
-        except ImportError:                      # Linux/macOS: type key + Enter
-            for line in sys.stdin:
-                for ch in line.strip().lower():
-                    q.put(ch)
-            return
-        while True:
-            if msvcrt.kbhit():
-                q.put(msvcrt.getwch().lower())
-            time.sleep(0.05)
-    threading.Thread(target=run, daemon=True).start()
-
-
-class Node:
-    def __init__(self, cfg, token, sc, data_dir, keep):
-        self.name = cfg["name"]
-        self.gen = NodeGenerator(cfg["name"], cfg["lat"], cfg["lon"], cfg.get("seed"))
-        path = os.path.join(data_dir, self.name + ".db")
-        if not keep:                              # fresh DB = repeatable demo
-            for ext in ("", "-wal", "-shm"):
-                if os.path.exists(path + ext):
-                    os.remove(path + ext)
-        self.buf = Buffer(path, sc["buffer_max_rows"])
-        self.client = TBClient(token, self.buf, self.name)
-        self.due = 0.0
-        self.generated = 0
-        self.evicted = 0
-        self.burst = False
+load_dotenv(os.path.join(ROOT, ".env"))
 
 
 def in_burst(r):
-    """Fast sampling while any value is beyond its alarm CLEAR level."""
-    return (r["turbidity_ntu"] >= 40 or r["ph"] < 6.7 or r["ph"] > 8.3
-            or r["tds_ppm"] >= 450)
+    """fast sampling while any value is past its alarm clear level"""
+    t, p, d = r["turbidity_ntu"], r["ph"], r["tds_ppm"]
+    return ((t is not None and t >= 40)
+            or (p is not None and (p < 6.7 or p > 8.3))
+            or (d is not None and d >= 450))
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--scenario", default=os.path.join(HERE, "scenario.json"))
-    ap.add_argument("--speed", type=float, default=None)
-    ap.add_argument("--keep", action="store_true", help="keep old SQLite files")
-    args = ap.parse_args()
+def fmt(value, spec):
+    """format for log, '--' if withheld"""
+    return "--" if value is None else format(value, spec)
 
-    sc = json.load(open(args.scenario))
-    speed = args.speed or sc["speed"]
-    base_iv, burst_iv = sc["baseline_interval_s"], sc["burst_interval_s"]
-    batch = sc["batch_size"]
-    default_peak = sc["default_peak_ntu"]
 
-    os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
-    logfile = open(os.path.join(
-        ROOT, "logs", time.strftime("run_%Y%m%d_%H%M%S.log")), "w", encoding="utf-8")
-    sys.stdout = Tee(sys.__stdout__, logfile)
+class Node:
+    """one virtual node = sensor model + sqlite buffer + mqtt client"""
 
-    tokens = json.load(open(os.path.join(ROOT, "tokens.json")))
-    data_dir = os.path.join(HERE, "data")
-    os.makedirs(data_dir, exist_ok=True)
+    def __init__(self, cfg, token, settings, start, speed, keep_old_data, phase_shift=0.0):
+        self.name = cfg["name"]
+        self.start = start
+        self.speed = speed                       # time compression
+        self.phase_shift = phase_shift           # shifts simulated clock (start_hour)
+        self.base_interval = settings["baseline_interval_s"]
+        self.burst_interval = settings["burst_interval_s"]
+        self.sensor = NodeGenerator(cfg["name"], cfg["lat"], cfg["lon"], cfg.get("seed"))
+        self.rssi_rng = random.Random(cfg.get("seed", 0) + 100)
 
-    nodes = {}
-    for cfg in sc["nodes"]:
-        tok = tokens.get(cfg["name"])
-        if not tok or "PASTE" in tok:
-            log(f"[SETUP] {cfg['name']} has no token in tokens.json - skipped")
-            continue
-        nodes[cfg["name"]] = Node(cfg, tok, sc, data_dir, args.keep)
-    if not nodes:
-        log("[SETUP] no nodes to run")
-        return
+        data_dir = os.path.join(HERE, "data")
+        os.makedirs(data_dir, exist_ok=True)
+        db_path = os.path.join(data_dir, self.name + ".db")
+        latency_csv = os.path.join(ROOT, "logs", "latency_" + self.name + ".csv")
+        if not keep_old_data:                    # fresh db every run
+            for ending in ("", "-wal", "-shm"):
+                if os.path.exists(db_path + ending):
+                    os.remove(db_path + ending)
+            if os.path.exists(latency_csv):
+                os.remove(latency_csv)
 
-    for n in nodes.values():
-        n.client.set_rate(len(nodes))
+        self.buffer = Buffer(db_path, settings["buffer_max_rows"])
+        self.client = TBClient(token, self.buffer, self.name)
+        self.next_reading = start
+        self.generated = 0
+        self.lost = 0                            # unsynced rows dropped (buffer full)
+        self.burst = False
 
-    start = time.time()
+    def physics_time(self, wall_time):
+        """sensor model runs on compressed clock"""
+        return self.start + (wall_time - self.start) * self.speed + self.phase_shift
 
-    def phys(wall):          # compressed physics clock fed to the generator
-        return start + (wall - start) * speed
+    def take_readings(self, now):
+        """make every due reading, each goes to sqlite first"""
+        while self.next_reading <= now:
+            ts = self.next_reading
+            r = self.sensor.read(self.physics_time(ts))
+            r["buf_depth"] = self.buffer.depth()
+            if self.client.outage:
+                r["rssi"] = -115
+            else:
+                r["rssi"] = round(-85 + self.rssi_rng.gauss(0, 3))
 
-    def targets(name):
-        if name == "all":
-            return list(nodes.values())
-        return [nodes[name]] if name in nodes else []
+            dropped = self.buffer.add(int(ts * 1000), r)      # sqlite first
+            self.generated += 1
+            if dropped > 0:
+                self.lost += dropped
+                log(f"[EVICT] {self.name} buffer full: dropped {dropped} oldest unsynced rows")
 
-    def apply_event(ev, wall):
-        kind, who = ev["event"], ev["node"]
-        for n in targets(who):
-            if kind == "intrusion":
-                peak = ev.get("peak_ntu", default_peak)
-                n.gen.start_intrusion(phys(wall), peak_ntu=peak)
-                log(f"[EVENT] intrusion on {n.name}, peak {peak} NTU")
-            elif kind == "supply_cut_start":
-                n.gen.set_supply_cut(True)
-                log(f"[EVENT] supply cut on {n.name}")
-            elif kind == "supply_cut_end":
-                n.gen.set_supply_cut(False)
-                log(f"[EVENT] supply restored on {n.name}")
-            elif kind == "outage_start":
-                n.client.start_outage()
-            elif kind == "outage_end":
-                n.client.end_outage()
+            self.burst = in_burst(r)
+            if self.burst:
+                self.next_reading += self.burst_interval
+            else:
+                self.next_reading += self.base_interval
 
-    def step(n, now):
-        made, last = 0, None
-        while n.due <= now:                       # catch up if we were stalled
-            t_acq = n.due
-            r = n.gen.read(phys(t_acq))
-            ev = n.buf.add(int(t_acq * 1000), r)  # SQLite FIRST
-            n.generated += 1
-            made += 1
-            last = r
-            if ev:
-                n.evicted += ev
-                log(f"[EVICT] {n.name} dropped {ev} oldest rows (cap reached)")
-            n.burst = in_burst(r)
-            n.due += burst_iv if n.burst else base_iv
-        c = n.client
-        c.try_connect()
-        if c.connected.is_set():
-            c.flush(batch)
-        if made:
-            if c.outage:
+            if self.client.outage:
                 label = "[OUTAGE]"
-            elif not c.connected.is_set():
+            elif not self.client.connected.is_set():
                 label = "[OFFLINE]"
             else:
                 label = "[LIVE]"
-            log(f"{label} {n.name} ph={last['ph']:.2f} NTU={last['turbidity_ntu']:.1f} "
-                f"TDS={last['tds_ppm']} T={last['water_temp_c']:.1f} "
-                f"F={last['flow_lpm']:.1f} | buffer={n.buf.depth()}"
-                f"{' BURST' if n.burst else ''}")
+            suffix = " BURST" if self.burst else ""
+            if self.sensor.supply_cut:
+                suffix += " SUPPLY-CUT (ph/NTU/TDS withheld)"
+            log(f"{label} {self.name} ph={fmt(r['ph'], '.2f')} NTU={fmt(r['turbidity_ntu'], '.1f')} "
+                f"TDS={fmt(r['tds_ppm'], '.0f')} T={r['water_temp_c']:.1f} F={r['flow_lpm']:.1f} "
+                f"| buffer={self.buffer.depth()}{suffix}")
 
-    timeline = sorted(sc["timeline"], key=lambda e: e["t"])
-    ti = 0
-    for n in nodes.values():
-        n.due = start
+
+def apply_event(event, nodes, event_time, default_peak):
+    """run one scenario event on chosen node(s)"""
+    kind = event["event"]
+    if event["node"] == "all":
+        chosen = list(nodes.values())
+    elif event["node"] in nodes:
+        chosen = [nodes[event["node"]]]
+    else:
+        chosen = []
+
+    for node in chosen:
+        if kind == "intrusion":
+            peak = event.get("peak_ntu", default_peak)
+            surge = event.get("surge")                    # 0 = silent ingress
+            node.sensor.start_intrusion(node.physics_time(event_time), peak_ntu=peak,
+                                        rise_s=event.get("rise_s", 180),
+                                        tau_s=event.get("tau_s", 1800), surge=surge)
+            note = " (silent: flow unchanged)" if surge == 0 else ""
+            log(f"[EVENT] intrusion on {node.name}, peak {peak} NTU{note}")
+        elif kind == "ph_event":
+            delta = event.get("delta", 1.8)
+            node.sensor.start_ph_event(node.physics_time(event_time), delta=delta,
+                                       rise_s=event.get("rise_s", 120),
+                                       tau_s=event.get("tau_s", 3000))
+            log(f"[EVENT] pH excursion on {node.name}, {delta:+.1f} pH (alkaline dosing fault)")
+        elif kind == "supply_cut_start":
+            node.sensor.set_supply_cut(True)
+            log(f"[EVENT] supply cut on {node.name} (flow 0, ph/NTU/TDS withheld)")
+        elif kind == "supply_cut_end":
+            node.sensor.set_supply_cut(False)
+            log(f"[EVENT] supply restored on {node.name}")
+        elif kind == "outage_start":
+            node.client.start_outage()
+        elif kind == "outage_end":
+            node.client.end_outage()
+        else:
+            log(f"[EVENT] unknown event '{kind}' ignored")
+
+
+def start_key_reader(keys):
+    """read key presses in background thread"""
+    def read_keys():
+        try:
+            import msvcrt                          # windows
+        except ImportError:                        # linux / mac
+            for line in sys.stdin:
+                for ch in line.strip().lower():
+                    keys.put(ch)
+            return
+        while True:
+            if msvcrt.kbhit():
+                keys.put(msvcrt.getwch().lower())
+            time.sleep(0.05)
+    threading.Thread(target=read_keys, daemon=True).start()
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--scenario", default=os.path.join(HERE, "scenario.json"))
+    parser.add_argument("--speed", type=float, default=None)
+    parser.add_argument("--keep", action="store_true", help="keep old SQLite files")
+    parser.add_argument("--no-events", action="store_true",
+                        help="ignore the scenario timeline; only keyboard events happen")
+    args = parser.parse_args()
+
+    with open(args.scenario) as f:
+        settings = json.load(f)
+    if args.no_events:
+        settings["timeline"] = []
+    speed = args.speed or settings["speed"]
+    batch_rows = settings.get("batch_size", 50)
+    duration = settings.get("duration_s", 0)         # 0 = run until stopped
+
+    os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
+    open_log(os.path.join(ROOT, "logs", time.strftime("run_%Y%m%d_%H%M%S.log")))
+
+    start = time.time()
+
+    # start simulated day at chosen local hour
+    phase_shift = 0.0
+    if settings.get("start_hour") is not None:
+        local_hour = ((start / 3600.0) + LOCAL_UTC_OFFSET_H) % 24
+        phase_shift = ((settings["start_hour"] - local_hour) % 24) * 3600.0
+
+    nodes = {}
+    for cfg in settings["nodes"]:
+        token = os.getenv(cfg["name"].upper())      # "node1" -> NODE1
+        if not token or "PASTE" in token:
+            log(f"[SETUP] {cfg['name']} has no {cfg['name'].upper()} in .env - skipped")
+            continue
+        nodes[cfg["name"]] = Node(cfg, token, settings, start, speed, args.keep, phase_shift)
+    if len(nodes) == 0:
+        log("[SETUP] no nodes to run")
+        return
+
+    for node in nodes.values():
+        node.client.set_rate(len(nodes))
+        node.client.max_rows = min(node.client.max_rows, batch_rows)
+
+    timeline = sorted(settings.get("timeline", []), key=lambda e: e["t"])
+    next_event = 0
     keys = queue.Queue()
-    start_keys(keys)
-    selected = next(iter(nodes))
-    log(f"[START] nodes={list(nodes)} speed={speed}x keys: i o s 1 2 3 q")
+    start_key_reader(keys)
+    selected = list(nodes)[0]
+    mode = "free-run, keyboard events only" if not timeline else f"{len(timeline)} scripted events"
+    stop_note = "until q / Ctrl+C" if not duration else f"for {duration}s"
+    log(f"[START] nodes={list(nodes)} speed={speed}x {mode}, running {stop_note}")
+    log("[KEYS] 1/2/3 select node | i intrusion | s supply cut | p pH excursion | "
+        "o outage all | n outage node | q quit")
 
     try:
         while True:
             now = time.time()
             elapsed = now - start
-            if sc.get("duration_s") and elapsed >= sc["duration_s"]:
+            if duration and elapsed >= duration:
                 log("[STOP] scenario duration reached")
                 break
-            while ti < len(timeline) and timeline[ti]["t"] <= elapsed:
-                apply_event(timeline[ti], start + timeline[ti]["t"])
-                ti += 1
+
+            # 1) due scenario events
+            while next_event < len(timeline) and timeline[next_event]["t"] <= elapsed:
+                event = timeline[next_event]
+                apply_event(event, nodes, start + event["t"], settings["default_peak_ntu"])
+                next_event += 1
+
+            # 2) keyboard commands
             quit_now = False
             while not keys.empty():
-                k = keys.get()
-                if k == "q":
+                key = keys.get()
+                if key == "q":
                     quit_now = True
-                elif k in "123" and f"node{k}" in nodes:
-                    selected = f"node{k}"
+                elif key in "123" and "node" + key in nodes:
+                    selected = "node" + key
                     log(f"[KEY] selected {selected}")
-                elif k == "i":
-                    apply_event({"event": "intrusion", "node": selected}, time.time())
-                elif k == "s":
-                    n = nodes[selected]
-                    on = not n.gen.supply_cut
-                    apply_event({"event": "supply_cut_start" if on else "supply_cut_end",
-                                 "node": selected}, time.time())
-                elif k == "o":
-                    down = any(n.client.outage for n in nodes.values())
-                    apply_event({"event": "outage_end" if down else "outage_start",
-                                 "node": "all"}, time.time())
+                elif key == "i":
+                    apply_event({"event": "intrusion", "node": selected}, nodes, time.time(),
+                                settings["default_peak_ntu"])
+                elif key == "p":
+                    apply_event({"event": "ph_event", "node": selected}, nodes, time.time(), 0)
+                elif key == "s":
+                    on = not nodes[selected].sensor.supply_cut
+                    kind = "supply_cut_start" if on else "supply_cut_end"
+                    apply_event({"event": kind, "node": selected}, nodes, time.time(), 0)
+                elif key == "o":
+                    any_down = any(n.client.outage for n in nodes.values())
+                    kind = "outage_end" if any_down else "outage_start"
+                    apply_event({"event": kind, "node": "all"}, nodes, time.time(), 0)
+                elif key == "n":
+                    kind = "outage_end" if nodes[selected].client.outage else "outage_start"
+                    apply_event({"event": kind, "node": selected}, nodes, time.time(), 0)
             if quit_now:
                 log("[STOP] quit key")
                 break
-            for n in nodes.values():
-                step(n, now)
+
+            # 3) each node: read -> sqlite -> connect -> send
+            for node in nodes.values():
+                node.take_readings(now)
+                node.client.try_connect()
+                node.client.flush()
             time.sleep(0.2)
+
     except KeyboardInterrupt:
         log("[STOP] Ctrl+C")
     finally:
-        for n in nodes.values():
-            c = n.client
-            if c.connected.is_set():
-                c.flush(batch, drain=True)
-            synced = n.buf.db.execute(
-                "SELECT COUNT(*) FROM telemetry_buffer WHERE synced=1").fetchone()[0]
-            ratio = 100.0 * synced / n.generated if n.generated else 0.0
-            log(f"[SUMMARY] {n.name} generated={n.generated} synced={synced} "
-                f"unsynced={n.buf.depth()} evicted={n.evicted} delivery={ratio:.2f}%")
-            c.c.loop_stop()
-            c.c.disconnect()
+        for node in nodes.values():
+            node.client.drain()
+            delivered = node.client.synced_total
+            ratio = 100.0 * delivered / node.generated if node.generated else 0.0
+            log(f"[SUMMARY] {node.name} generated={node.generated} synced={delivered} "
+                f"unsynced={node.buffer.depth()} evicted={node.lost} delivery={ratio:.2f}%")
+            node.client.close()
 
 
 if __name__ == "__main__":
