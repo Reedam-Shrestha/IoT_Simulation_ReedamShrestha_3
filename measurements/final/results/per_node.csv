@@ -1,0 +1,4 @@
+node,rows,peak_backlog,recovery_s,drain_rows_s,arrival_rows_s,eq9_s
+node1,540,121,144,1.85,1.0,143.0
+node2,335,25,17,1.84,0.2,15.2
+node3,440,121,95,1.78,0.47,92.7

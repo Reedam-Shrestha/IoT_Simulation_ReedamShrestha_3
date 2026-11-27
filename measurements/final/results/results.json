@@ -1,0 +1,122 @@
+{
+  "run_log": "run_20261126_173338.log",
+  "nodes": {
+    "node1": {
+      "rows_csv": 540,
+      "unique_ts": 540,
+      "ts_monotonic_in_ack_order": true,
+      "live_rows": 273,
+      "startup_ms": 994,
+      "excluded_replayed_buf0_ms": [
+        120971
+      ],
+      "peak_buf_depth_at_acquisition": 121,
+      "backlog_at_reconnect": 121,
+      "rows_sent_during_drain": 264,
+      "drain_s": 143.0,
+      "recovery_s": 144,
+      "drain_rate": 1.85,
+      "arrival_rate": 1.0,
+      "eq9_pred_s": 143.0,
+      "summary": {
+        "generated": 540,
+        "synced": 540,
+        "unsynced": 0,
+        "evicted": 0,
+        "delivery": 100.0
+      },
+      "db": {
+        "rows": 540,
+        "unsynced": 0,
+        "min_ts": 1795693718530,
+        "max_ts": 1795694497530
+      }
+    },
+    "node2": {
+      "rows_csv": 335,
+      "unique_ts": 335,
+      "ts_monotonic_in_ack_order": true,
+      "live_rows": 306,
+      "startup_ms": 1898,
+      "excluded_replayed_buf0_ms": [
+        121917
+      ],
+      "peak_buf_depth_at_acquisition": 24,
+      "backlog_at_reconnect": 25,
+      "rows_sent_during_drain": 28,
+      "drain_s": 15.2,
+      "recovery_s": 17,
+      "drain_rate": 1.84,
+      "arrival_rate": 0.2,
+      "eq9_pred_s": 15.2,
+      "summary": {
+        "generated": 335,
+        "synced": 335,
+        "unsynced": 0,
+        "evicted": 0,
+        "delivery": 100.0
+      },
+      "db": {
+        "rows": 335,
+        "unsynced": 0,
+        "min_ts": 1795693718530,
+        "max_ts": 1795694496530
+      }
+    },
+    "node3": {
+      "rows_csv": 440,
+      "unique_ts": 440,
+      "ts_monotonic_in_ack_order": true,
+      "live_rows": 270,
+      "startup_ms": 2795,
+      "excluded_replayed_buf0_ms": [
+        122869
+      ],
+      "peak_buf_depth_at_acquisition": 121,
+      "backlog_at_reconnect": 121,
+      "rows_sent_during_drain": 165,
+      "drain_s": 92.7,
+      "recovery_s": 95,
+      "drain_rate": 1.78,
+      "arrival_rate": 0.47,
+      "eq9_pred_s": 92.7,
+      "summary": {
+        "generated": 440,
+        "synced": 440,
+        "unsynced": 0,
+        "evicted": 0,
+        "delivery": 100.0
+      },
+      "db": {
+        "rows": 440,
+        "unsynced": 0,
+        "min_ts": 1795693718530,
+        "max_ts": 1795694497530
+      }
+    }
+  },
+  "latency_live": {
+    "n": 849,
+    "mean": 386,
+    "median": 350,
+    "p95": 631,
+    "p99": 1218,
+    "max": 3494,
+    "n_excl_startup": 846,
+    "max_excl_startup": 3494
+  },
+  "delivery": {
+    "generated": 1315,
+    "synced": 1315,
+    "evicted": 0,
+    "ratio_pct": 100.0
+  },
+  "events_logged": [
+    "[EVENT] intrusion on node1, peak 400 NTU",
+    "[EVENT] intrusion on node3, peak 160 NTU",
+    "[EVENT] intrusion on node2, peak 120 NTU (silent: flow unchanged)",
+    "[EVENT] supply cut on node3 (flow 0, ph/NTU/TDS withheld)",
+    "[EVENT] supply restored on node3",
+    "[EVENT] pH excursion on node3, +1.8 pH (alkaline dosing fault)"
+  ]
+}

@@ -1,0 +1,4 @@
+node,sqlite_rows,tb_points,lost,loss_pct
+node1,540,540,0,0.0
+node2,335,335,0,0.0
+node3,440,440,0,0.0

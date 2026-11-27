@@ -1,0 +1,87 @@
+{
+  "run_log": "run_20261126_212148.log",
+  "nodes": {
+    "node1": {
+      "rows_csv": 147,
+      "unique_ts": 147,
+      "ts_monotonic_in_ack_order": true,
+      "live_rows": 75,
+      "startup_ms": 1010,
+      "excluded_replayed_buf0_ms": [],
+      "peak_buf_depth_at_acquisition": 60,
+      "backlog_at_reconnect": 60,
+      "rows_sent_during_drain": 72,
+      "drain_s": 12.1,
+      "recovery_s": 12,
+      "drain_rate": 5.95,
+      "arrival_rate": 0.99,
+      "eq9_pred_s": 12.1,
+      "summary": {
+        "generated": 208,
+        "synced": 147,
+        "unsynced": 0,
+        "evicted": 61,
+        "delivery": 70.67
+      },
+      "db": {
+        "rows": 60,
+        "unsynced": 0,
+        "min_ts": 1795707568906,
+        "max_ts": 1795707627906
+      }
+    },
+    "node2": {
+      "rows_csv": 335,
+      "unique_ts": 335,
+      "ts_monotonic_in_ack_order": true,
+      "live_rows": 307,
+      "startup_ms": 1872,
+      "excluded_replayed_buf0_ms": [
+        121837
+      ],
+      "peak_buf_depth_at_acquisition": 24,
+      "db": {
+        "rows": 335,
+        "unsynced": 0,
+        "min_ts": 1795696199604,
+        "max_ts": 1795696977604
+      }
+    },
+    "node3": {
+      "rows_csv": 440,
+      "unique_ts": 440,
+      "ts_monotonic_in_ack_order": true,
+      "live_rows": 276,
+      "startup_ms": 2699,
+      "excluded_replayed_buf0_ms": [
+        122673
+      ],
+      "peak_buf_depth_at_acquisition": 121,
+      "db": {
+        "rows": 440,
+        "unsynced": 0,
+        "min_ts": 1795696199604,
+        "max_ts": 1795696978604
+      }
+    }
+  },
+  "latency_live": {
+    "n": 658,
+    "mean": 403,
+    "median": 383.0,
+    "p95": 637,
+    "p99": 843,
+    "max": 2699,
+    "n_excl_startup": 655,
+    "max_excl_startup": 1104
+  },
+  "delivery": {
+    "generated": 208,
+    "synced": 147,
+    "evicted": 61,
+    "ratio_pct": 70.67
+  },
+  "events_logged": [
+    "[EVENT] intrusion on node1, peak 400 NTU"
+  ]
+}

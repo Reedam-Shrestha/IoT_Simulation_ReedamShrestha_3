@@ -16,9 +16,9 @@ import sys
 import threading
 import time
 
-from generator import NodeGenerator, LOCAL_UTC_OFFSET_H
-from buffer import Buffer
-from mqtt_client import TBClient
+from simulator.generator import NodeGenerator, LOCAL_UTC_OFFSET_H
+from simulator.buffer import Buffer
+from simulator.mqtt_client import TBClient
 from simulator.logger import log, open_log
 from dotenv import load_dotenv
 
@@ -28,7 +28,9 @@ load_dotenv(os.path.join(ROOT, ".env"))
 
 
 def in_burst(r):
-    """fast sampling while any value is past its alarm clear level"""
+    """Fast sampling while any measured value is still beyond its alarm CLEAR level.
+    ph / turbidity / tds are None during a supply cut (flow gating), so they
+    never trigger burst mode."""
     t, p, d = r["turbidity_ntu"], r["ph"], r["tds_ppm"]
     return ((t is not None and t >= 40)
             or (p is not None and (p < 6.7 or p > 8.3))
@@ -36,18 +38,18 @@ def in_burst(r):
 
 
 def fmt(value, spec):
-    """format for log, '--' if withheld"""
+    """Format a reading for the log; '--' when it was withheld."""
     return "--" if value is None else format(value, spec)
 
 
 class Node:
-    """one virtual node = sensor model + sqlite buffer + mqtt client"""
+    """One virtual edge node = sensor model + SQLite buffer + MQTT client."""
 
     def __init__(self, cfg, token, settings, start, speed, keep_old_data, phase_shift=0.0):
         self.name = cfg["name"]
-        self.start = start
-        self.speed = speed                       # time compression
-        self.phase_shift = phase_shift           # shifts simulated clock (start_hour)
+        self.start = start                       # wall-clock time when the run began
+        self.speed = speed                       # time compression (10 = 10x faster physics)
+        self.phase_shift = phase_shift           # moves the simulated clock of day (start_hour)
         self.base_interval = settings["baseline_interval_s"]
         self.burst_interval = settings["burst_interval_s"]
         self.sensor = NodeGenerator(cfg["name"], cfg["lat"], cfg["lon"], cfg.get("seed"))
@@ -57,7 +59,7 @@ class Node:
         os.makedirs(data_dir, exist_ok=True)
         db_path = os.path.join(data_dir, self.name + ".db")
         latency_csv = os.path.join(ROOT, "logs", "latency_" + self.name + ".csv")
-        if not keep_old_data:                    # fresh db every run
+        if not keep_old_data:                    # a fresh database makes the demo repeatable
             for ending in ("", "-wal", "-shm"):
                 if os.path.exists(db_path + ending):
                     os.remove(db_path + ending)
@@ -66,17 +68,18 @@ class Node:
 
         self.buffer = Buffer(db_path, settings["buffer_max_rows"])
         self.client = TBClient(token, self.buffer, self.name)
-        self.next_reading = start
+        self.next_reading = start                # when the next reading is due
         self.generated = 0
-        self.lost = 0                            # unsynced rows dropped (buffer full)
+        self.lost = 0                            # unsynced rows dropped because the buffer was full
         self.burst = False
 
     def physics_time(self, wall_time):
-        """sensor model runs on compressed clock"""
+        """The sensor model runs on a compressed clock so events happen quickly.
+        phase_shift lets the simulated day start at a chosen hour."""
         return self.start + (wall_time - self.start) * self.speed + self.phase_shift
 
     def take_readings(self, now):
-        """make every due reading, each goes to sqlite first"""
+        """Make every reading that is due. Each one goes into SQLite first."""
         while self.next_reading <= now:
             ts = self.next_reading
             r = self.sensor.read(self.physics_time(ts))
@@ -86,7 +89,7 @@ class Node:
             else:
                 r["rssi"] = round(-85 + self.rssi_rng.gauss(0, 3))
 
-            dropped = self.buffer.add(int(ts * 1000), r)      # sqlite first
+            dropped = self.buffer.add(int(ts * 1000), r)      # SQLite FIRST
             self.generated += 1
             if dropped > 0:
                 self.lost += dropped
@@ -113,7 +116,7 @@ class Node:
 
 
 def apply_event(event, nodes, event_time, default_peak):
-    """run one scenario event on chosen node(s)"""
+    """Carry out one scenario event on the chosen node(s)."""
     kind = event["event"]
     if event["node"] == "all":
         chosen = list(nodes.values())
@@ -125,7 +128,7 @@ def apply_event(event, nodes, event_time, default_peak):
     for node in chosen:
         if kind == "intrusion":
             peak = event.get("peak_ntu", default_peak)
-            surge = event.get("surge")                    # 0 = silent ingress
+            surge = event.get("surge")                    # 0 = silent ingress, flow unchanged
             node.sensor.start_intrusion(node.physics_time(event_time), peak_ntu=peak,
                                         rise_s=event.get("rise_s", 180),
                                         tau_s=event.get("tau_s", 1800), surge=surge)
@@ -152,11 +155,11 @@ def apply_event(event, nodes, event_time, default_peak):
 
 
 def start_key_reader(keys):
-    """read key presses in background thread"""
+    """Read key presses in a background thread and put them in a queue."""
     def read_keys():
         try:
-            import msvcrt                          # windows
-        except ImportError:                        # linux / mac
+            import msvcrt                          # Windows
+        except ImportError:                        # Linux / macOS: type a letter + Enter
             for line in sys.stdin:
                 for ch in line.strip().lower():
                     keys.put(ch)
@@ -182,15 +185,16 @@ def main():
     if args.no_events:
         settings["timeline"] = []
     speed = args.speed or settings["speed"]
-    batch_rows = settings.get("batch_size", 50)
-    duration = settings.get("duration_s", 0)         # 0 = run until stopped
+    batch_rows = settings.get("batch_size", 50)      # upper limit; set_rate() may lower it
+    duration = settings.get("duration_s", 0)         # 0 / missing = run until stopped
 
     os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
     open_log(os.path.join(ROOT, "logs", time.strftime("run_%Y%m%d_%H%M%S.log")))
 
     start = time.time()
 
-    # start simulated day at chosen local hour
+    # Optional: start the simulated day at a chosen local hour, so the diurnal
+    # temperature rise is visible during a short demo.
     phase_shift = 0.0
     if settings.get("start_hour") is not None:
         local_hour = ((start / 3600.0) + LOCAL_UTC_OFFSET_H) % 24
@@ -230,13 +234,13 @@ def main():
                 log("[STOP] scenario duration reached")
                 break
 
-            # 1) due scenario events
+            # 1) scenario events that are due
             while next_event < len(timeline) and timeline[next_event]["t"] <= elapsed:
                 event = timeline[next_event]
                 apply_event(event, nodes, start + event["t"], settings["default_peak_ntu"])
                 next_event += 1
 
-            # 2) keyboard commands
+            # 2) keyboard commands (for the live demo)
             quit_now = False
             while not keys.empty():
                 key = keys.get()
@@ -265,7 +269,7 @@ def main():
                 log("[STOP] quit key")
                 break
 
-            # 3) each node: read -> sqlite -> connect -> send
+            # 3) every node: read -> SQLite -> (re)connect -> send. None of these waits.
             for node in nodes.values():
                 node.take_readings(now)
                 node.client.try_connect()
