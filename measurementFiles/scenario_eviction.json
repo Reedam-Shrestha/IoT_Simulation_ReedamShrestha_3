@@ -1,0 +1,38 @@
+{
+  "_comment": "EVICTION TEST: one node, 60-row cap, 120 s outage while in burst mode (1 row/s). Expect about 60 unsynced rows evicted.",
+  "speed": 10,
+  "start_hour": 10,
+  "baseline_interval_s": 5,
+  "burst_interval_s": 1,
+  "batch_size": 50,
+  "buffer_max_rows": 60,
+  "default_peak_ntu": 400,
+  "duration_s": 220,
+  "nodes": [
+    {
+      "name": "node1",
+      "site": "Bidur tap",
+      "lat": 27.9124,
+      "lon": 85.1582,
+      "seed": 1
+    }
+  ],
+  "timeline": [
+    {
+      "t": 10,
+      "node": "node1",
+      "event": "intrusion",
+      "peak_ntu": 400
+    },
+    {
+      "t": 30,
+      "node": "all",
+      "event": "outage_start"
+    },
+    {
+      "t": 150,
+      "node": "all",
+      "event": "outage_end"
+    }
+  ]
+}

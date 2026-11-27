@@ -1,12 +1,3 @@
-"""
-generator.py - virtual sensor model for one DHARA node.
-
-one intrusion event drives turbidity, tds, ph and flow, each at its own speed.
-turbidity is fastest, tds washes out slower, ph lags behind.
-when supply is cut (flow = 0), ph/turbidity/tds are not produced and events freeze.
-ph event = alkaline dosing fault (ph above 8.5).
-noise is ornstein-uhlenbeck (time correlated) + tiny white noise.
-"""
 import math
 import random
 

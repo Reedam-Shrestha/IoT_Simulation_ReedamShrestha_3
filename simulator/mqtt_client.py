@@ -1,9 +1,3 @@
-"""
-mqtt_client.py - mqtt over tls (8883) to thingsboard cloud, qos 1,
-exponential backoff with jitter, rate limited batch replay from sqlite.
-
-message form: {"ts": <epoch ms>, "values": {...}}, replay sends an array of these.
-"""
 import json
 import os
 import random

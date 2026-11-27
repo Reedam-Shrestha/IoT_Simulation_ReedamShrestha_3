@@ -1,6 +1,4 @@
 """
-main.py - runs virtual edge nodes: sensor model -> sqlite -> mqtt/tls -> thingsboard.
-readings go to sqlite first, network only empties the buffer.
 runs until q / ctrl+c unless duration_s > 0 in scenario.json.
 
 keys while running (on linux/mac type letter + enter):

@@ -1,4 +1,3 @@
-"""logger.py - log() prints to console and log file"""
 import time
 
 log_file = None          # set by main.py

@@ -1,0 +1,54 @@
+{
+  "_comment": "ALARM-DELAY RUN: no outage; one 400 NTU intrusion per node (30/35/40 s). Gives up to 12 alarms (4 types x 3 nodes). First event at 30 s so alarms left from earlier runs clear first.",
+  "speed": 10,
+  "start_hour": 10,
+  "baseline_interval_s": 5,
+  "burst_interval_s": 1,
+  "batch_size": 50,
+  "buffer_max_rows": 12000,
+  "default_peak_ntu": 400,
+  "duration_s": 150,
+  "nodes": [
+    {
+      "name": "node1",
+      "site": "Bidur tap",
+      "lat": 27.9124,
+      "lon": 85.1582,
+      "seed": 1
+    },
+    {
+      "name": "node2",
+      "site": "Trishuli tanker point",
+      "lat": 27.9167,
+      "lon": 85.15,
+      "seed": 2
+    },
+    {
+      "name": "node3",
+      "site": "Uttargaya reservoir",
+      "lat": 28.025,
+      "lon": 85.2,
+      "seed": 3
+    }
+  ],
+  "timeline": [
+    {
+      "t": 30,
+      "node": "node1",
+      "event": "intrusion",
+      "peak_ntu": 400
+    },
+    {
+      "t": 35,
+      "node": "node2",
+      "event": "intrusion",
+      "peak_ntu": 400
+    },
+    {
+      "t": 40,
+      "node": "node3",
+      "event": "intrusion",
+      "peak_ntu": 400
+    }
+  ]
+}

@@ -1,5 +1,3 @@
-"""buffer.py - sqlite store and forward buffer.
-every reading is saved here first, marked synced only after broker confirms (puback)."""
 import sqlite3
 import time
 

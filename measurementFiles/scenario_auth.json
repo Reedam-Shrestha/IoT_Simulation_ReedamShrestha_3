@@ -1,0 +1,21 @@
+{
+  "_comment": "AUTH-FAILURE TEST: one node, no events, 45 s. Run with an invalid NODE1 token in the environment.",
+  "speed": 10,
+  "start_hour": 10,
+  "baseline_interval_s": 5,
+  "burst_interval_s": 1,
+  "batch_size": 50,
+  "buffer_max_rows": 12000,
+  "default_peak_ntu": 400,
+  "duration_s": 45,
+  "nodes": [
+    {
+      "name": "node1",
+      "site": "Bidur tap",
+      "lat": 27.9124,
+      "lon": 85.1582,
+      "seed": 1
+    }
+  ],
+  "timeline": []
+}
